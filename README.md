@@ -2,65 +2,103 @@
 
 ![VebaStickers Banner](https://cdn.modrinth.com/data/MXMlqbJb/images/61b41a361b2a6b569d8cb2871df1d8d888c21588.jpeg)
 
-# VebaStickers — Universal HD Chat Stickers & Emoji Framework
+# VebaStickers - Chat Stickers & Emojis (v2.0.0)
 
-[![Version](https://img.shields.io/badge/Release-v1.9.2-2563EB.svg?style=for-the-badge&logo=semantic-release&logoColor=white)](https://modrinth.com/plugin/vebastickers)
+[![Version](https://img.shields.io/badge/Release-v2.0.0-2563EB.svg?style=for-the-badge&logo=semantic-release&logoColor=white)](https://modrinth.com/plugin/vebastickers)
 [![Supported MC](https://img.shields.io/badge/Minecraft-1.12.x_to_26.x+-16A34A.svg?style=for-the-badge&logo=coffeescript&logoColor=white)](https://modrinth.com/plugin/vebastickers)
 [![Crossplay](https://img.shields.io/badge/Bedrock-GeyserMC%20%26%20Floodgate-EA580C.svg?style=for-the-badge&logo=android&logoColor=white)](https://geysermc.org)
 [![Client Mods](https://img.shields.io/badge/Client_Mods-0_Required_(Vanilla)-7C3AED.svg?style=for-the-badge&logo=box&logoColor=white)](https://modrinth.com/plugin/vebastickers)
 [![Pack Size](https://img.shields.io/badge/Pack_Size-95%25_Optimized_(~2.5MB)-059669.svg?style=for-the-badge&logo=speedtest&logoColor=white)](https://modrinth.com/plugin/vebastickers)
+[![Built-in Library](https://img.shields.io/badge/Built--in-101+_Emojis_%26_71+_Stickers-D97706.svg?style=for-the-badge&logo=sparkles&logoColor=white)](https://modrinth.com/plugin/vebastickers)
 
-> **The Industry-Standard Server-Side HD Chat Sticker Engine for Minecraft.**  
-> **Native Support across Java Edition (1.12.x – 26.x+ Game Drops) & Bedrock Edition via GeyserMC.**  
-> **Send full-scale Telegram/WhatsApp-style HD stickers directly in chat without requiring client mods, Forge, Fabric, or custom launchers.**
+> **The Industry-Leading Server-Side Chat Stickers & Emojis Engine for Minecraft.**  
+> **Native Cross-Platform Crossplay: Java Edition (1.12.x – 26.x+ Game Drops) & Bedrock Edition via GeyserMC.**  
+> **Send full-scale Telegram/WhatsApp-style HD chat stickers (`ChatSticker`) and compact inline chat emojis across Minecraft chat, signs, anvils, books, TAB, and scoreboards without requiring client mods, Forge, Fabric, or custom launchers.**
 
 </div>
 
-<hr style="border: 0; height: 1px; background: linear-gradient(to right, transparent, rgba(59, 130, 246, 0.4), transparent); margin: 36px 0;" />
-
-**VebaStickers** is an enterprise-grade, high-performance Minecraft plugin engineered to deliver a modern visual messaging experience across Java Edition and Bedrock Edition. Featuring a **zero-redundancy texture linking pipeline**, **pure vanilla container isolation**, an **interactive player onboarding wizard (`PackPromptMenu`)**, **dynamic cache purging with instant preference reset**, a **4-tier network delivery architecture**, **real-time 3x3 mega vitrin showcase with a 9-slot interactive hitbox**, **Shift-Click Burst Send**, **3D floating holograms**, and **16-language auto-detection**, VebaStickers delivers the ultimate chat graphics framework without sacrificing server TPS, player freedom, or network bandwidth.
-
-<hr style="border: 0; height: 1px; background: linear-gradient(to right, transparent, rgba(59, 130, 246, 0.4), transparent); margin: 36px 0;" />
-
-## Key Highlights & Architectural Overview (v1.9.2)
-
-- **Pure Vanilla Container Isolation (100% Unmodified Chests)**: Unlike other plugins that brutally overwrite the global `generic_54.png` container texture and alter every double chest on your server, VebaStickers isolates its custom GUI backgrounds completely. Normal survival and creative chests, Ender chests, and `/vsa` admin views retain 100% authentic vanilla textures. The custom Mega Vitrin backdrop is rendered strictly for the sticker showcase using negative-space font glyph overlays (`\uF808\uEE01\uF8F0`) and OptiGUI hooks.
-- **Interactive Onboarding Setup Wizard (`PackPromptMenu`)**: Empowers every player with personal freedom. Upon initial login (or anytime via `/sticker pack`), players are greeted with an aesthetic 27-slot setup wizard where they can choose between **Full HD + Modern GUI**, **Stickers Only (Classic Vanilla Chests)**, or **Skip (Text Mode)**, complete with a one-click preference remember toggle.
-- **Dynamic Cache Purge & Choice Reset (`/vebasticker remove-cache` / `/vsa remove-cache`)**: Server administrators and players can instantly purge the server pack cache, regenerate fresh SHA-1 hashes, unbind old client packs, wipe player onboarding decisions, and immediately re-open the setup wizard on-the-spot for seamless preference reselection.
-- **Overhauled Administrative Dashboard (`/vsa`)**: Symmetrical 6-row layouts with zero missing slots, slate gray glass framing, persistent pagination controls with disabled-state indicators (`◀ First Page`, `Last Page ▶`), real-time system health telemetry, and web server diagnostics.
-- **Clean Minimalist Titles & Icons**: All GUI title bars have been cleaned of cluttered suffixes (e.g., `" (Mega 3x3)"` has been removed in favor of clean breadcrumbs like `Stickers » Catalog`), paired with modern single/two-tone vector iconography.
-- **Zero Client Mods (100% Vanilla Compatible)**: Works natively on default Vanilla Minecraft Java Edition clients (1.12.x through 26.x+ Game Drops) and Bedrock Edition (iOS, Android, Xbox, PlayStation, Switch, Windows 10/11) via GeyserMC & Floodgate.
-- **Universal Multi-Era Compatibility (1.12.x – 26.x+)**: A single unified plugin and resource pack bridges legacy 1.12.x (via 2048x2048 HD Unicode sheets and OptiFine CIT), modern 1.14–1.20.4 (`CustomModelData`), 1.20.5+ (Item Components), and 1.21.4+ (`items/*.json` model definitions).
-- **Zero-Redundancy Texture Linking (95% Pack Size Reduction)**: Slices 50 MB pack bloat down to **~2.5 MB**. Each sticker is stored as a single 128x128 Retina master PNG referenced dynamically across GUI models, font glyphs, and CIT properties without file duplication.
-- **3x3 Mega Showcase with 9-Slot Interactive Hitbox**: Players can choose between a 28-slot WhatsApp-style gallery and an enlarged 2.6x Mega Showcase. The surrounding 8 slots act as empty border-free canvases while mapping to the center sticker—clicking anywhere in the 3x3 grid sends the sticker instantly.
-- **Shift + Left Click: "Burst Send"**: Players can send multiple stickers in rapid succession without the menu closing, mimicking mobile messaging apps (Discord/WhatsApp/Telegram).
-- **4-Tier Resilient Pack Delivery**: Embedded micro HTTP Server (ports 8085-8095), SSL/TLS reverse proxy (`public-url` for Nginx/Caddy/Cloudflare), native `server.properties` fallback, and external CDN routing.
-- **Cross-Platform Crossplay (GeyserMC Native)**: Automatic `.mcpack` generation and distribution to Geyser's packs directory, touch-friendly Cumulus Form UIs, and Bedrock Emote button shortcut triggers.
-- **Dynamic In-Game Administration**: Add new stickers live via URL (`/stickeradmin add <id> <url>`) or bulk-import ZIP packs (`/stickeradmin import <pack>`) with instant hot-reloading and zero server downtime.
-- **3D Floating Holograms (Java Edition)**: Spawns temporary, billboarded 3D `TextDisplay` holograms above player heads with smooth bobbing animations, automatically hidden from Bedrock players to prevent entity scaling glitches.
-- **Economy & Monetization**: Full integration with LuckPerms (rank-based packs), Vault economy (per-sticker/category purchasing), and PlayerPoints.
+<!--
+  📋 Modrinth v2.0.0 Görsel Güncelleme Rehberi (Yayın sırasında görünmez / HTML yorumudur):
+  "Coming Soon..." yazan <table> kutularındaki <img ...> satırlarını yüklediğiniz Modrinth görsel linkiyle değiştirebilirsiniz.
+  Hazır görseli bulunan bölümler: PackPromptMenu (4 görsel), Sticker Gallery & Mega Vitrin (2 görsel), Bedrock UI & Chat (4 görsel), 3D Hologram, Dil Menüsü ve Admin Paneli.
+  Yeni eklenecek 7 ekran görüntüsü:
+    - ss_02_emoji_menu.png          (/emoji 54-slot menüsü)
+    - ss_04_zero_pack_fallback.png  (Zero-Pack Fallback karşılaştırması)
+    - ss_05_universal_ingame.png    (Tabela + Örs + Kitap + /msg kolajı)
+    - ss_06_papi_tab_scoreboard.png (TAB & Scoreboard PlaceholderAPI)
+    - ss_07_chat_autocomplete.png   (:s TAB önerisi & :) dönüşümü)
+    - ss_08_discord_bridge.png      (Discord Webhook/Embed + Minecraft sohbeti)
+    - ss_09_admin_importer.png      (/vsa ItemsAdder & Oraxen içe aktarma paneli)
+-->
 
 <hr style="border: 0; height: 1px; background: linear-gradient(to right, transparent, rgba(59, 130, 246, 0.4), transparent); margin: 36px 0;" />
 
-## Technical Feature Matrix
+**VebaStickers 2.0** is an enterprise-grade, high-performance Minecraft visual expression platform engineered to completely revolutionize server communication. Combining a **unified Sticker & Emoji hybrid architecture**, an innovative **Zero-Pack Fallback Engine (which eliminates broken `□` square glyphs forever)**, **universal in-game integration (Signs, Anvils, Books, Private Messages)**, **comprehensive PlaceholderAPI hooks (TAB, Scoreboard, Holograms)**, **comprehensive migration from ItemsAdder, Oraxen, Nexo, and Vanilla `font/*.json` packs (with `/vsa` Hub GUI, `--dry-run`, and rollback)**, and a **bi-directional DiscordSRV bridge**, VebaStickers 2.0 stands as the definitive visual messaging solution for modern Minecraft networks.
 
-| Feature / Metric | VebaStickers v1.9.2 | ItemsAdder / Oraxen | Standard Chat Emoji Plugins |
+<hr style="border: 0; height: 1px; background: linear-gradient(to right, transparent, rgba(59, 130, 246, 0.4), transparent); margin: 36px 0;" />
+
+## What's New in Version 2.0.0 (The Major Milestone)
+
+- **Unified Visual Expression Engine (Stickers + Emojis)**:
+  - **Stickers (`VisualItemType.STICKER`)**: Large, expressive 128x128 Retina graphics, golden-ratio chat scaling, 3D floating billboard holograms above player heads, 3x3 mega vitrin stage, and newline padding to prevent chat overlapping.
+  - **Emojis (`VisualItemType.EMOJI`)**: Compact, pixel-perfect inline font glyphs (`height: 9, ascent: 7`) that integrate seamlessly into running sentences, shop signs, item names, book pages, TAB lists, and scoreboards with zero line displacement.
+  - **Dedicated Commands**: `/sticker` (for sticker collection) and `/emoji` (aliases: `/e`, `/emojis`, `/emoteler`, `/ifadeler`) for the 54-slot interactive categorized emoji picker.
+- **"Zero-Pack Fallback" Engine (Broken Square `□` Elimination)**:
+  - Players who download the resource pack receive crystal-clear **128x128 Retina HD glyphs** (`\uE201`).
+  - Players who decline or skip the resource pack (Text Mode) automatically receive **original Minecraft native Unicode emojis** (`🔥`, `💀`, `❤`, `⭐`, `⚔️`, `👑`) or interactive MiniMessage hover badges. **No player ever sees a broken missing-glyph box `□`!**
+- **Universal In-Game Ecosystem Integration**:
+  - **Sign Emojis (`SignEmojiListener`)**: Create eye-catching shop and warp signs (`[Shop] :diamond: SALE :fire:`) with permission node `vebastickers.emoji.sign`.
+  - **Anvil Item Renaming (`AnvilEmojiListener`)**: Embed emojis directly into weapon, tool, and armor names (`Excalibur :sword:`, `King's Crown :crown:`) with permission `vebastickers.emoji.anvil`.
+  - **Book & Quill (`BookEmojiListener`)**: Author lore books, quest journals, and server rules illustrated with inline emojis (`vebastickers.emoji.book`).
+  - **Private Messaging & Broadcasts (`CommandEmojiListener`)**: Native emoji parsing in `/msg`, `/tell`, `/w`, `/r`, `/bc`, `/broadcast`, and `/me` (`vebastickers.emoji.command`).
+- **PlaceholderAPI & External Plugin Ecosystem (`%veba_...%` & `%vebastickers_...%`)**:
+  - Expose emojis and fallback characters to **TAB**, **Scoreboard plugins** (TitleManager, AnimatedScoreboard), **DeluxeMenus**, **DecentHolograms**, and **LuckPerms** prefixes/suffixes (`[VIP %veba_emoji_star%]`).
+  - Placeholders include `%veba_emoji_<id>%`, `%veba_fallback_<id>%`, `%veba_code_<kod>%`, `%veba_sticker_<id>%`, `%veba_total_stickers%`, `%veba_total_emojis%`, `%veba_player_pack_mode%`, and `%veba_player_language%`.
+- **Out-of-the-Box 100+ Ready-to-Use Emojis**:
+  - Comes pre-bundled with **101 hand-crafted emojis across 6 popular categories** (Smileys, Gestures, Hearts/Symbols, Minecraft RPG/Combat, Food/Drinks, Nature/Miscellaneous). Zero Photoshop work, zero manual YAML typing—plug and play immediately!
+- **Comprehensive Migration Engine `[BETA]` (ItemsAdder, Oraxen, Nexo & Vanilla `font/*.json`)**:
+  - Migrate your entire collection from live plugin folders, local `imports/` ZIPs/folders, or HTTP/Google Drive URLs:
+    - `/vsa import detect` (auto-scans installed `ItemsAdder`, `Oraxen`, `Nexo`, and local `imports/` archives)
+    - `/vsa import <itemsadder|oraxen|nexo|resourcepack> [zip/url/path] [category] [--as auto|emoji|sticker] [--dry-run] [--overwrite]`
+    - `/vsa import rollback [id]` (restores timestamped pre-import snapshots in one command)
+  - Supports `.mcmeta` animated primary-frame extraction, `rows` x `columns` / `chars` bitmap sprite-sheet slicing, smart `--as auto|emoji|sticker` classification, conflict-free PUA/CMD allocation, and the interactive 54-slot **`/vsa` Import & Migration Hub GUI**.
+  - *⚠️ **BETA Notice:** Always back up your `plugins/VebaStickers/` directory and run `--dry-run` before running a live migration.*
+- **Bi-Directional DiscordSRV & Webhook Integration**:
+  - Synchronizes chat visuals between Minecraft and Discord: in-game stickers and emojis render with Discord emojis and rich embeds, while Discord messages reflect in-game as native emojis.
+  - Includes a built-in high-speed standalone Discord Webhook system (`/vsa discord` GUI) for servers without DiscordSRV.
+- **Bedrock Edition Dynamic Atlas Sync**:
+  - Dynamic compilation of Bedrock glyph font sheets (`glyph_E0.png`, `glyph_E1.png`, `glyph_E2.png`, `glyph_F0.png`) packaging 170+ glyphs automatically.
+  - Automatically exports and deploys `VebaStickers_Bedrock.mcpack` into `Geyser-Spigot/packs`.
+  - Touch-friendly Cumulus Form UIs and Geyser Emote button shortcut trigger.
+- **Pure Vanilla Container Isolation**:
+  - Guarantees 100% untouched vanilla chests, double chests, Ender chests, and admin menus. Only the sticker mega vitrin utilizes isolated negative-space font glyphs (`\uF808\uEE01\uF8F0`), preventing global texture overrides.
+- **Interactive Player Onboarding Wizard (`PackPromptMenu`)**:
+  - 27-slot setup wizard offering: **Full HD + Modern GUI**, **Stickers Only (Classic Vanilla Chests)**, or **Skip (Text Mode)** with permanent preference memory.
+  - Administrators and players can instantly purge cache and re-prompt preferences via `/vsa remove-cache [all|<player>]`.
+
+<hr style="border: 0; height: 1px; background: linear-gradient(to right, transparent, rgba(59, 130, 246, 0.4), transparent); margin: 36px 0;" />
+
+## Technical Feature Matrix: VebaStickers 2.0 vs Alternatives
+
+| Feature / Metric | VebaStickers 2.0 | ItemsAdder / Oraxen | YEmojis / Standard Emoji Plugins |
 |---|---|---|---|
-| **Primary Architectural Focus** | **HD Chat Stickers, Emojis & GUI Vitrin** | Complete Server Asset Overhaul (Blocks/Items) | Low-Res 16x16 Text Glyphs |
-| **Container Texture Isolation** | **100% Pure Vanilla Preserved (No global chest overrides)** | Overwrites `generic_54.png` globally | None |
-| **Interactive Player Onboarding** | **27-Slot Setup Wizard (Full GUI vs Vanilla vs Text)** | None / Forced Pack Prompt | Plain Text Prompt |
-| **Live Cache Purge & Reset** | **Instant SHA-1 Purge & In-Game Re-Prompt (`/vsa remove-cache`)** | Manual Server Restart | None |
-| **Client Requirement** | **Zero (100% Vanilla Cross-Platform)** | Zero (Heavy Custom Resource Pack) | Zero |
-| **Supported Minecraft Range** | **1.12.x – 26.x+ (Universal)** | 1.16.5+ or 1.20.4+ | Mostly Modern Only |
-| **Pack Size for 100 Stickers** | **~2.5 MB (Zero-Redundancy Link)** | 35 – 60 MB+ | ~5 MB |
-| **Interactive GUI Showcase** | **2.6x Mega Vitrin (9-Slot Hitbox)** | Standard 1x Slot Grid | Standard 1x Slot Grid |
-| **Burst Sending (Keep Open)** | **Shift + Left Click (Instant Combo)** | Not Supported | Not Supported |
-| **In-Game Upload via URL** | **Instant Live Compile (`/sadmin add`)** | Complex Config & Manual Pack Rebuild | Manual Texture Pack Editing |
-| **Bedrock Crossplay Integration** | **Form UI + `.mcpack` Auto-Push + Emote Hook** | Complex Bedrock Mapping Pipeline | Text-Only or Broken Glyphs |
-| **Restricted Port Delivery** | **4-Tier (HTTP -> Nginx -> Native -> CDN)** | Requires Open Port or External Web Host | Manual Setup |
-| **3D Floating Visuals** | **`TextDisplay` Billboard Hologram** | Particles / ArmorStand Hacks | None |
-| **Legacy 1.12.x HD Quality** | **2048x2048 HD Unicode + OptiFine CIT** | Unsupported / Dropped | Corrupted / 16x16 Pixelated |
-| **Multi-Language (i18n)** | **16 Languages (Auto-Detect Locale)** | Manual Localization | Single Language |
+| **Primary Architectural Focus** | **Unified HD Stickers + Compact Emojis** | Full Server Asset Overhaul (Blocks/Items/Armors) | Low-Res 16x16 Text Glyphs Only |
+| **Zero-Pack Fallback (No Broken `□`)** | **Native Unicode (`🔥`, `💀`, `❤`) or Badge** | Broken square box `□` or complex manual configs | None (Pure Unicode only or broken box) |
+| **Container Texture Isolation** | **100% Pure Vanilla Preserved (Zero chest overwrite)** | Overwrites `generic_54.png` globally | None |
+| **Interactive Onboarding Wizard** | **27-Slot Setup Wizard (Full GUI / Vanilla Chest / Text)** | None / Forced Pack Prompt | Plain Text Prompt |
+| **Live Cache Purge & Choice Reset** | **Instant SHA-1 Purge & In-Game Re-Prompt (`/vsa remove-cache`)**| Manual Server Restart Required | None |
+| **Client Requirement** | **Zero (100% Vanilla Cross-Platform)** | Zero (Requires 30–70 MB+ Resource Pack) | Zero |
+| **Supported Minecraft Range** | **1.12.x – 26.x+ Game Drops (Universal)** | 1.16.5+ or 1.20.4+ | Mostly Modern 1.19+ Only |
+| **Pack Size for 100 Emojis + 70 Stickers** | **~2.5 MB (Zero-Redundancy Linker)** | 35 – 70 MB+ | ~5 – 10 MB |
+| **Built-in Ready Emojis** | **101 Emojis + 71 Stickers Out-of-the-Box** | None (User must source assets) | Few or low-res emojis |
+| **Universal In-Game Ecosystem** | **Chat, Signs, Anvils, Books, Private Messages** | Chat & Inventories | Chat Only |
+| **PlaceholderAPI Integration** | **TAB, Scoreboards, Holograms, DeluxeMenus, LP** | Custom syntax | Partial |
+| **Comprehensive Migration Engine `[BETA]`** | **ItemsAdder, Oraxen, Nexo & Vanilla `font/*.json` (`/vsa` Hub, `--dry-run`, Rollback)** | Not Applicable | None |
+| **Discord Bridge** | **Bi-directional DiscordSRV + Standalone Webhook** | DiscordSRV manual hook | None |
+| **Bedrock Crossplay Integration** | **Native Form UI + Auto `.mcpack` Push + Emote Hook** | Complex Bedrock Toolchain | Text-Only or Broken Glyphs |
+| **Restricted Port Delivery** | **4-Tier (HTTP -> SSL Reverse Proxy -> Native -> CDN)** | Requires Open Port or External Web Host | Manual Setup |
+| **3D Floating Visuals** | **`TextDisplay` Billboard Head Hologram (Java)** | Heavy ArmorStand / Particle hacks | None |
+| **Multi-Language (i18n)** | **16 Languages (Auto-Detect Player Locale)** | Manual Translation | Single Language |
 
 <hr style="border: 0; height: 1px; background: linear-gradient(to right, transparent, rgba(59, 130, 246, 0.4), transparent); margin: 36px 0;" />
 
@@ -87,34 +125,56 @@ VebaStickers respects your players' visual preferences. Instead of forcing heavy
   </tr>
 </table>
 
-### The Four Setup Options Explained:
+### The Setup Modes Explained:
 1. **Full HD + Modern GUI (Slot 11)**:
    - Downloads the complete resource pack.
-   - Enables HD chat stickers, modern neon inventory window frames, and custom vector icons.
-   - Recommended for players who want the ultimate, cutting-edge visual overhaul.
+   - Enables HD chat stickers, emojis, modern neon inventory window frames, and custom vector icons.
+   - Recommended for players who want the ultimate cutting-edge visual overhaul.
 2. **Stickers Only - Vanilla GUI (Slot 13)**:
-   - Downloads the sticker resource pack for chat and item slots.
-   - **Preserves 100% classic vanilla Minecraft chests**: All GUI menus remain standard vanilla double chests with classic icons (Nether Star, Emerald, Clock, Arrow), while the stickers inside remain full HD emojis!
-3. **Skip Download - Text Mode (Slot 15)**:
+   - Downloads the sticker & emoji resource pack for chat and item slots.
+   - **Preserves 100% classic vanilla Minecraft chests**: All GUI menus remain standard vanilla double chests with classic icons (Nether Star, Emerald, Clock, Arrow), while stickers and emojis remain full HD!
+3. **Skip Download - Text Mode with Zero-Pack Fallback (Slot 15)**:
    - Declines the resource pack download.
-   - Stickers display as clean fallback text codes (e.g. `:pepe:`) in chat with interactive hover badges. Zero download overhead or network lag.
+   - Emojis automatically render as **native Minecraft Unicode symbols** (`🔥`, `💀`, `❤`) or formatted fallback text (`:pepe:`) with rich hover tooltips. Zero download overhead, zero network lag, and **zero broken `□` boxes**!
 4. **Remember My Preference Toggle (Slot 22)**:
    - Allows players to toggle whether the server should remember their decision permanently or re-prompt them upon each login.
    - Players can re-open this menu at any time by running `/sticker pack`!
 
-### Dynamic Cache Purge & Preference Reset (`/vebasticker remove-cache`):
-- When an administrator runs `/vsa remove-cache` or `/vebasticker remove-cache`, the plugin:
-  1. Purges cached SHA-1 checksums and regenerates fresh assets.
-  2. Sends an unbind packet to the client (`Player.removeResourcePacks()`) to unload the old pack.
-  3. Completely wipes the player's stored decision (`pack_decision` and `has_prompted_pack`).
-  4. Immediately opens the **Pack Prompt Onboarding Wizard** so the player can choose their preferred mode again on-the-spot!
-  5. Supports `/vsa remove-cache all` (prompts all online players) or `/vsa remove-cache <player>` (supports online and offline player profiles).
+<!-- 📸 Not (modrinth/ss_01_pack_prompt_menu.png): Yukarıdaki 4'lü PackPromptMenu görsellerini v2.0 ile yenilemek isterseniz yukarıdaki <table> içindeki <img src="..."> linklerini güncelleyebilirsiniz. -->
 
 <hr style="border: 0; height: 1px; background: linear-gradient(to right, transparent, rgba(59, 130, 246, 0.4), transparent); margin: 36px 0;" />
 
-## Dual Display Modes: 28-Slot WhatsApp Grid & 3x3 Mega Vitrin & Bedrock Gui
+## Dedicated Visual Browsing: Emojis (`/emoji`) & Stickers (`/sticker`)
 
-Players can effortlessly switch between two distinct browsing experiences using the in-game display mode toggle:
+VebaStickers 2.0 provides two distinct, tailored user interfaces for emojis and stickers:
+
+### 1. Dedicated Interactive Emoji Picker (`/emoji`, `/e`)
+- **54-Slot Categorized Grid**: Browse 101+ built-in emojis organized across 6 distinct categories.
+- **One-Click Chat Insertion**: Click any emoji to instantly paste or send it to chat.
+- **Shift + Click Burst Send**: Keep the menu open and send continuous combos.
+- **Search & Filter**: Search emojis instantly by code or keyword (`/emoji search <query>`).
+
+<table align="center" width="100%">
+  <tr>
+    <th style="text-align:center;">54-Slot Unified Emoji Picker GUI (<code>/emoji</code>)</th>
+  </tr>
+  <tr>
+    <td align="center">
+      <br />
+      <img src="https://img.shields.io/badge/%F0%9F%93%B8_Screenshot-Coming_Soon...-1E293B?style=for-the-badge&logo=modrinth&logoColor=00AF5C" alt="54-Slot Emoji Picker Screenshot Coming Soon" />
+      <br /><br />
+      <em>Preview of the 6-category, 101+ built-in emoji picker menu with live search — <strong>coming soon...</strong></em>
+      <br /><br />
+    </td>
+  </tr>
+</table>
+<!-- 📸 Görsel 2 (modrinth/ss_02_emoji_menu.png): Oyunda /emoji açıp 6 kategori + 101 emojiyi çekin, sonra yukarıdaki <td> içeriğini şu satırla değiştirin:
+      <img src="GÖRSEL_URL_BURAYA" width="700" alt="54-Slot Unified Emoji Menu" />
+-->
+
+---
+
+### 2. WhatsApp-Style Sticker Gallery & 3x3 Mega Vitrin (`/sticker`)
 
 <table align="center" width="100%">
   <tr>
@@ -127,7 +187,220 @@ Players can effortlessly switch between two distinct browsing experiences using 
   </tr>
 </table>
 
-<h3 align="center">Bedrock Edition UI Showcase</h3>
+- **WhatsApp Gallery (28 Slots)**: Dense catalog layout designed for large sticker collections with category tabs, favorites filter, recents list, sound toggles, and live search.
+- **3x3 Mega Vitrin**: Centers the selected sticker at **2.6x scale** surrounded by an invisible **9-slot interactive hitbox**—clicking anywhere in the 3x3 grid triggers the sticker immediately.
+
+<!-- 📸 Not (modrinth/ss_03_sticker_gallery.png): Yukarıdaki WhatsApp Galeri & 3x3 Mega Vitrin görsellerini v2.0 ile yenilemek isterseniz yukarıdaki <table> içindeki <img src="..."> linklerini güncelleyebilirsiniz. -->
+
+<hr style="border: 0; height: 1px; background: linear-gradient(to right, transparent, rgba(59, 130, 246, 0.4), transparent); margin: 36px 0;" />
+
+## Zero-Pack Fallback Engine: No More Broken Boxes (`□`)
+
+One of the greatest historical flaws in Minecraft resource pack plugins is the dreaded "missing glyph box" (`□`). When a player does not download the pack, custom unicode characters appear as ugly missing squares.
+
+VebaStickers 2.0 solves this permanently with its **Dual-View Zero-Pack Fallback Engine**:
+
+| Viewing Player Status | What They See in Chat / Signs / Menus | Technical Rendering |
+|---|---|---|
+| **Resource Pack Installed** | **Crystal-clear 128x128 Retina HD Glyph** | Custom Unicode (`\uE201`) mapped to HD texture |
+| **Resource Pack Skipped (Zero-Pack)** | **Original Native Minecraft Unicode** (`🔥`, `💀`, `❤`, `⭐`, `⚔️`) | Native UTF-8 font character with hover badge |
+| **Legacy / Vanilla Clients** | **Text Code + Interactive Tooltip** (`:fire:`) | Fallback text with click-to-copy & author hover card |
+
+<table align="center" width="100%">
+  <tr>
+    <th style="text-align:center;">Zero-Pack Fallback: Resource Pack vs Text Mode Comparison</th>
+  </tr>
+  <tr>
+    <td align="center">
+      <br />
+      <img src="https://img.shields.io/badge/%F0%9F%93%B8_Screenshot-Coming_Soon...-1E293B?style=for-the-badge&logo=modrinth&logoColor=00AF5C" alt="Zero-Pack Fallback Comparison Screenshot Coming Soon" />
+      <br /><br />
+      <em>Side-by-side preview (HD Pack Client vs Zero-Pack Native Unicode Client) — <strong>coming soon...</strong></em>
+      <br /><br />
+    </td>
+  </tr>
+</table>
+<!-- 📸 Görsel 4 (modrinth/ss_04_zero_pack_fallback.png): Paketli + paketsiz iki istemcide :fire: :diamond: yan yana çekin, sonra yukarıdaki <td> içeriğini şu satırla değiştirin:
+      <img src="GÖRSEL_URL_BURAYA" width="700" alt="Zero-Pack Fallback Side-by-Side Comparison" />
+-->
+
+<hr style="border: 0; height: 1px; background: linear-gradient(to right, transparent, rgba(59, 130, 246, 0.4), transparent); margin: 36px 0;" />
+
+## Universal In-Game Ecosystem (Signs, Anvils, Books & Commands)
+
+VebaStickers 2.0 brings emojis beyond chat into every facet of Minecraft gameplay:
+
+1. **Sign Emojis (`SignEmojiListener`)**:
+   - Write `:diamond:`, `:fire:`, `:star:`, or `:sword:` on any sign.
+   - Automatically converted on placement and fully permission-guarded (`vebastickers.emoji.sign`).
+2. **Anvil Item Renaming (`AnvilEmojiListener`)**:
+   - Add epic emoji icons to custom enchanted weapons, armor sets, and server rewards (`Excalibur :sword:`, `Crown :crown:`).
+   - Fully protected by `vebastickers.emoji.anvil` to prevent unauthorized naming.
+3. **Book & Quill Authoring (`BookEmojiListener`)**:
+   - Illustrate server guidebooks, quest journals, and rules with inline emojis (`vebastickers.emoji.book`).
+4. **Private Messaging & Broadcasts (`CommandEmojiListener`)**:
+   - Seamless emoji parsing in `/msg`, `/tell`, `/w`, `/r`, `/bc`, `/broadcast`, and `/me` commands (`vebastickers.emoji.command`).
+
+<table align="center" width="100%">
+  <tr>
+    <th style="text-align:center;">Universal In-Game Emojis (Signs, Anvils, Books &amp; Private Messages)</th>
+  </tr>
+  <tr>
+    <td align="center">
+      <br />
+      <img src="https://img.shields.io/badge/%F0%9F%93%B8_Screenshot-Coming_Soon...-1E293B?style=for-the-badge&logo=modrinth&logoColor=00AF5C" alt="Universal In-Game Ecosystem Screenshot Coming Soon" />
+      <br /><br />
+      <em>In-game showcase of emojis rendered on shop signs, anvil-renamed weapons, books, and <code>/msg</code> — <strong>coming soon...</strong></em>
+      <br /><br />
+    </td>
+  </tr>
+</table>
+<!-- 📸 Görsel 5 (modrinth/ss_05_universal_ingame.png): Tabela + Örs kılıç ismi + Kitap + /msg kolajını çekin, sonra yukarıdaki <td> içeriğini şu satırla değiştirin:
+      <img src="GÖRSEL_URL_BURAYA" width="700" alt="Universal In-Game Ecosystem" />
+-->
+
+<hr style="border: 0; height: 1px; background: linear-gradient(to right, transparent, rgba(59, 130, 246, 0.4), transparent); margin: 36px 0;" />
+
+## PlaceholderAPI & External Ecosystem Integration
+
+Enhance your entire server's user interface by injecting VebaStickers emojis and stickers into any plugin that supports PlaceholderAPI:
+
+### Supported Placeholders:
+- `%veba_emoji_<id>%`: Returns the HD resource pack glyph (`\uE201`).
+- `%veba_fallback_<id>%`: Returns the native Unicode fallback character (`🔥`).
+- `%veba_code_<kod>%`: Automatically parses `:fire:` or `fire` into the appropriate glyph.
+- `%veba_sticker_<id>%`: Returns the sticker font glyph (`\uE101`).
+- `%veba_total_stickers%`: Total number of loaded stickers.
+- `%veba_total_emojis%`: Total number of loaded emojis.
+- `%veba_player_pack_mode%`: Current pack mode of player (`FULL_HD`, `STICKERS_ONLY`, `TEXT_ONLY`).
+- `%veba_player_language%`: Active language code of the player (e.g., `en`, `tr`, `de`).
+
+### Popular Integrations:
+- **TAB Plugin**: Render verified badges, VIP crowns, hearts, and ping icons directly next to player names.
+- **Scoreboards**: Place vibrant coin, gem, level, and skull icons on sidebars.
+- **LuckPerms**: Add emojis directly to prefixes and suffixes (`[VIP %veba_emoji_star%] PlayerName`).
+- **Holograms & Menus**: Enhance DeluxeMenus and DecentHolograms with animated visual markers.
+
+<table align="center" width="100%">
+  <tr>
+    <th style="text-align:center;">TAB List &amp; Scoreboard Showcase (PlaceholderAPI)</th>
+  </tr>
+  <tr>
+    <td align="center">
+      <br />
+      <img src="https://img.shields.io/badge/%F0%9F%93%B8_Screenshot-Coming_Soon...-1E293B?style=for-the-badge&logo=modrinth&logoColor=00AF5C" alt="PlaceholderAPI TAB and Scoreboard Screenshot Coming Soon" />
+      <br /><br />
+      <em>Live TAB player list and sidebar scoreboard powered by <code>%veba_emoji_&lt;id&gt;%</code> — <strong>coming soon...</strong></em>
+      <br /><br />
+    </td>
+  </tr>
+</table>
+<!-- 📸 Görsel 6 (modrinth/ss_06_papi_tab_scoreboard.png): TAB + Scoreboard yanına %veba_emoji_star% vb. koyup çekin, sonra yukarıdaki <td> içeriğini şu satırla değiştirin:
+      <img src="GÖRSEL_URL_BURAYA" width="700" alt="TAB and Scoreboard PlaceholderAPI Integration" />
+-->
+
+<hr style="border: 0; height: 1px; background: linear-gradient(to right, transparent, rgba(59, 130, 246, 0.4), transparent); margin: 36px 0;" />
+
+## Smart Chat Tab-Completion & Emoticon Auto-Conversion
+
+- **Interactive Tab-Completion**: Typing `:s` in chat automatically suggests matching emojis and stickers (`:smile:`, `:star:`, `:sword:`, `:sob:`), making typing effortless.
+- **Instant Smiley Transformation**: Classic text emoticons are automatically transformed into vibrant emojis:
+  - `:)` / `:-)` ➔ `:smile:`
+  - `:D` / `:-D` ➔ `:laugh:`
+  - `<3` ➔ `:heart:`
+  - `;)` ➔ `:wink:`
+  - `:-P` / `:p` ➔ `:tongue:`
+  - `:(` ➔ `:sad:`
+
+<table align="center" width="100%">
+  <tr>
+    <th style="text-align:center;">Chat Tab-Completion &amp; Automatic Emoticon Conversion</th>
+  </tr>
+  <tr>
+    <td align="center">
+      <br />
+      <img src="https://img.shields.io/badge/%F0%9F%93%B8_Screenshot-Coming_Soon...-1E293B?style=for-the-badge&logo=modrinth&logoColor=00AF5C" alt="Chat Tab-Completion Screenshot Coming Soon" />
+      <br /><br />
+      <em>Interactive <code>:s</code> chat suggestions and instant <code>:)</code> auto-replacement preview — <strong>coming soon...</strong></em>
+      <br /><br />
+    </td>
+  </tr>
+</table>
+<!-- 📸 Görsel 7 (modrinth/ss_07_chat_autocomplete.png): Sohbette :s TAB öneri kutusu ve :) -> emoji dönüşümünü çekin, sonra yukarıdaki <td> içeriğini şu satırla değiştirin:
+      <img src="GÖRSEL_URL_BURAYA" width="700" alt="Smart Chat Autocomplete and Emoticon Conversion" />
+-->
+
+<hr style="border: 0; height: 1px; background: linear-gradient(to right, transparent, rgba(59, 130, 246, 0.4), transparent); margin: 36px 0;" />
+
+## Bi-Directional DiscordSRV & Webhook Bridge
+
+Bridge the visual gap between your Minecraft server and Discord community:
+- **In-Game to Discord**: When players send stickers or emojis in Minecraft, they render seamlessly on Discord via DiscordSRV rich embeds or standalone webhooks.
+- **Discord to In-Game**: Emojis sent by Discord members are automatically mapped to in-game VebaStickers glyphs in chat.
+- **Standalone Webhook Mode**: If your server doesn't use DiscordSRV, VebaStickers includes its own async HTTP webhook dispatcher with avatar rendering, customizable bot names, and rich embed toggles (`/vsa discord` GUI).
+
+<table align="center" width="100%">
+  <tr>
+    <th style="text-align:center;">Discord Webhook &amp; Rich Embed Mirroring</th>
+  </tr>
+  <tr>
+    <td align="center">
+      <br />
+      <img src="https://img.shields.io/badge/%F0%9F%93%B8_Screenshot-Coming_Soon...-1E293B?style=for-the-badge&logo=modrinth&logoColor=00AF5C" alt="Discord Webhook Bridge Screenshot Coming Soon" />
+      <br /><br />
+      <em>Side-by-side preview of Minecraft chat and 3D avatar / sticker rich embeds in Discord — <strong>coming soon...</strong></em>
+      <br /><br />
+    </td>
+  </tr>
+</table>
+<!-- 📸 Görsel 8 (modrinth/ss_08_discord_bridge.png): Minecraft sohbeti + Discord kanalındaki embed görüntüsünü çekin, sonra yukarıdaki <td> içeriğini şu satırla değiştirin:
+      <img src="GÖRSEL_URL_BURAYA" width="700" alt="Discord Webhook and Bridge Showcase" />
+-->
+
+<hr style="border: 0; height: 1px; background: linear-gradient(to right, transparent, rgba(59, 130, 246, 0.4), transparent); margin: 36px 0;" />
+
+## Comprehensive Migration Engine `[BETA]` (ItemsAdder, Oraxen, Nexo & Vanilla Packs)
+
+> ⚠️ **BETA Notice — Please Back Up Before Migrating:**  
+> *The automated migration & pack importer engine is currently marked **BETA**. Third-party ItemsAdder, Oraxen, Nexo, and custom resource packs vary widely in YAML syntax and folder structure. To prevent any unexpected changes or data loss, **always create a manual backup of your `plugins/VebaStickers/` folder** (and source plugin configs/packs) before running a live import, and run **`--dry-run`** (or **Dry-Run Preview** inside `/vsa`) first. Live imports also store automatic rollback snapshots (`/vsa import rollback [id]`).*
+
+Switching to VebaStickers has never been easier. Don't waste hours reconfiguring hundreds of textures:
+- **Auto-Detection (`/vsa import detect`)**:
+  - Scans `plugins/ItemsAdder`, `plugins/Oraxen`, `plugins/Nexo`, and `plugins/VebaStickers/imports/` automatically and prints clickable dry-run or live migration actions.
+- **ItemsAdder, Oraxen, Nexo & Vanilla `font/*.json` Support**:
+  - **ItemsAdder**: Parses `font_images` & `contents/<ns>/configs/*.yml`, resolves `contents/<ns>/resourcepack/` textures, and preserves permissions & `scale_ratio`.
+  - **Oraxen & Nexo**: Scans `glyphs/*.yml` (`pack/textures` & `pack/assets`), preserves `chat.placeholders`, and slices `rows` x `columns` sprite sheets.
+  - **Vanilla Resource Packs & URLs**: Parses `assets/*/font/*.json` bitmap `chars` grids and supports remote HTTP/Google Drive ZIPs or local folders/ZIPs (`/vsa import <itemsadder|oraxen|nexo|resourcepack> [zip/url/path] [category]`).
+- **Animated `.mcmeta`, Sprite-Sheet Slicing & Smart Classification (`--as auto|emoji|sticker`)**:
+  - Extracts primary frames from animated `.mcmeta` vertical strips, slices multi-glyph bitmap sheets while skipping empty cells, and routes compact glyphs to `emojis.yml` and HD graphics to `stickers.yml` (or forces `--as emoji` / `--as sticker`).
+- **Safe Preview & Snapshot Rollback (`--dry-run`, `--overwrite`, `/vsa import rollback`)**:
+  - Test any migration without writing to disk via `--dry-run`, update existing entries cleanly with `--overwrite`, and undo any import via `/vsa import rollback [id]`.
+- **Interactive `/vsa` Import & Migration Hub GUI**:
+  - Manage detected plugins, browse local `imports/` files, cycle `--as` / `--dry-run` modes, and trigger one-click rollbacks directly from the 54-slot `/vsa` dashboard.
+
+<table align="center" width="100%">
+  <tr>
+    <th style="text-align:center;">Admin Dashboard &amp; Import &amp; Migration Hub (<code>/vsa</code>)</th>
+  </tr>
+  <tr>
+    <td align="center">
+      <br />
+      <img src="https://img.shields.io/badge/%F0%9F%93%B8_Screenshot-Coming_Soon...-1E293B?style=for-the-badge&logo=modrinth&logoColor=00AF5C" alt="Admin Dashboard Importer Screenshot Coming Soon" />
+      <br /><br />
+      <em>Preview of the 15-view admin suite and interactive ItemsAdder / Oraxen / Nexo / Vanilla migration hub — <strong>coming soon...</strong></em>
+      <br /><br />
+    </td>
+  </tr>
+</table>
+<!-- 📸 Görsel 9 (modrinth/ss_09_admin_importer.png): /vsa panelindeki ItemsAdder/Oraxen içe aktarma veya /vsa discord ekranını çekin, sonra yukarıdaki <td> içeriğini şu satırla değiştirin:
+      <img src="GÖRSEL_URL_BURAYA" width="700" alt="Admin Dashboard and One-Click Importer" />
+-->
+
+<hr style="border: 0; height: 1px; background: linear-gradient(to right, transparent, rgba(59, 130, 246, 0.4), transparent); margin: 36px 0;" />
+
+## Cross-Platform Bedrock Crossplay (GeyserMC & Floodgate Native)
+
+<h3 align="center">Bedrock Edition UI & Crossplay</h3>
 <table align="center" width="100%">
   <tr>
     <td align="center" width="33%"><img src="https://cdn.modrinth.com/data/cached_images/b9ae74ae180bacd0a60c4e09ec2da1e39be595ca.jpeg" width="300" alt="Bedrock UI 1"/></td>
@@ -136,133 +409,18 @@ Players can effortlessly switch between two distinct browsing experiences using 
   </tr>
 </table>
 
+- **Automated `.mcpack` Generation**: Automatically compiles Bedrock font sheets (`glyph_E0.png` through `glyph_F0.png`) and pushes `VebaStickers_Bedrock.mcpack` directly into Geyser's `packs/` folder.
+- **Native Bedrock Form UI**: Bedrock players interact with mobile/console-friendly Cumulus Form UIs instead of awkward Java inventory windows.
+- **Geyser Emote Button Trigger**: Tapping the Emote button on mobile or console immediately opens the sticker & emoji catalog.
+- **3D Entity Glitch Guard**: 3D floating TextDisplay holograms are automatically filtered for Bedrock clients, preventing client-side entity desyncs.
 
-### 1. WhatsApp-Style 28-Slot Gallery Grid (`/sticker`)
-- A dense, multi-sticker layout optimized for rapid chatting and extensive sticker collections.
-- Displays 28 stickers per page with category navigation tabs, favorites filter, recents list, sound toggles, and live search.
-- When **Stickers Only** mode is selected, this menu renders inside a 100% authentic vanilla Minecraft chest!
-
-### 2. 3x3 Mega Vitrin Showcase
-- Enlarges the selected sticker to **2.6x scale**, commanding center stage.
-- **Continuous 9-Slot Clickable Hitbox**: The surrounding 8 slots act as empty canvas slots while mapping directly to the center sticker. Clicking anywhere within the 3x3 area sends the sticker immediately!
-- **Pure Container Isolation**: Uses zero-width negative-space font glyphs (`\uF808\uEE01\uF8F0`) to render the isolated neon frame, leaving normal survival chests completely untouched.
-- **Clean Title Bar**: Clean breadcrumb header (e.g. `Stickers » Catalog`) without unsightly text suffixes.
+<!-- 📸 Not (modrinth/ss_10_bedrock_geyser.png): Yukarıdaki Bedrock Edition UI görsellerini v2.0 ile yenilemek isterseniz yukarıdaki <table> içindeki <img src="..."> linklerini güncelleyebilirsiniz. -->
 
 <hr style="border: 0; height: 1px; background: linear-gradient(to right, transparent, rgba(59, 130, 246, 0.4), transparent); margin: 36px 0;" />
 
-## Architecture & Technical Pipeline Roadmap
-
-<table width="100%" style="border-collapse: collapse; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 8px; margin: 24px 0; overflow: hidden;">
-  <thead>
-    <tr style="background: rgba(37, 99, 235, 0.15);">
-      <th style="padding: 12px 16px; text-align: left; border-bottom: 1px solid rgba(255, 255, 255, 0.1); font-size: 1.05em; color: #60a5fa;">Pipeline Stage</th>
-      <th style="padding: 12px 16px; text-align: left; border-bottom: 1px solid rgba(255, 255, 255, 0.1); font-size: 1.05em; color: #60a5fa;">Technical Operation</th>
-      <th style="padding: 12px 16px; text-align: left; border-bottom: 1px solid rgba(255, 255, 255, 0.1); font-size: 1.05em; color: #60a5fa;">Target Runtime</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td style="padding: 14px 16px; border-bottom: 1px solid rgba(255, 255, 255, 0.07); vertical-align: top; font-weight: bold; color: #93c5fd;">
-        Stage 1: Asset Ingestion & Retina Processing
-      </td>
-      <td style="padding: 14px 16px; border-bottom: 1px solid rgba(255, 255, 255, 0.07); vertical-align: top;">
-        Ingests image via live URL (<code>/sadmin add</code>) or directory sync. Resamples to a crisp 128x128 Retina PNG with aspect ratio preservation and transparent alpha-channel borders.
-      </td>
-      <td style="padding: 14px 16px; border-bottom: 1px solid rgba(255, 255, 255, 0.07); vertical-align: top;">
-        <code>Async Background Thread</code>
-      </td>
-    </tr>
-    <tr>
-      <td style="padding: 14px 16px; border-bottom: 1px solid rgba(255, 255, 255, 0.07); vertical-align: top; font-weight: bold; color: #34d399;">
-        Stage 2: Zero-Redundancy Linker
-      </td>
-      <td style="padding: 14px 16px; border-bottom: 1px solid rgba(255, 255, 255, 0.07); vertical-align: top;">
-        Maintains a single physical PNG on disk. Simultaneously links model JSONs, 2.6x Mega vitrin models, modern items definitions, and OptiFine CIT rules to this master texture without file duplication.
-      </td>
-      <td style="padding: 14px 16px; border-bottom: 1px solid rgba(255, 255, 255, 0.07); vertical-align: top;">
-        <code>Unified Texture Storage</code>
-      </td>
-    </tr>
-    <tr>
-      <td style="padding: 14px 16px; border-bottom: 1px solid rgba(255, 255, 255, 0.07); vertical-align: top; font-weight: bold; color: #c084fc;">
-        Stage 3: Multi-Era Adaptive Compilation
-      </td>
-      <td style="padding: 14px 16px; border-bottom: 1px solid rgba(255, 255, 255, 0.07); vertical-align: top;">
-        Generates 1.21.4+ <code>range_dispatch</code> items definitions, 1.16–1.20 custom model data predicates, 2048x2048 <code>unicode_page_e1.png</code> HD sheets for 1.12.x, and in-memory virtual <code>textures/items/</code> streaming.
-      </td>
-      <td style="padding: 14px 16px; border-bottom: 1px solid rgba(255, 255, 255, 0.07); vertical-align: top;">
-        <code>Universal Resource Pack</code>
-      </td>
-    </tr>
-    <tr>
-      <td style="padding: 14px 16px; vertical-align: top; font-weight: bold; color: #fb923c;">
-        Stage 4: Automated Distribution & Crossplay
-      </td>
-      <td style="padding: 14px 16px; vertical-align: top;">
-        Serves pack through 4-tier network failover (Embedded HTTP ports 8085-8095, Nginx SSL, native server.properties, external CDN). Pushes compiled <code>.mcpack</code> directly into GeyserMC packs directory.
-      </td>
-      <td style="padding: 14px 16px; vertical-align: top;">
-        <code>Java & Bedrock Clients</code>
-      </td>
-    </tr>
-  </tbody>
-</table>
-
-
-### 1. Zero-Redundancy Texture Linking & Universal Pack
-- **Single Source of Truth**: All stickers are compiled into standard 128x128 Retina PNGs at `assets/minecraft/textures/item/stickers/<id>.png`.
-- **Deduplicated Linking**:
-  - `models/item/stickers/<id>.json` references `"minecraft:item/stickers/<id>"`
-  - `models/item/stickers/<id>_mega.json` (2.6x scale) references `"minecraft:item/stickers/<id>"`
-  - `font/default.json` references `"minecraft:item/stickers/<id>.png"`
-  - `items/paper.json` (1.21.4+ `range_dispatch`) references `"minecraft:item/stickers/<id>"`
-  - `mcpatcher/cit/stickers/<id>.properties` (OptiFine CIT) references `"minecraft:item/stickers/<id>"`
-- **Virtual Zip Entry Streaming**: To support 1.12.x clients searching for the pre-flattening plural `textures/items/` path, `ZipOutputStream` streams a virtual entry on the fly—**costing 0 bytes of extra disk space**.
-- **Universal Metadata (`pack.mcmeta`)**:
-  ```json
-  {
-    "pack": {
-      "pack_format": 3,
-      "supported_formats": {
-        "min_inclusive": 3,
-        "max_inclusive": 99
-      },
-      "description": "§d§lVebaStickers §7- Universal HD Pack (1.12.x - 26.x+)"
-    }
-  }
-  ```
-  - 1.12.x clients see native `pack_format: 3` and load without warnings.
-  - 1.20.2 through 26.x+ Game Drops clients recognize `supported_formats` and load seamlessly with zero red incompatibility screens.
-
-### 2. Dual-Font Bridge for 1.12.x Clients
-Minecraft 1.12.x lacks JSON bitmap font providers (`font/default.json`). VebaStickers overcomes this with an algorithmic **HD Unicode Sheet Generator**:
-- Compiles active stickers into a crystal-clear 2048x2048 ARGB sheet (`unicode_page_e1.png`, `unicode_page_f0.png`).
-- Maps each character (e.g. `\uE101`) to a 128x128 cell in a 16x16 grid.
-- **Zero-Message Conversion**: Both modern and 1.12 clients receive the same unicode in chat, rendering identical HD graphics natively.
-
-### 3. Dual-Engine Chat Interception
-- **Paper / Purpur / Folia Engine (`AsyncChatEvent`)**: Asynchronous, non-blocking chat pipeline using Adventure `Component` and custom `ChatRenderer` implementations. Zero main-thread lag even under high player traffic.
-- **Spigot Engine (`AsyncPlayerChatEvent`)**: High-compatibility thread-safe fallback pipeline for vanilla Spigot and CraftBukkit servers.
-
-### 4. 4-Tier Resilient Pack Delivery Pipeline
-
-| Priority Tier | Delivery Mechanism | Configuration Key | Environment & Fallback Condition |
-|---|---|---|---|
-| **Tier 1** | **Embedded Micro HTTP Server** | `http-server.enabled: true` | Direct HTTP delivery with port auto-scan & failover (ports 8085-8095). |
-| **Tier 2** | **Nginx / Reverse Proxy / SSL** | `http-server.public-url` | Custom domain delivery via SSL/TLS reverse proxy (`https://pack.domain.com`). |
-| **Tier 3** | **server.properties Native Handshake** | `pack-delivery.strategy: AUTO` | Writes native `resource-pack=` and SHA-1 settings for restricted shared hosts. |
-| **Tier 4** | **External CDN Fallback** | `pack-delivery.fallback-url` | Secondary download link for Cloudflare R2, AWS S3, or GitHub Releases. |
-
-- **HTTP Range Requests (HTTP 206)**: Allows resumption of interrupted downloads.
-- **ETag & 304 Not Modified Caching**: Eliminates redundant network transfers when pack content hasn't changed.
-- **ViaVersion Protocol Detection**: Dynamically appends client protocol diagnostics (`?proto=340&target=legacy` or `?proto=769&target=modern`).
-
-<hr style="border: 0; height: 1px; background: linear-gradient(to right, transparent, rgba(59, 130, 246, 0.4), transparent); margin: 36px 0;" />
-
-## In-Game Player Experience
+## In-Game Player Experience & Visual Enhancements
 
 ### Chat Graphics & Inline Codes
-
 <table align="center">
   <tr>
     <th style="text-align:center">Java Edition Chat</th>
@@ -274,23 +432,7 @@ Minecraft 1.12.x lacks JSON bitmap font providers (`font/default.json`). VebaSti
   </tr>
 </table>
 
-- **Full-Scale HD Stickers**: Send standalone stickers or insert `:sticker_code:` inline anywhere within standard sentences.
-- **Smart Emoticon Conversion**: Automatically converts standard smileys (`:)`, `<3`, `:fire:`, `;)`) into vibrant custom stickers.
-- **Rich Hover Tooltips**: Displays interactive hover cards showing sticker title, category, required permissions, and author.
-- **Click Actions**: Configure stickers to suggest or run commands when clicked in chat.
-- **Sticker Mute/Toggle (`/sticker toggle`)**: Players can individually toggle sticker visibility without affecting others.
-
-### GUI Catalogs & Burst Send
-
-- **Shift + Left Click ("Burst Send")**: Send stickers repeatedly without closing the menu.
-- **Normal Left Click**: Sends sticker to chat and closes menu.
-- **Right Click**: Adds or removes sticker from personal favorites (`/sticker favorites`).
-- **Interactive Book Catalog (`/sbook`)**: Browse stickers in an interactive book interface.
-- **Double-Tap 'F' Shortcut**: Double-tapping the offhand swap key ('F') with empty hands opens the sticker catalog instantly.
-- **Real-Time Search (`/sticker search <query>`)**: Instant search filtering by name, ID, or chat code.
-
 ### 3D Floating Holograms (Java Edition)
-
 <table align="center">
   <tr>
     <th style="text-align:center">3D Billboard Hologram</th>
@@ -301,13 +443,11 @@ Minecraft 1.12.x lacks JSON bitmap font providers (`font/default.json`). VebaSti
 </table>
 
 - Spawns a floating 3D `TextDisplay` entity above the player's head upon sending a sticker.
-- **Billboard Orientation**: Always faces nearby viewers automatically.
-- **Smooth Bobbing Animation**: Gentle vertical motion without jerky teleportation.
-- **Sender Hiding (`hide-from-sender: true`)**: Keeps the sender's own vision clear.
-- **Ghost Entity Prevention**: Clean entity removal on chunk unload, player disconnect, or server reload.
+- **Billboard Orientation**: Automatically turns to face viewers from every angle.
+- **Gentle Bobbing Animation**: Smooth vertical wave motion.
+- **Sender Hiding (`hide-from-sender: true`)**: Keeps sender's field of view completely clean.
 
 ### Multi-Language Localization (16 Languages)
-
 <table align="center">
   <tr>
     <th style="text-align:center">Supported Languages Catalog</th>
@@ -317,12 +457,12 @@ Minecraft 1.12.x lacks JSON bitmap font providers (`font/default.json`). VebaSti
   </tr>
 </table>
 
-Built-in support for 16 languages with automatic client locale detection (`per-player-language: true`):  
+Auto-detects player client locale (`per-player-language: true`) or allows manual selection via `/sticker lang`:  
 `en` (English), `tr` (Turkish), `de` (German), `es` (Spanish), `fr` (French), `pt` (Portuguese), `ru` (Russian), `zh` (Chinese), `ja` (Japanese), `ko` (Korean), `it` (Italian), `nl` (Dutch), `pl` (Polish), `ar` (Arabic), `hi` (Hindi), `uk` (Ukrainian).
 
 <hr style="border: 0; height: 1px; background: linear-gradient(to right, transparent, rgba(59, 130, 246, 0.4), transparent); margin: 36px 0;" />
 
-## Administrative Operations & Overhauled Dashboard (`/vsa`)
+## Administrative Operations & Dashboard (`/vsa`)
 
 <table align="center">
   <tr>
@@ -335,14 +475,11 @@ Built-in support for 16 languages with automatic client locale detection (`per-p
   </tr>
 </table>
 
-- **Symmetrical 6-Row Layouts**: Redesigned all 14 administrative views with slate gray glass borders, dedicated header breadcrumbs (Row 0), and persistent footer navigation controls (Row 5).
-- **Persistent Pagination Arrows**: Eliminates asymmetric holes on first/last pages with disabled-state indicators (`◀ First Page`, `Last Page ▶`).
-- **Live Cache Purge (`/vsa remove-cache [all|<player>]`)**: Purges pack cache, forces SHA-1 regeneration, clears stored player choices, and immediately opens the setup onboarding wizard.
-- **Live URL Sticker Ingestion (`/stickeradmin add <id> <url>`)**: Downloads PNG, converts to 128x128 Retina, updates unicode allocations, compiles models, and regenerates the pack live in the background.
-- **Instant Sticker Removal (`/stickeradmin remove <id>`)**: Cleans up assets, models, and font bindings on the fly.
-- **Bulk ZIP Import (`/stickeradmin import <pack>`)**: Bulk-imports complete sticker folders into categories without manual file edits.
+- **Symmetrical 6-Row Layouts**: 15 administrative views featuring clean breadcrumbs, slate gray borders, persistent pagination arrows (`◀ First Page`, `Last Page ▶`), and the dedicated **Import & Migration Hub**.
+- **Live Cache Purge (`/vsa remove-cache [all|<player>]`)**: Purges cached checksums, clears stored player choices, and immediately triggers the setup onboarding wizard.
+- **Live URL Ingestion (`/stickeradmin add <id> <url>`)**: Adds new stickers live without server restarts.
+- **Comprehensive Migration Hub (`/vsa` & `/vsa import`)**: Auto-detects `ItemsAdder`, `Oraxen`, `Nexo`, Vanilla `font/*.json`, and `imports/` packs with `--as auto|emoji|sticker`, `.mcmeta` / sprite-sheet slicing, `--dry-run`, `--overwrite`, and `/vsa import rollback`.
 - **Bedrock Pack Sync (`/stickeradmin exportbedrock`)**: Pushes updated `.mcpack` archives directly to Geyser.
-- **Live System Status (`/stickeradmin status`)**: Reports active server version, chat engine, TextDisplay status, HTTP port, bandwidth, and download metrics.
 - **6-Point Integrity Audit (`/stickeradmin verify`)**: Validates textures, models, font providers, ZIP integrity, and SHA-1 checksums automatically.
 
 <hr style="border: 0; height: 1px; background: linear-gradient(to right, transparent, rgba(59, 130, 246, 0.4), transparent); margin: 36px 0;" />
@@ -353,7 +490,10 @@ Built-in support for 16 languages with automatic client locale detection (`per-p
 
 | Command | Aliases | Description | Permission | Default |
 |---|---|---|---|---|
-| `/sticker` | `/s`, `/stickers`, `/emote`, `/cikartma` | Opens main interactive sticker GUI | `sticker.gui` | Everyone |
+| `/emoji` | `/e`, `/emojis`, `/emoteler`, `/ifadeler` | Opens the 54-slot interactive emoji picker GUI | `vebastickers.use` | Everyone |
+| `/emoji search <query>` | — | Searches emojis by keyword | `vebastickers.use` | Everyone |
+| `/emoji list` | — | Lists all available emojis in chat | `vebastickers.use` | Everyone |
+| `/sticker` | `/s`, `/stickers`, `/emote`, `/cikartma` | Opens the interactive sticker catalog GUI | `sticker.gui` | Everyone |
 | `/sticker send <id>` | — | Sends a specific sticker by identifier | `sticker.use` | Everyone |
 | `/sticker search <query>` | — | Searches stickers by keyword | `sticker.gui` | Everyone |
 | `/sticker favorites` | — | Opens personal favorited stickers | `sticker.gui` | Everyone |
@@ -372,7 +512,10 @@ Built-in support for 16 languages with automatic client locale detection (`per-p
 | `/vsa remove-cache [all\|<player>]` | `/sadmin purge-cache` | Purges cache, resets choice & prompts setup wizard | `sticker.admin` | OP |
 | `/stickeradmin add <id> <url>` | — | Adds sticker from image URL and recompiles | `sticker.admin` | OP |
 | `/stickeradmin remove <id>` | — | Deletes sticker and updates pack definitions | `sticker.admin` | OP |
-| `/stickeradmin import <zip>` | — | Imports bulk sticker ZIP archive | `sticker.admin` | OP |
+| `/vsa import detect` | `/sadmin import detect` | **[BETA]** Auto-detects ItemsAdder, Oraxen, Nexo & local `imports/` packs | `sticker.admin` | OP |
+| `/vsa import <itemsadder\|oraxen\|nexo\|resourcepack> [zip/url/path] [cat] [--as auto\|emoji\|sticker] [--dry-run] [--overwrite]` | `/sadmin import ...` | **[BETA]** Migrates plugin or Vanilla `font/*.json` packs with `.mcmeta`/grid slicing & backup | `sticker.admin` | OP |
+| `/vsa import <auto\|url\|zip\|folder> [cat] [--as auto\|emoji\|sticker] [--dry-run] [--overwrite]` | `/stickeradmin import <zip>` | **[BETA]** Auto-migrates detected plugins or imports ZIP/GDrive/folder packs | `sticker.admin` | OP |
+| `/vsa import rollback [id]` | `/vsa import backups` | **[BETA]** Lists import snapshots and rolls back to pre-import state | `sticker.admin` | OP |
 | `/stickeradmin give <player> <pack>` | — | Grants sticker pack access to player | `sticker.admin` | OP |
 | `/stickeradmin ban <player> [reason]` | — | Suspends a player from sending stickers | `sticker.admin` | OP |
 | `/stickeradmin unban <player>` | — | Restores sticker privileges for a player | `sticker.admin` | OP |
@@ -386,44 +529,49 @@ Built-in support for 16 languages with automatic client locale detection (`per-p
 
 | Permission Node | Description | Default |
 |---|---|---|
+| `vebastickers.use` | Universal permission to use stickers and emojis | Everyone (`true`) |
 | `sticker.gui` | Access to sticker GUI catalogs and basic commands | Everyone (`true`) |
 | `sticker.use` | Permission to send basic stickers in chat | Everyone (`true`) |
+| `vebastickers.emoji.sign` | Allows using emojis on signs | Everyone (`true`) |
+| `vebastickers.emoji.anvil` | Allows using emojis when renaming items on anvils | OP |
+| `vebastickers.emoji.book` | Allows using emojis in books and quills | Everyone (`true`) |
+| `vebastickers.emoji.command` | Allows using emojis in private messaging commands | Everyone (`true`) |
 | `sticker.pack.<category>` | Grants access to a specific sticker category | OP |
 | `sticker.category.*` | Grants access to all sticker categories | OP |
 | `sticker.bypass.cooldown` | Bypasses chat sticker cooldown restrictions | OP |
+| `sticker.bypass.limit` | Bypasses per-message sticker and emoji limits | OP |
 | `sticker.admin` | Full access to all administrative tools and GUI | OP |
 
 <hr style="border: 0; height: 1px; background: linear-gradient(to right, transparent, rgba(59, 130, 246, 0.4), transparent); margin: 36px 0;" />
 
 ## Frequently Asked Questions (FAQ)
 
-**1. Does VebaStickers require client-side mods or custom launchers?**  
-No. VebaStickers runs 100% server-side. Vanilla Java Edition and Bedrock Edition clients receive the lightweight resource pack automatically upon joining.
+**1. Does VebaStickers 2.0 require client-side mods or custom launchers?**  
+No. VebaStickers runs 100% server-side. Vanilla Java Edition and Bedrock Edition clients receive the lightweight resource pack automatically upon joining without installing Fabric, Forge, or OptiFine.
 
-**2. How does VebaStickers prevent overwriting standard Minecraft chests?**  
-In v1.9.2, VebaStickers guarantees **Pure Vanilla Container Isolation**. Normal survival/creative double chests, single chests, Ender chests, and admin menus use the standard vanilla Minecraft texture. Only the custom Mega Vitrin inventory renders custom backgrounds by utilizing invisible negative-space font glyphs (`\uF808\uEE01\uF8F0`) and OptiGUI title matching (`\uEE01`), preventing any global texture leaks.
+**2. What happens if a player does not download the resource pack?**  
+Thanks to the **Zero-Pack Fallback Engine**, players who decline the pack will see **native Minecraft UTF-8 emojis** (`🔥`, `💀`, `❤`, `⭐`, `⚔️`) or formatted text badges with hover tooltips. **They will NEVER see a broken square box (`□`)!**
 
-**3. What is the difference between "Full HD + Modern GUI" and "Stickers Only"?**  
-- **Full HD + Modern GUI**: Displays both HD chat stickers and custom modern GUI window borders with custom icons.
-- **Stickers Only**: Downloads the stickers so emojis display in HD in chat and in GUI slots, but keeps the inventory window 100% classic vanilla Minecraft chest style.
+**3. How does VebaStickers prevent overwriting standard Minecraft chests?**  
+VebaStickers guarantees **Pure Vanilla Container Isolation**. Normal survival/creative chests, double chests, Ender chests, and admin menus retain their 100% authentic vanilla texture. Only the custom Mega Vitrin inventory renders custom backgrounds by utilizing invisible negative-space font glyphs (`\uF808\uEE01\uF8F0`), preventing any global texture leaks.
 
-**4. How can players switch between display modes or reset their choices?**  
-Players can type `/sticker pack` at any time to open the 27-slot setup wizard and re-select their preference. Administrators can also run `/vsa remove-cache [all|<player>]` to reset choices and re-prompt the setup wizard.
+**4. Can I use emojis in TAB, scoreboards, and chat plugins?**  
+Yes! VebaStickers 2.0 fully supports PlaceholderAPI (`%veba_emoji_<id>%`, `%veba_fallback_<id>%`, `%veba_code_<kod>%`). You can place emojis into TAB player lists, scoreboard sidebars, DeluxeMenus, DecentHolograms, and LuckPerms prefixes.
 
-**5. How does VebaStickers support both 1.12.2 and modern 1.21.4 / 26.x+ Game Drops in one pack?**  
+**5. How do I migrate my existing emojis and stickers from ItemsAdder, Oraxen, Nexo, or a Vanilla resource pack?**  
+Open the **Import & Migration Hub `[BETA]`** inside `/vsa`, or run `/vsa import detect` to auto-scan installed plugins and local `imports/` archives. Because the migration importer is currently **BETA**, we strongly recommend **backing up your `plugins/VebaStickers/` folder** and previewing safely with `/vsa import <itemsadder|oraxen|nexo|resourcepack> [zip/url/path] [category] --dry-run` before committing a live import. You can control routing via `--as auto|emoji|sticker` (supporting `.mcmeta` animations and sprite-sheet slicing), update duplicates with `--overwrite`, or undo any migration anytime with `/vsa import rollback [id]`.
+
+**6. Does VebaStickers integrate with Discord?**  
+Yes. VebaStickers features native bi-directional integration with DiscordSRV (translating Minecraft stickers/emojis into Discord emojis/embeds and vice versa), as well as a high-speed standalone Discord Webhook system (`/vsa discord` GUI).
+
+**7. How does VebaStickers support both 1.12.2 and modern 1.21.4 / 26.x+ Game Drops in one pack?**  
 Through our Dual-Font Bridge and Universal metadata architecture:
-- Modern clients (1.13+) parse `font/default.json` and model definitions.
+- Modern clients (1.13+) parse `font/default.json` and modern item definitions.
 - Legacy 1.12.x clients read the auto-generated 2048x2048 `unicode_page_e1.png` font sheet and OptiFine CIT definitions.
 - The `pack.mcmeta` specifies `pack_format: 3` with `supported_formats: [3, 99]`, satisfying both old and new client parsers with zero warnings.
 
-**6. What happens if port 8085 is blocked by my server host?**  
+**8. What happens if port 8085 is blocked by my server host?**  
 VebaStickers' 4-tier network delivery automatically scans ports 8085-8095. If all HTTP ports are restricted, it seamlessly falls back to updating `server.properties` native pack delivery or routes through an SSL reverse proxy (`http-server.public-url`) or external CDN.
-
-**7. How does the 3x3 Mega Vitrin showcase work?**  
-Instead of cutting stickers into 9 separate physical files, VebaStickers renders a single 2.6x scaled mega model in the center slot while clearing adjacent slots to `AIR`. All 9 slots register in the click listener, providing a massive, seamless hitbox.
-
-**8. How does Shift + Left Click "Burst Send" work?**  
-Normal Left-Click sends the sticker and closes the inventory. Shift + Left-Click sends the sticker to chat with full sound effects and cooldown validation while keeping the menu open, allowing rapid sticker combos.
 
 **9. Are Bedrock Edition players supported?**  
 Yes. With GeyserMC and Floodgate, VebaStickers generates a native `.mcpack`, delivers touch-friendly Bedrock Form GUIs, and maps the Bedrock Emote button directly to the sticker menu.
