@@ -1,13 +1,48 @@
+VebaStickers — Source-Available License (All Rights Reserved)
 Copyright (c) 2026 Veba. All Rights Reserved.
 
-This software ("VebaStickers") and its accompanying documentation, compiled artifacts, and code assets are proprietary to Veba.
+This software ("VebaStickers"), including its source code, documentation,
+configuration templates, compiled artifacts (.jar files), and bundled visual
+assets, is proprietary to Veba. The source code is made publicly visible on
+GitHub for transparency and review — this is NOT an OSI-approved open-source
+license.
 
 PERMITTED USE:
-Grant of permission is hereby given to download and run compiled binary releases (.jar files) solely for server execution on authorized Minecraft server environments.
+1. Server Execution: You may download official releases or compile this source
+   code solely to run VebaStickers on Minecraft server environments you operate
+   or administer.
+2. Inspection & Learning: You may read, inspect, audit, and study the public
+   source code for security verification, debugging, compatibility checks, and
+   personal learning.
+3. Contributions: You may fork this repository strictly for the purpose of
+   preparing and submitting pull requests, bug fixes, or documentation updates
+   to the official VebaStickers repository. By submitting a contribution, you
+   grant Veba a perpetual, worldwide, royalty-free right to use, modify, and
+   distribute that contribution under Veba's licensing terms.
 
 RESTRICTIONS:
-1. You may not reverse engineer, decompile, disassemble, modify, or attempt to derive source code from compiled binary artifacts.
-2. Redistribution, re-hosting, sublicensing, selling, or publishing modified or unmodified binary artifacts on third-party platforms without prior express written consent is strictly prohibited.
-3. Commercial resale of the plugin software itself is prohibited unless authorized.
+1. No Redistribution or Re-hosting: You may not redistribute, mirror, re-host,
+   sublicense, or republish unmodified or modified source code, compiled
+   binaries (.jar files), or derivative plugin packages on third-party
+   platforms or marketplaces without prior express written consent from Veba.
+2. No Commercial Resale: You may not sell, resell, license for a fee, or bundle
+   VebaStickers into paid products, paid server setups, or commercial plugin
+   packs without prior express written consent from Veba.
+3. No Competing Forks: Except for temporary forks created solely to submit
+   pull requests to this repository, publishing modified or rebranded forks is
+   prohibited without prior express written consent from Veba.
+4. Notice Preservation: You may not remove, obscure, or alter copyright,
+   attribution, or license notices in the source code or compiled artifacts.
+5. Bundled Visual Assets: Any bundled sticker/emoji artwork or third-party
+   referenced graphics remain subject to their respective rights holders. No
+   license is granted to extract or redistribute bundled visual assets
+   independently.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY.
+NO WARRANTY:
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT, OR OTHERWISE, ARISING FROM,
+OUT OF, OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
