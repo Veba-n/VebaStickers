@@ -1,0 +1,1030 @@
+# ================================================================
+#               VebaStickers - हिंदी भाषा पैक (hi.yml)
+# ================================================================
+# MiniMessage टैग (<gradient>, <color>, <bold>, आदि) और चर समर्थित हैं।
+
+prefix: "<gradient:#FF5555:#FFAA00><b>[✦ VebaStickers ✦]</b></gradient> "
+
+# खिलाड़ी और चैट संदेश
+no-permission: "<red>आपके पास इस कमांड या सुविधा का उपयोग करने की अनुमति नहीं है!</red>"
+sticker-no-permission: "<red><b>[!]</b> <yellow>{sticker}</yellow> भेजने के लिए आपको <gold>{permission}</gold> अनुमति की आवश्यकता है!</red>"
+cooldown-active: "<red><b>[!]</b> कृपया अगला स्टिकर भेजने से पहले <yellow>{time}</yellow> सेकंड प्रतीक्षा करें।</red>"
+max-limit-reached: "<red><b>[!]</b> आप एक संदेश में अधिकतम <yellow>{max}</yellow> स्टिकर भेज सकते हैं!</red>"
+sticker-sent: "<green>स्टिकर भेजा गया: <white>{sticker}</white></green>"
+sticker-not-found: "<red>स्टिकर नहीं मिला: <yellow>{name}</yellow></red>"
+category-not-found: "<red>श्रेणी नहीं मिली: <yellow>{category}</yellow></red>"
+toggle-enabled: "<green>स्टिकर ध्वनि और दृश्य प्रभाव अब <b>सक्रिय</b> हैं।</green>"
+toggle-disabled: "<yellow>स्टिकर ध्वनि और दृश्य प्रभाव अब <b>निष्क्रिय</b> हैं।</yellow>"
+language-changed: "<green>आपकी भाषा बदलकर <white>{lang}</white> कर दी गई है!</green>"
+player-lang-set: "<green>आपकी भाषा प्राथमिकता <white>{lang}</white> पर अपडेट हो गई है!</green>"
+player-not-found: "<red>खिलाड़ी नहीं मिला!</red>"
+only-players: "<red>केवल खेल के खिलाड़ी ही यह कमांड निष्पादित कर सकते हैं!</red>"
+banned-message: "<red>आपका स्टिकर उपयोग निलंबित कर दिया गया है!</red> <gray>(कारण: {reason} | शेष समय: {time})</gray>"
+ban-time-minutes: "{minutes} मिनट"
+ban-time-permanent: "स्थायी"
+ban-time-expired: "समाप्त"
+ban-default-reason: "अनुचित उपयोग"
+
+# रिसोर्स पैक प्रक्रिया
+pack-download-sent: "<gold>⏳ स्टिकर रिसोर्स पैक डाउनलोड अनुरोध भेजा गया।</gold>"
+pack-manual-info: " <gray>यदि स्क्रीन पर डाउनलोड पॉपअप नहीं दिखाई दिया:</gray>\n <gray>▶</gray> <aqua><click:open_url:'{url}'><b>[🌐 मैन्युअल डाउनलोड (.zip)]</b></click></aqua> <gray>और इसे <i>.minecraft/resourcepacks</i> फ़ोल्डर में रखें।</gray>"
+pack-bedrock-synced: "<green>✔ Geyser के माध्यम से बेडरॉक/मोबाइल पैक सक्रिय है! कैटलॉग खोलने के लिए <gold><b>/sticker</b></gold> टाइप करें।</green>"
+pack-bedrock-declined: "<yellow>⚠ बनावट पैक छोड़ दिया गया। स्टिकर :कोड: टेक्स्ट के रूप में दिखाई देंगे। एचडी बनावट सक्षम करने के लिए कभी भी <gold>/sticker pack</gold> का उपयोग करें।</yellow>"
+pack-loading-actionbar: "<gold>⏳ Veba स्टिकर पैक डाउनलोड हो रहा है...</gold>"
+pack-loaded-success: "<green>✔ स्टिकर रिसोर्स पैक सफलतापूर्वक लोड हुआ! मेनू खोलने के लिए <b>/sticker</b> लिखें।</green>"
+pack-declined-warning: "<yellow>⚠ आपने स्टिकर पैक अस्वीकार कर दिया। आप कभी भी </yellow><gold><click:run_command:'/sticker pack'><b>[📥 /sticker pack]</b></click></gold><yellow> द्वारा डाउनलोड कर सकते हैं।</yellow>"
+pack-failed-error: "<red>❌ स्टिकर पैक स्वचालित रूप से डाउनलोड नहीं हो सका।</red>\n <gray>▶</gray> <gold><click:run_command:'/sticker pack'><b>[🔄 पुनः प्रयास करें]</b></click></gold> <gray>|</gray> <aqua><click:open_url:'{url}'><b>[🌐 मैन्युअल डाउनलोड (.zip)]</b></click></aqua>"
+pack-fallback-badge-hover: "<gold><b>{name}</b></gold><newline><gray>इस स्टिकर को HD में देखने के लिए पैक डाउनलोड करें:</gray><newline><yellow>▶ <b>/sticker pack</b></yellow>"
+pack-choice-full-success: "<green>✔ <b>पूर्ण एचडी और आधुनिक जीयूआई अनुभव</b> चुना गया! संसाधन पैक लोड हो रहा है...</green>"
+pack-choice-stickers-success: "<green>✔ <b>केवल स्टिकर मोड</b> चुना गया! संसाधन पैक लोड हो रहा है...</green>"
+pack-prompt-gui-title: "<gradient:#FF5555:#FFAA00><b>✦ वेबा स्टिकर सेटअप ✦</b></gradient>"
+pack-prompt-full-title: "<gradient:#00FF87:#60EFFF><b>✦ पूर्ण एचडी + आधुनिक जीयूआई ✦</b></gradient> <yellow>★</yellow>"
+pack-prompt-stickers-title: "<gradient:#FFD700:#FFA500><b>✦ केवल स्टिकर (क्लासिक जीयूआई) ✦</b></gradient>"
+pack-prompt-skip-title: "<gradient:#FF416C:#FF4B2B><b>✖ डाउनलोड छोड़ें (टेक्स्ट मोड)</b></gradient>"
+pack-prompt-remember-title: "<gold><b>मेरी पसंद याद रखें</b></gold>"
+pack-prompt-full-lore:
+  - "<dark_gray>──────────────────────────────</dark_gray>"
+  - "<gray>पूर्ण एचडी अनुभव डाउनलोड करें:</gray>"
+  - "<white>• चैट के लिए एचडी एनिमेटेड स्टिकर और इमोजी</white>"
+  - "<white>• आधुनिक नियॉन जीयूआई मेनू और विंडो बॉर्डर</white>"
+  - "<white>• कस्टम स्पष्ट आइकन और बैज</white>"
+  - ""
+  - "<green>✔ आकार: ~7 एमबी | एक बार डाउनलोड और सहेजा गया!</green>"
+  - "<dark_gray>──────────────────────────────</dark_gray>"
+  - "<gold><b>▶ पूर्ण पैक डाउनलोड करने के लिए क्लिक करें (अनुशंसित)</b></gold>"
+pack-prompt-stickers-lore:
+  - "<dark_gray>──────────────────────────────</dark_gray>"
+  - "<gray>केवल स्टिकर डाउनलोड करें:</gray>"
+  - "<white>• चैट के लिए एचडी एनिमेटेड स्टिकर</white>"
+  - "<white>• क्लासिक वेनिला चेस्ट जीयूआई रखता है</white>"
+  - ""
+  - "<green>✔ आकार: ~7 एमबी | एक बार डाउनलोड और सहेजा गया!</green>"
+  - "<dark_gray>──────────────────────────────</dark_gray>"
+  - "<yellow><b>▶ केवल स्टिकर डाउनलोड करने के लिए क्लिक करें</b></yellow>"
+pack-prompt-skip-lore:
+  - "<dark_gray>──────────────────────────────</dark_gray>"
+  - "<gray>कोई बनावट पैक डाउनलोड न करें।</gray>"
+  - "<white>• स्टिकर चैट में :pepe: टेक्स्ट के रूप में दिखते हैं</white>"
+  - "<white>• कोई डाउनलोड भार या लैग नहीं</white>"
+  - ""
+  - "<gray>आप कभी भी </gray><yellow>/s pack</yellow><gray> से डाउनलोड कर सकते हैं</gray>"
+  - "<dark_gray>──────────────────────────────</dark_gray>"
+  - "<red><b>▶ छोड़ने के लिए क्लिक करें (क्लासिक टेक्स्ट मोड)</b></red>"
+
+# मेनू मोड और शॉर्टकट
+menu-mode-set: "<green>मेनू दृश्य मोड सेट किया गया: <yellow>{mode}</yellow></green>"
+menu-mode-mobile-notice: "<yellow>टच फ़ॉर्म केवल बेडरॉक खिलाड़ियों के लिए उपलब्ध है। चेस्ट मेनू खोला जा रहा है...</yellow>"
+quick-access-item-name: "<gradient:#FF5555:#FFAA00><b>✦ स्टिकर मेनू ✦</b></gradient>"
+quick-access-item-lore:
+  - "<gray>हाथ में पकड़कर राइट क्लिक या टैप करें</gray>"
+  - "<gray>तुरंत स्टिकर मेनू खोलने के लिए!</gray>"
+  - ""
+  - "<yellow>▶ क्लिक / टैप: मेनू खोलें</yellow>"
+
+# इंटरैक्टिव खोज मोड
+search-header: "<dark_gray>========================================</dark_gray>"
+search-title: "       <gradient:#FF8C00:#FFD700><b>✦ स्टिकर खोज मोड ✦</b></gradient>"
+search-prompt: "<yellow>कृपया चैट में स्टिकर का नाम या कोड लिखें:</yellow>"
+search-examples: "<gray>खोज उदाहरण: <white>pepe</white>, <white>cat</white>, <white>dog</white>, <white>heart</white></gray>"
+search-cancel-button: "<dark_gray>• </dark_gray><click:run_command:'/sticker cancelsearch'><hover:show_text:'<gray>खोज रद्द करें और मेनू पर लौटें।</gray>'><red><b>[❌ खोज रद्द करें]</b></red></hover></click>"
+search-canceled: "<gray>स्टिकर खोज मोड रद्द कर दिया गया।</gray>"
+search-no-results: "<red>'<yellow>{query}</yellow>' के लिए कोई स्टिकर नहीं मिला।</red>"
+search-results-found: "<green>🔍 '<yellow>{query}</yellow>' के लिए <white>{count}</white> स्टिकर मिले!</green>"
+
+# कमांड सहायता
+help-header: "<gold><b>स्टिकर कमांड सूची:</b></gold>"
+help-cmd-main: "<yellow>/{label}</yellow> <gray>- स्टिकर मेनू खोलें (या खाली हाथ से F दो बार दबाएं!)।</gray>"
+help-cmd-book: "<yellow>/{label} book</yellow> <gray>- इंटरैक्टिव बुक कैटलॉग खोलें।</gray>"
+help-cmd-mode: "<yellow>/{label} mode</yellow> <gray>- मेनू मोड बदलें (चेस्ट / शोकेस)।</gray>"
+help-cmd-lang: "<yellow>/{label} lang <कोड></yellow> <gray>- अपनी भाषा प्राथमिकता बदलें।</gray>"
+help-cmd-search: "<yellow>/{label} search <शब्द></yellow> <gray>- स्टिकर खोजें।</gray>"
+help-cmd-fav: "<yellow>/{label} fav</yellow> <gray>- पसंदीदा स्टिकर खोलें।</gray>"
+help-cmd-recent: "<yellow>/{label} recent</yellow> <gray>- हाल ही में भेजे गए स्टिकर देखें।</gray>"
+help-cmd-send: "<yellow>/{label} send <id></yellow> <gray>- चैट में सीधे स्टिकर भेजें।</gray>"
+help-cmd-pack: "<yellow>/{label} pack</yellow> <gray>- स्टिकर रिसोर्स पैक डाउनलोड करें।</gray>"
+help-cmd-toggle: "<yellow>/{label} toggle</yellow> <gray>- स्टिकर ध्वनि प्रभाव चालू/बंद करें।</gray>"
+
+# व्यवस्थापक कमांड और डैशबोर्ड
+admin-help-header: "<gold><b>व्यवस्थापक स्टिकर कमांड:</b></gold>"
+admin-only-players-gui: "<red>व्यवस्थापक GUI केवल इन-गेम खिलाड़ियों द्वारा खोला जा सकता है!</red>"
+admin-reload-success: "<green>VebaStickers कॉन्फ़िगरेशन, स्टिकर और भाषा फ़ाइलें पुनः लोड हो गईं!</green>"
+admin-give-success: "<green>खिलाड़ी <yellow>{player}</yellow> को <gold>{sticker}</gold> की अनुमति दी गई!</green>"
+admin-take-success: "<yellow>खिलाड़ी <yellow>{player}</yellow> से <gold>{sticker}</gold> की अनुमति हटा दी गई!</yellow>"
+admin-lang-set: "<green>सर्वर की डिफ़ॉल्ट भाषा <white>{lang}</white> सेट की गई!</green>"
+admin-lang-invalid: "<red>अमान्य भाषा कोड! उपलब्ध: <yellow>{langs}</yellow></red>"
+admin-import-started: "<aqua><white>{source}</white> से डाउनलोड और निष्कर्षण शुरू हो रहा है...</aqua>"
+admin-import-success: "<green>पैक <gold>{category}</gold> में <white>{count}</white> स्टिकर {time}ms में आयात किए गए! रिसोर्स पैक अपडेट हुआ।</green>"
+admin-import-failed: "<red>पैक आयात विफल: <white>{error}</white></red>"
+admin-import-dryrun-success: "<aqua>[पूर्वावलोकन]</aqua> <green><yellow>{source}</yellow> का विश्लेषण पूर्ण: <white>{stickers}</white> स्टिकर, <white>{emojis}</white> इमोजी, <gray>{skipped}</gray> छोड़े गए, <red>{missing}</red> अनुपस्थित टेक्सचर ({time}ms)।</green>"
+admin-import-migration-success: "<green><yellow>{source}</yellow> से <white>{count}</white> आइटम (<gold>{stickers}</gold> स्टिकर, <aqua>{emojis}</aqua> इमोजी) <gold>{category}</gold> में {time}ms में आयात किए गए! बैकअप: <white>{backup}</white></green>"
+admin-import-rollback-started: "<yellow>आयात स्नैपशॉट <white>{backup}</white> वापस लाया जा रहा है...</yellow>"
+admin-import-rollback-success: "<green>आयात <white>{backup}</white> सफलतापूर्वक वापस लिया गया और {time}ms में पैक सिंक हुए!</green>"
+admin-import-rollback-failed: "<red>आयात रोलबैक विफल: <white>{error}</white></red>"
+admin-import-no-sources: "<yellow>कोई ItemsAdder, Oraxen, Nexo या स्थानीय आयात पैक नहीं मिला।</yellow>"
+admin-ban-success: "<green>खिलाड़ी <yellow>{player}</yellow> को <gold>{duration}</gold> मिनट के लिए स्टिकर से प्रतिबंधित किया गया।</green>"
+admin-unban-success: "<green>खिलाड़ी <yellow>{player}</yellow> का स्टिकर प्रतिबंध हटा दिया गया।</green>"
+admin-sync-success: "<green>डायनामिक रिसोर्स पैक पुनः उत्पन्न हुआ और SHA-1 अपडेट हुआ!</green>"
+admin-pack-granted: "<green>खिलाड़ी <yellow>{player}</yellow> को <gold>{pack}</gold> पैक की अनुमति दी गई!</green>"
+admin-pack-unlocked-notify: "<gold>बधाई हो! <b>{pack}</b> स्टिकर पैक अनलॉक हो गया है! ⭐</gold>"
+admin-pack-revoked: "<yellow>खिलाड़ी <white>{player}</white> से <gold>{pack}</gold> पैक की अनुमति हटा दी गई।</yellow>"
+admin-add-processing: "<yellow>HD छवि ({res}x{res}) प्रोसेस हो रही है और पैक संकलित हो रहा है...</yellow>"
+admin-add-success: "<green><b>सफलता!</b> स्टिकर <yellow>{id}</yellow> HD प्रोफ़ाइल ({profile}) के साथ जोड़ा गया!</green>"
+admin-remove-processing: "<yellow>स्टिकर <white>{id}</white> हटाया जा रहा है और पैक अपडेट हो रहा है...</yellow>"
+admin-remove-success: "<green><b>सफलता!</b> स्टिकर <yellow>{id}</yellow> हटा दिया गया और पैक पुनः संकलित हुआ।</green>"
+admin-remove-failed: "<red>स्टिकर हटाने में त्रुटि या स्टिकर नहीं मिला।</red>"
+admin-sendpack-target: "<green>खिलाड़ी <yellow>{player}</yellow> को पैक डाउनलोड अनुरोध भेजा गया।</green>"
+admin-sendpack-all: "<green>सभी <yellow>{count}</yellow> ऑनलाइन खिलाड़ियों को पैक डाउनलोड अनुरोध भेजा गया।</green>"
+admin-test-preview: "<green>परीक्षण पूर्वावलोकन भेजा जा रहा है: {name}</green>"
+admin-test-item-added: "<aqua>स्टिकर मॉडल आइटम आपकी इन्वेंटरी में जोड़ दिया गया है।</aqua>"
+admin-stats-header: "<gradient:#FF8C00:#FFD700><b>✦ सबसे लोकप्रिय स्टिकर ✦</b></gradient>"
+admin-stats-empty: "<gray>अभी तक कोई उपयोग आँकड़े दर्ज नहीं किए गए हैं।</gray>"
+admin-info-header: "<gradient:#9900EF:#4300FF><b>═════════ स्टिकर विवरण ═════════</b></gradient>"
+admin-info-footer: "<gradient:#9900EF:#4300FF><b>═════════════════════════════════</b></gradient>"
+admin-list-header: "<gold><b>स्थापित स्टिकर ({count}):</b></gold>"
+
+# GUI घटक और नेविगेशन
+gui:
+  title: "<gradient:#FF5555:#FFAA00><b>✦ Veba स्टिकर कैटलॉग ✦</b></gradient>"
+  previous-page: "<yellow><b>◀ पिछला पृष्ठ</b></yellow>"
+  next-page: "<yellow><b>अगला पृष्ठ ▶</b></yellow>"
+  page-info: "<gold><b>पृष्ठ {current} / {total}</b></gold>"
+  page-info-lore: "<gray>कुल {count} स्टिकर</gray>"
+  close: "<red><b>बंद करें</b></red>"
+  close-lore: "<gray>मेनू से बाहर निकलने के लिए क्लिक करें।</gray>"
+  view-gallery: "<gold><b>🖼️ दृश्य: गैलरी (28 स्लॉट)</b></gold>"
+  view-gallery-lore:
+    - "<gray>वर्तमान मोड: <aqua>कॉम्पैक्ट गैलरी</aqua></gray>"
+    - "<yellow>▶ 3x3 मेगा शोकेस पर स्विच करने के लिए क्लिक करें!</yellow>"
+  view-mega: "<gold><b>✨ दृश्य: 3x3 मेगा शोकेस</b></gold>"
+  view-mega-lore:
+    - "<gray>वर्तमान मोड: <yellow>विशाल शोकेस</yellow></gray>"
+    - "<yellow>▶ कॉम्पैक्ट गैलरी पर स्विच करने के लिए क्लिक करें!</yellow>"
+  sound-enabled: "<green><b>🔊 स्टिकर ध्वनियाँ: चालू</b></green>"
+  sound-disabled: "<red><b>🔇 स्टिकर ध्वनियाँ: बंद</b></red>"
+  sound-lore: "<gray>ध्वनि प्रभाव चालू/बंद करने के लिए क्लिक करें।</gray>"
+  search-button: "<light_purple><b>🔍 स्टिकर खोजें</b></light_purple>"
+  search-lore:
+    - "<gray>नाम या चैट कोड से खोजें।</gray>"
+    - "<yellow>▶ क्लिक करें और चैट में लिखें!</yellow>"
+  search-active: "<gradient:#FF8C00:#FFD700><b>🔍 परिणाम: \"{query}\"</b></gradient>"
+  search-active-lore:
+    - "<gray>खोज रीसेट करें और</gray>"
+    - "<gray>सभी स्टिकर देखें</gray>"
+    - "<yellow>▶ रीसेट करने के लिए क्लिक करें</yellow>"
+
+  # श्रेणी टैब
+  tab-all-title: "कैटलॉग"
+  tab-favorites-title: "पसंदीदा ⭐"
+  tab-recents-title: "हाल ही में ⏱"
+  category-unlocked-status: "<gray>स्थिति: <white>{unlocked}/{total} अनलॉक</white></gray>"
+  lang-current: "<gray>वर्तमान भाषा: <yellow>{name} [{code}]</yellow></gray>"
+  lang-change-prompt: "<yellow>▶ भाषा बदलने के लिए क्लिक करें</yellow>"
+  switch-emojis: "<gradient:#FFE000:#799F0C><b>✦ इमोजी शोकेस ➔</b></gradient>"
+  switch-emojis-lore:
+    - "<gray>चैट में कॉम्पैक्ट इमोजी</gray>"
+    - "<gray>और भाव ब्राउज़ करें।</gray>"
+    - "<yellow>▶ इमोजी पर स्विच करें!</yellow>"
+  quick-guide: "<gold><b>📖 त्वरित मार्गदर्शिका</b></gold>"
+  quick-guide-lore:
+    - "<gray>चैट गाइड देखने के लिए क्लिक करें।</gray>"
+    - "<yellow>▶ इंटरएक्टिव सहायता</yellow>"
+
+  tab-all: "<gradient:#FF5555:#FFAA00><b>✦ सभी स्टिकर ✦</b></gradient>"
+  tab-all-lore: "<gray>पूरे स्टिकर संग्रह को ब्राउज़ करें।</gray>"
+  tab-favorites: "<yellow><b>⭐ पसंदीदा</b></yellow>"
+  tab-favorites-lore: "<gray>आपके तारांकित पसंदीदा स्टिकर।</gray>"
+  tab-recents: "<aqua><b>🕒 हाल ही में प्रयुक्त</b></aqua>"
+  tab-recents-lore: "<gray>आपके द्वारा हाल ही में भेजे गए स्टिकर।</gray>"
+  tab-selected: "<green>✔ चयनित टैब</green>"
+  tab-select-action: "<yellow>▶ चुनने के लिए क्लिक करें</yellow>"
+
+  # स्टिकर आइटम और लॉक स्थिति
+  locked-title: "<red>🔒 लॉक किया गया स्टिकर</red>"
+  locked-status: "<red>🔒 लॉक ({permission} आवश्यक)</red>"
+  unlocked-status: "<green>✔ खुला हुआ</green>"
+  left-click-send: "<green>▶ बायाँ क्लिक: चैट में भेजें</green>"
+  shift-left-click-send: "<aqua>▶ Shift + बायाँ क्लिक: भेजें (खुला रखें)</aqua>"
+  right-click-fav-add: "<gold>▶ दायाँ क्लिक: पसंदीदा में जोड़ें</gold>"
+  right-click-fav-remove: "<gold>▶ दायाँ क्लिक: पसंदीदा से हटाएं</gold>"
+  favorited-badge: "<yellow>⭐ पसंदीदा में सहेजा गया</yellow>"
+  usage-count: "<gray>उपयोग: <white>{count}</white></gray>"
+  chat-code: "<gray>चैट कोड: <aqua>{code}</aqua></gray>"
+  category-name: "<gray>श्रेणी: <yellow>{category}</yellow></gray>"
+  shop-price: "<gold>🛒 कीमत: <yellow>{price}</yellow></gold>"
+  shop-buy-prompt: "<green>▶ खरीदने के लिए क्लिक करें</green>"
+
+# व्यवस्थापक GUI
+admin-gui:
+  title: "<gradient:#FF5555:#FFAA00><b>✦ VebaStickers व्यवस्थापक डैशबोर्ड ✦</b></gradient>"
+  status-title: "<gradient:#4E65FF:#92EFFD><b>⚡ सिस्टम अवलोकन और स्वास्थ्य</b></gradient>"
+  status-lore:
+    - "<dark_gray>────────────────────</dark_gray>"
+    - "<gray>सक्रिय भाषा: <white>{lang}</white></gray>"
+    - "<gray>कुल स्टिकर: <gold>{stickers}</gold></gray>"
+    - "<gray>कुल श्रेणियां: <gold>{categories}</gold></gray>"
+    - "<gray>HTTP सर्वर: <white>{http}</white></gray>"
+    - "<gray>SHA-1 हैश: <yellow>{sha1}</yellow></gray>"
+    - "<gray>पैक आकार: <aqua>{size} KB</aqua></gray>"
+    - "<dark_gray>────────────────────</dark_gray>"
+  rebuild-title: "<green><b>🔄 रिसोर्स पैक पुनः बनाएं और सिंक करें</b></green>"
+  rebuild-lore:
+    - "<gray>जावा बनावट, 3x3 मॉडल,</gray>"
+    - "<gray>बेडरॉक .mcpack और SHA-1 अपडेट करता है।</gray>"
+    - "<yellow>▶ सिंक शुरू करने के लिए क्लिक करें</yellow>"
+  reload-title: "<gold><b>⚙ कॉन्फ़िगरेशन पुनः लोड करें</b></gold>"
+  reload-lore:
+    - "<gray>config.yml, stickers.yml और भाषाओं को पुनः लोड करता है।</gray>"
+    - "<yellow>▶ पुनः लोड करने के लिए क्लिक करें</yellow>"
+  lang-title: "<light_purple><b>🌐 सर्वर भाषा चयनकर्ता</b></light_purple>"
+  lang-lore:
+    - "<gray>वर्तमान: <white>{current}</white></gray>"
+    - "<yellow>▶ सर्वर भाषा बदलने के लिए क्लिक करें</yellow>"
+  stats-title: "<yellow><b>📊 लाइव उपयोग सांख्यिकी</b></yellow>"
+  stats-lore:
+    - "<gray>सर्वर पर सर्वाधिक उपयोग किए गए स्टिकर देखें।</gray>"
+    - "<yellow>▶ लीडरबोर्ड के लिए क्लिक करें</yellow>"
+  moderation-title: "<red><b>🔨 मॉडरेशन और प्रतिबंध सूची</b></red>"
+  moderation-lore:
+    - "<gray>प्रतिबंधित खिलाड़ियों को देखें और प्रतिबंध हटाएं।</gray>"
+    - "<yellow>▶ प्रतिबंधित सूची के लिए क्लिक करें</yellow>"
+
+# Sticker Info Card & Favorites
+info-card-header: "<dark_gray>───────────────────────────────</dark_gray>"
+info-card-title: "<gold><b>✦ {name} ✦</b></gold>"
+info-card-line1: "<gray>कोड: </gray><aqua>{code}</aqua> <dark_gray>|</dark_gray> <gray>श्रेणी: </gray><yellow>{category}</yellow>"
+info-card-line2: "<gray>उपयोग: </gray><white>{usages}</white> <dark_gray>|</dark_gray> <gray>स्थिति: </gray>{status}"
+info-card-send: "<green><click:run_command:'{code}'><b>[▶ चैट में भेजने के लिए क्लिक करें]</b></click></green>"
+fav-added: "<green>स्टिकर पसंदीदा में जोड़ा गया: <white>{name}</white></green>"
+fav-removed: "<yellow>स्टिकर पसंदीदा से हटाया गया: <white>{name}</white></yellow>"
+menu-mode-mega-label: "3x3 मेगा शोकेस मोड"
+menu-mode-grid-label: "28-स्लॉट कॉम्पैक्ट गैलरी मोड"
+help-cmd-info: "<yellow>/{label} info <स्टिकर></yellow> <gray>- स्टिकर विवरण और इंटरैक्टिव पूर्वावलोकन देखें।</gray>"
+lang-list-header: "<gold><b>उपलब्ध भाषाएं (16):</b></gold> <yellow>{langs}</yellow>"
+lang-list-current: "<gray>आपकी वर्तमान भाषा: <white>{current}</white>। बदलने के लिए <yellow>/{label} lang <code></yellow> का उपयोग करें।</gray>"
+
+# Interactive Usage Guide
+guide:
+  header: "<dark_gray>========================================</dark_gray>"
+  title: "       <gradient:#FF8C00:#FFD700><b>✦ स्टिकर उपयोग मार्गदर्शिका ✦</b></gradient>"
+  step1-title: "<gold>1. कैसे भेजें?</gold>"
+  step1-line1: "   <gray>• <yellow>/sticker</yellow> मेनू में किसी स्टिकर पर <green>बायाँ क्लिक</green> करें।</gray>"
+  step1-line2: "   <gray>• या चैट में सीधे <white>:कोड:</white> टाइप करें (जैसे <white>:pepe_kek:</white>)।</gray>"
+  step2-title: "<gold>2. पसंदीदा प्रणाली ⭐</gold>"
+  step2-line1: "   <gray>• पसंदीदा प्रबंधित करने के लिए मेनू में किसी स्टिकर पर <yellow>दायाँ क्लिक</yellow> करें।</gray>"
+  step3-title: "<gold>3. लॉक किए गए स्टिकर 🔒</gold>"
+  step3-line1: "   <gray>• कुछ स्टिकर के लिए वीआईपी रैंक या विशेष अनुमति की आवश्यकता होती है।</gray>"
+  step4-title: "<gold>4. ध्वनि और सेटिंग्स 🔊</gold>"
+  step4-line1: "   <gray>• ध्वनि प्रभाव टॉगल करने के लिए <yellow>/sticker toggle</yellow> का उपयोग करें।</gray>"
+
+# WhatsApp Flippable Book Catalog
+book:
+  title: " व्हाट्सएप स्टिकर\n"
+  catalog: "<dark_gray>मोबाइल / स्टिकर कैटलॉग</dark_gray>"
+  packs: "<gold><b>पैक:</b></gold>"
+  open-pack: "» पैक खोलें: "
+  recents: "हाल ही में उपयोग किए गए"
+  view-recents: "» हाल के स्टिकर देखें"
+  nav-hint: "<dark_gray>नेविगेट करने के लिए नीचे दिए गए टैब पर टैप करें!</dark_gray>"
+  main-index: "मुख्य सूचकांक"
+  chat-code: "चैट कोड: "
+  pack: "पैक: "
+  send-hint: "👉 टैप / क्लिक: चैट में भेजें"
+  locked-hint: "आपके पास इस स्टिकर की अनुमति नहीं है!"
+  empty-recents: "<dark_gray>आपने अभी तक कोई स्टिकर उपयोग नहीं किया है।</dark_gray>"
+  empty-recents-sub: "<gray>चैट में साझा करने के लिए कैटलॉग से स्टिकर चुनें!</gray>"
+
+# Bedrock / Mobile Touch UI
+bedrock:
+  pack-prompt:
+    title: "§6✦ Veba Stickers - पैक ✦"
+    content: "§7मोबाइल और बेडरॉक डिवाइस का पता चला!\n\n§fक्या आप चैट में स्पष्ट स्टिकर और इमोजी देखने के लिए एचडी रिसोर्स पैक सक्षम करना चाहते हैं?\n\n{status}"
+    status-remembered: "§a✔ प्राथमिकता: याद रखी गई (दोबारा नहीं पूछा जाएगा)"
+    status-ask-everytime: "§e⚠ प्राथमिकता: हर लॉगिन पर पूछें"
+    btn-download: "§a✦ पैक डाउनलोड / सक्षम करें (अनुशंसित)\n§8चैट में एचडी स्टिकर और इमोजी सक्रिय करें"
+    btn-skip: "§c✖ पैक छोड़ें (टेक्स्ट मोड)\n§8टेक्स्ट :कोड: रखें, डेटा बचाएं"
+    btn-remember-active: "§e⚙ पसंद याद रखें: [सक्रिय]\n§8हर बार पूछने के लिए टैप करें"
+    btn-remember-inactive: "§7⚙ पसंद याद रखें: [निष्क्रिय]\n§8स्थायी रूप से सहेजने के लिए टैप करें"
+    btn-close: "§8✖ बंद करें / बाद में"
+  welcome:
+    title: "§6✦ Veba Stickers ✦"
+    content: "§7बेडरॉक स्टिकर पैक सफलतापूर्वक लोड हुआ!\n\n§7अब आप चैट में एचडी स्टिकर, इमोजी और एनिमेशन देख सकते हैं।\n§eक्या आप अभी स्टिकर संग्रह खोलना चाहते हैं?"
+    open: "§a✦ स्टिकर मेनू खोलें\n§8अभी स्टिकर देखें"
+    close: "§c✖ बंद करें / खेलना जारी रखें\n§8कभी भी /sticker टाइप करें"
+  main:
+    title: "§6✦ Veba Stickers ✦"
+    content: "§7मोबाइल टच स्टिकर मेनू।\n§eकृपया एक क्रिया चुनें:"
+    all-stickers: "§6✦ सभी स्टिकर\n§8पूरा संग्रह"
+    favorites: "§e★ पसंदीदा\n§8[{count} स्टिकर]"
+    recents: "§b⏱ हाल ही में इस्तेमाल\n§8त्वरित पहुंच"
+    search: "§d🔍 स्टिकर खोजें\n§8नाम या कोड से"
+    sound-on: "§a[चालू] स्टिकर ध्वनियाँ\n§8म्यूट करने के लिए टैप करें"
+    sound-off: "§c[बंद] स्टिकर ध्वनियाँ\n§8चालू करने के लिए टैप करें"
+    unlocked-format: "[{unlocked}/{total} अनलॉक]"
+  list:
+    content: "§7विवरण देखने या चैट में भेजने के लिए किसी भी स्टिकर पर टैप करें:"
+    empty: "§cइस अनुभाग में कोई स्टिकर नहीं मिला।"
+    back: "§c<< मुख्य मेनू पर वापस जाएं\n§8वापस"
+  detail:
+    header: "§8---------------------------------"
+    sticker: "  §7स्टिकर: §f{name}"
+    code: "  §7चैट कोड: §e{code}"
+    pack: "  §7पैक: §f{category}"
+    status: "  §7स्थिति: {status}"
+    favorite: "  §7पसंदीदा: {fav}"
+    usages: "  §7उपयोग: §a{usages}"
+    unlocked: "§aअनलॉक"
+    locked: "§cलॉक (वीआईपी आवश्यक)"
+    in-fav: "§e★ पसंदीदा में"
+    not-fav: "§7पसंदीदा में नहीं"
+    prompt: "§eकृपया एक क्रिया चुनें:"
+    send: "§a▶ चैट में भेजें\n§8{code}"
+    send-touch: "§a✦ चैट में भेजें\n§8जल्दी भेजने के लिए टैप करें"
+    locked-touch: "§c🔒 लॉक (अनुमति आवश्यक)\n§8आप इस स्टिकर का उपयोग नहीं कर सकते"
+    fav-add: "§e★ पसंदीदा में जोड़ें\n§8त्वरित पहुंच के लिए सहेजें"
+    fav-remove: "§c✖ पसंदीदा से हटाएं\n§8सूची से निकालें"
+    back: "§c<< सूची पर वापस जाएं\n§8वापस"
+    close: "§7◀ वापस / बंद करें\n§8मेनू बंद करें"
+    modal-title: "§6✦ {name} ✦"
+  search:
+    title: "§6✦ स्टिकर खोजें ✦"
+    label: "§7स्टिकर का नाम या कोड दर्ज करें:"
+    placeholder: "उदा. pepe, cat, dog"
+
+# Discord Integration & Webhooks
+discord-join-message: "🟢 **{player}** सर्वर में शामिल हुआ!"
+discord-quit-message: "🔴 **{player}** ने सर्वर छोड़ दिया।"
+discord-death-message: "☠️ {message}"
+discord-advancement-message: "🏆 **{player}** ने उपलब्धि हासिल की: **[{title}]**"
+discord-bot-name: "सर्वर सूचना"
+discord-sticker-embed-title: "✦ स्टिकर: {name} ✦"
+discord-test-success: "<green>✔ डिस्कॉर्ड वेबहुक परीक्षण सफल! (HTTP {code}, {time}ms)</green>"
+discord-test-failed: "<red>✖ डिस्कॉर्ड वेबहुक परीक्षण विफल! (HTTP {code}, {time}ms) - कृपया वेबहुक यूआरएल जांचें।</red>"
+discord-settings-title: "<gradient:#5865F2:#57F287><b>✦ डिस्कॉर्ड वेबहुक सेटिंग्स ✦</b></gradient>"
+discord-toggle-updated: "<green><b>✔ डिस्कॉर्ड सेटिंग अपडेट की गई:</b> <yellow>{feature}</yellow> अब {status} है!</green>"
+discord-url-updated: "<green><b>✔ डिस्कॉर्ड वेबहुक यूआरएल सफलतापूर्वक अपडेट किया गया!</b></green>"
+discord-events-url-updated: "<green><b>✔ डिस्कॉर्ड इवेंट्स वेबहुक यूआरएल सफलतापूर्वक अपडेट किया गया!</b></green>"
+discord-mode-updated: "<green><b>✔ डिस्कॉर्ड अग्रेषण मोड सेट किया गया: <yellow>{mode}</yellow></b></green>"
+discord-avatar-updated: "<green><b>✔ डिस्कॉर्ड अवतार प्रदाता सेट किया गया: <yellow>{provider}</yellow></b></green>"
+discord-status-header: "<gradient:#5865F2:#57F287><b>═════════ डिस्कॉर्ड वेबहुक स्थिति ═════════</b></gradient>"
+discord-status-footer: "<gradient:#5865F2:#57F287><b>═════════════════════════════════════════════</b></gradient>"
+discord-role-ping-blocked: "<red><b>[!]</b> सुरक्षा कारणों से डिस्कॉर्ड रोल मेंशन ब्लॉक हैं।</red>"
+discord-user-ping-blocked: "<red><b>[!]</b> सुरक्षा कारणों से डिस्कॉर्ड यूजर मेंशन ब्लॉक हैं।</red>"
+discord-rate-limited: "<yellow><b>[!]</b> आप डिस्कॉर्ड पर बहुत तेजी से संदेश भेज रहे हैं। संदेश केवल खेल में भेजा गया।</yellow>"
+
+# Admin Setup & Maintenance
+admin-only-players-command: "<red>यह कमांड केवल खिलाड़ी ही चला सकते हैं!</red>"
+admin-welcome-prompt: "<gradient:#FF5555:#FFAA00><b>✦ VebaStickers सेटअप विज़ार्ड ✦</b></gradient> <gray>स्वागत है! सेटिंग्स की समीक्षा के लिए </gray><gold><click:run_command:'/vsa setup'><b>[⚙ सेटअप पैनल]</b></click></gold> <gray>या </gray><yellow><click:run_command:'/vsa welcome'><b>[📖 सेटअप गाइडबुक]</b></click></yellow> <gray>पर क्लिक करें।</gray>"
+admin-setup-completed: "<green><b>✔ सेटअप विज़ार्ड सफलतापूर्वक पूरा हुआ!</b> VebaStickers में आपका स्वागत है।</green>"
+admin-purge-defaults-success: "<green><b>✔ डिफ़ॉल्ट स्टिकर और इमोजी साफ़ कर दिए गए!</b> बैकअप सहेजे गए।</green>"
+admin-restore-defaults-success: "<green><b>✔ डिफ़ॉल्ट स्टिकर और 60+ इमोजी सफलतापूर्वक पुनर्स्थापित किए गए!</b></green>"
+
+# Categories
+categories:
+  smileys:
+    name: "<gradient:#FFE000:#799F0C><b>स्माइली और चेहरे</b></gradient>"
+    description: "<gray>क्लासिक भावनाएं और चेहरे के भाव</gray>"
+  essentials:
+    name: "<gradient:#FF416C:#FF4B2B><b>ज़रूरी और प्रतिक्रियाएं</b></gradient>"
+    description: "<gray>आग, दिल, खोपड़ी और प्रतिक्रिया आइकन</gray>"
+  minecraft:
+    name: "<gradient:#56CCF2:#2F80ED><b>माइनक्राफ्ट और आरपीजी</b></gradient>"
+    description: "<gray>हीरे, तलवारें, ढालें और गेम बैज</gray>"
+  memes:
+    name: "<gradient:#11998E:#38EF7D><b>मीम्स और गेमिंग</b></gradient>"
+    description: "<gray>पेपे, गीगाचैड, कैटवाइब और वायरल मीम्स</gray>"
+  ranks:
+    name: "<gradient:#F7971E:#FFD200><b>रैंक और बैज</b></gradient>"
+    description: "<gray>वीआईपी, एडमिन, ताज और खिलाड़ी बैज</gray>"
+  symbols:
+    name: "<gradient:#A18CD1:#FBC2EB><b>प्रतीक और तीर</b></gradient>"
+    description: "<gray>तीर, तारे, संगीत और सजावटी प्रतीक</gray>"
+  cats:
+    name: "<gradient:#FF9966:#FF5E62><b>✦ बिल्लियाँ ✦</b></gradient>"
+    description: "<gray>प्यारे और मजेदार बिल्ली के स्टिकर</gray>"
+  dogs:
+    name: "<gradient:#4E65FF:#92EFFD><b>✦ कुत्ते ✦</b></gradient>"
+    description: "<gray>चंचल और खुशमिजाज कुत्ते के स्टिकर</gray>"
+  enik_enike:
+    name: "<gradient:#FF758C:#FF7EB3><b>✦ एनीक और एनीके ✦</b></gradient>"
+    description: "<gray>प्यारे एनीक और एनीके साहसिक स्टिकर</gray>"
+  special_characters:
+    name: "<gradient:#FAD961:#F76B1C><b>✦ विशेष और पात्र ✦</b></gradient>"
+    description: "<gray>विशेष एनिमेटेड और प्रतिष्ठित चरित्र स्टिकर</gray>"
+
+# Chat Emojis (72 items)
+emojis:
+  smile:
+    name: "<yellow>मुस्कान</yellow>"
+  grin:
+    name: "<yellow>मुस्कुराहट</yellow>"
+  laugh:
+    name: "<yellow>हंसी</yellow>"
+  joy:
+    name: "<yellow>ख़ुशी के आंसू</yellow>"
+  sob:
+    name: "<aqua>रोना</aqua>"
+  thinking:
+    name: "<yellow>सोचते हुए</yellow>"
+  clown:
+    name: "<red>जोकर</red>"
+  cool:
+    name: "<gold>कूल चश्मा</gold>"
+  sunglasses:
+    name: "<gold>धूप का चश्मा</gold>"
+  angry:
+    name: "<red>गुस्सैल चेहरा</red>"
+  wink:
+    name: "<yellow>आंख मारना</yellow>"
+  pleading:
+    name: "<yellow>विनम्र आँखें</yellow>"
+  flushed:
+    name: "<gold>शरमाया हुआ चेहरा</gold>"
+  sleepy:
+    name: "<blue>नींद में चेहरा</blue>"
+  screaming:
+    name: "<aqua>चीखते हुए</aqua>"
+  partying:
+    name: "<gradient:#FF416C:#8A2387>पार्टी चेहरा</gradient>"
+  fire:
+    name: "<gold>आग</gold>"
+  heart:
+    name: "<red>लाल दिल</red>"
+  broken_heart:
+    name: "<dark_red>टूटा हुआ दिल</dark_red>"
+  sparkles:
+    name: "<yellow>चमक</yellow>"
+  "100":
+    name: "<red>सौ अंक</red>"
+  skull:
+    name: "<gray>खोपड़ी</gray>"
+  check:
+    name: "<green>सही का निशान</green>"
+  cross:
+    name: "<red>गलत का निशान</red>"
+  star:
+    name: "<yellow>सुनहरा तारा</yellow>"
+  warning:
+    name: "<gold>चेतावनी चिन्ह</gold>"
+  eyes:
+    name: "<white>आँखें</white>"
+  thumbsup:
+    name: "<yellow>अंगूठा ऊपर</yellow>"
+  thumbsdown:
+    name: "<yellow>अंगूठा नीचे</yellow>"
+  clap:
+    name: "<yellow>ताली</yellow>"
+  pray:
+    name: "<gold>हाथ जोड़ना</gold>"
+  rocket:
+    name: "<red>रॉकेट</red>"
+  diamond:
+    name: "<aqua>हीरा</aqua>"
+  emerald:
+    name: "<green>पन्ना</green>"
+  netherite:
+    name: "<dark_gray>नेदराइट सिल्लियां</dark_gray>"
+  gold:
+    name: "<gold>सोने की सिल्लियां</gold>"
+  sword:
+    name: "<white>हीरे की तलवार</white>"
+  pickaxe:
+    name: "<aqua>हीरे की कुदाल</aqua>"
+  bow:
+    name: "<gold>धनुष और बाण</gold>"
+  shield:
+    name: "<yellow>लड़ाकू ढाल</yellow>"
+  totem:
+    name: "<yellow>अमरता का टोटेम</yellow>"
+  golden_apple:
+    name: "<gold>सुनहरा सेब</gold>"
+  creeper:
+    name: "<green>क्रीपर चेहरा</green>"
+  heart_pixel:
+    name: "<red>पिक्सेल दिल</red>"
+  half_heart:
+    name: "<dark_red>आधा दिल</dark_red>"
+  xp_bottle:
+    name: "<green>अनुभव की बोतल</green>"
+  ender_pearl:
+    name: "<dark_aqua>एंडर मोती</dark_aqua>"
+  pepe_kek:
+    name: "<green>पेपे केक</green>"
+  pepe_sad:
+    name: "<blue>उदास पेपे</blue>"
+  pepe_clap:
+    name: "<green>ताली बजाता पेपे</green>"
+  gigachad:
+    name: "<gray>गीगाचैड</gray>"
+  cat_vibe:
+    name: "<yellow>कैट वाइब</yellow>"
+  doge:
+    name: "<gold>डोज वाओ</gold>"
+  popcat:
+    name: "<white>पॉप कैट</white>"
+  rip:
+    name: "<dark_gray>शांति मिले</dark_gray>"
+  gg:
+    name: "<gold>अच्छा खेल (GG)</gold>"
+  f:
+    name: "<red>F दबाएं</red>"
+  ez:
+    name: "<green>आसान जीत (EZ)</green>"
+  sus:
+    name: "<red>संदिग्ध (SUS)</red>"
+  crown:
+    name: "<gold>शाही मुकुट</gold>"
+  vip:
+    name: "<green>वीआईपी बैज</green>"
+  mod:
+    name: "<blue>मॉडरेटर ढाल</blue>"
+  admin:
+    name: "<red>प्रशासक</red>"
+  coin:
+    name: "<gold>सोने का सिक्का</gold>"
+  trophy:
+    name: "<yellow>चैंपियन ट्रॉफी</yellow>"
+  verified:
+    name: "<aqua>सत्यापित बैज</aqua>"
+  arrow_right:
+    name: "<yellow>दायाँ तीर</yellow>"
+  arrow_left:
+    name: "<yellow>बायाँ तीर</yellow>"
+  arrow_up:
+    name: "<yellow>ऊपर का तीर</yellow>"
+  lightning:
+    name: "<gold>बिजली</gold>"
+  music:
+    name: "<light_purple>संगीत नोट</light_purple>"
+  bell:
+    name: "<yellow>अधिसूचना घंटी</yellow>"
+
+# Sticker Display Names (71 items)
+stickers:
+  happy_cat:
+    name: "<gradient:#FF9966:#FF5E62>खुश बिल्ली</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>खुश बिल्ली</b></gradient>"
+      - "<gray>कोड: </gray><aqua>:happy_cat:</aqua> <dark_gray>|</dark_gray> <gray>श्रेणी: </gray><yellow>बिल्लियाँ</yellow>"
+      - "<yellow>⭐ Veba स्टिकर</yellow> <gray>(भेजने के लिए क्लिक करें)</gray>"
+  happy_cat_2:
+    name: "<gradient:#FF9966:#FF5E62>मुस्कुराती बिल्ली</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>मुस्कुराती बिल्ली</b></gradient>"
+      - "<gray>कोड: </gray><aqua>:happy_cat_2:</aqua> <dark_gray>|</dark_gray> <gray>श्रेणी: </gray><yellow>बिल्लियाँ</yellow>"
+      - "<yellow>⭐ Veba स्टिकर</yellow> <gray>(भेजने के लिए क्लिक करें)</gray>"
+  happy_cat_3:
+    name: "<gradient:#FF9966:#FF5E62>प्रफुल्लित बिल्ली</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>प्रफुल्लित बिल्ली</b></gradient>"
+      - "<gray>कोड: </gray><aqua>:happy_cat_3:</aqua> <dark_gray>|</dark_gray> <gray>श्रेणी: </gray><yellow>बिल्लियाँ</yellow>"
+      - "<yellow>⭐ Veba स्टिकर</yellow> <gray>(भेजने के लिए क्लिक करें)</gray>"
+  happy_cat_4:
+    name: "<gradient:#FF9966:#FF5E62>सुकून भरी बिल्ली</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>सुकून भरी बिल्ली</b></gradient>"
+      - "<gray>कोड: </gray><aqua>:happy_cat_4:</aqua> <dark_gray>|</dark_gray> <gray>श्रेणी: </gray><yellow>बिल्लियाँ</yellow>"
+      - "<yellow>⭐ Veba स्टिकर</yellow> <gray>(भेजने के लिए क्लिक करें)</gray>"
+  angry_cat:
+    name: "<gradient:#FF9966:#FF5E62>गुस्सैल बिल्ली</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>गुस्सैल बिल्ली</b></gradient>"
+      - "<gray>कोड: </gray><aqua>:angry_cat:</aqua> <dark_gray>|</dark_gray> <gray>श्रेणी: </gray><yellow>बिल्लियाँ</yellow>"
+      - "<yellow>⭐ Veba स्टिकर</yellow> <gray>(भेजने के लिए क्लिक करें)</gray>"
+  angry_cat_2:
+    name: "<gradient:#FF9966:#FF5E62>फुफकारती बिल्ली</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>फुफकारती बिल्ली</b></gradient>"
+      - "<gray>कोड: </gray><aqua>:angry_cat_2:</aqua> <dark_gray>|</dark_gray> <gray>श्रेणी: </gray><yellow>बिल्लियाँ</yellow>"
+      - "<yellow>⭐ Veba स्टिकर</yellow> <gray>(भेजने के लिए क्लिक करें)</gray>"
+  angry_cat_3:
+    name: "<gradient:#FF9966:#FF5E62>उग्र बिल्ली</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>उग्र बिल्ली</b></gradient>"
+      - "<gray>कोड: </gray><aqua>:angry_cat_3:</aqua> <dark_gray>|</dark_gray> <gray>श्रेणी: </gray><yellow>बिल्लियाँ</yellow>"
+      - "<yellow>⭐ Veba स्टिकर</yellow> <gray>(भेजने के लिए क्लिक करें)</gray>"
+  angry_cat_4:
+    name: "<gradient:#FF9966:#FF5E62>पंजा मारती बिल्ली</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>पंजा मारती बिल्ली</b></gradient>"
+      - "<gray>कोड: </gray><aqua>:angry_cat_4:</aqua> <dark_gray>|</dark_gray> <gray>श्रेणी: </gray><yellow>बिल्लियाँ</yellow>"
+      - "<yellow>⭐ Veba स्टिकर</yellow> <gray>(भेजने के लिए क्लिक करें)</gray>"
+  crying_cat_1:
+    name: "<gradient:#FF9966:#FF5E62>रोता हुआ बिल्ली का बच्चा</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>रोता हुआ बिल्ली का बच्चा</b></gradient>"
+      - "<gray>कोड: </gray><aqua>:crying_cat_1:</aqua> <dark_gray>|</dark_gray> <gray>श्रेणी: </gray><yellow>बिल्लियाँ</yellow>"
+      - "<yellow>⭐ Veba स्टिकर</yellow> <gray>(भेजने के लिए क्लिक करें)</gray>"
+  crying_cat_2:
+    name: "<gradient:#FF9966:#FF5E62>सिसकती बिल्ली</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>सिसकती बिल्ली</b></gradient>"
+      - "<gray>कोड: </gray><aqua>:crying_cat_2:</aqua> <dark_gray>|</dark_gray> <gray>श्रेणी: </gray><yellow>बिल्लियाँ</yellow>"
+      - "<yellow>⭐ Veba स्टिकर</yellow> <gray>(भेजने के लिए क्लिक करें)</gray>"
+  crying_cat_3:
+    name: "<gradient:#FF9966:#FF5E62>आंसुओं से भरी बिल्ली</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>आंसुओं से भरी बिल्ली</b></gradient>"
+      - "<gray>कोड: </gray><aqua>:crying_cat_3:</aqua> <dark_gray>|</dark_gray> <gray>श्रेणी: </gray><yellow>बिल्लियाँ</yellow>"
+      - "<yellow>⭐ Veba स्टिकर</yellow> <gray>(भेजने के लिए क्लिक करें)</gray>"
+  love_cat_1:
+    name: "<gradient:#FF9966:#FF5E62>दिल वाली आँखों की बिल्ली</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>दिल वाली आँखों की बिल्ली</b></gradient>"
+      - "<gray>कोड: </gray><aqua>:love_cat_1:</aqua> <dark_gray>|</dark_gray> <gray>श्रेणी: </gray><yellow>बिल्लियाँ</yellow>"
+      - "<yellow>⭐ Veba स्टिकर</yellow> <gray>(भेजने के लिए क्लिक करें)</gray>"
+  love_cat_2:
+    name: "<gradient:#FF9966:#FF5E62>प्यार में डूबी बिल्ली</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>प्यार में डूबी बिल्ली</b></gradient>"
+      - "<gray>कोड: </gray><aqua>:love_cat_2:</aqua> <dark_gray>|</dark_gray> <gray>श्रेणी: </gray><yellow>बिल्लियाँ</yellow>"
+      - "<yellow>⭐ Veba स्टिकर</yellow> <gray>(भेजने के लिए क्लिक करें)</gray>"
+  love_cat_3:
+    name: "<gradient:#FF9966:#FF5E62>गले लगाने वाली बिल्ली</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>गले लगाने वाली बिल्ली</b></gradient>"
+      - "<gray>कोड: </gray><aqua>:love_cat_3:</aqua> <dark_gray>|</dark_gray> <gray>श्रेणी: </gray><yellow>बिल्लियाँ</yellow>"
+      - "<yellow>⭐ Veba स्टिकर</yellow> <gray>(भेजने के लिए क्लिक करें)</gray>"
+  love_cat_4:
+    name: "<gradient:#FF9966:#FF5E62>चुंबन भेजती बिल्ली</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>चुंबन भेजती बिल्ली</b></gradient>"
+      - "<gray>कोड: </gray><aqua>:love_cat_4:</aqua> <dark_gray>|</dark_gray> <gray>श्रेणी: </gray><yellow>बिल्लियाँ</yellow>"
+      - "<yellow>⭐ Veba स्टिकर</yellow> <gray>(भेजने के लिए क्लिक करें)</gray>"
+  love_cat_5:
+    name: "<gradient:#FF9966:#FF5E62>रोमांटिक बिल्ली</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>रोमांटिक बिल्ली</b></gradient>"
+      - "<gray>कोड: </gray><aqua>:love_cat_5:</aqua> <dark_gray>|</dark_gray> <gray>श्रेणी: </gray><yellow>बिल्लियाँ</yellow>"
+      - "<yellow>⭐ Veba स्टिकर</yellow> <gray>(भेजने के लिए क्लिक करें)</gray>"
+  sad_cat_1:
+    name: "<gradient:#FF9966:#FF5E62>तबाह बिल्ली</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>तबाह बिल्ली</b></gradient>"
+      - "<gray>कोड: </gray><aqua>:sad_cat_1:</aqua> <dark_gray>|</dark_gray> <gray>श्रेणी: </gray><yellow>बिल्लियाँ</yellow>"
+      - "<yellow>⭐ Veba स्टिकर</yellow> <gray>(भेजने के लिए क्लिक करें)</gray>"
+  sad_cat_2:
+    name: "<gradient:#FF9966:#FF5E62>उदास बिल्ली</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>उदास बिल्ली</b></gradient>"
+      - "<gray>कोड: </gray><aqua>:sad_cat_2:</aqua> <dark_gray>|</dark_gray> <gray>श्रेणी: </gray><yellow>बिल्लियाँ</yellow>"
+      - "<yellow>⭐ Veba स्टिकर</yellow> <gray>(भेजने के लिए क्लिक करें)</gray>"
+  sad_cat_3:
+    name: "<gradient:#FF9966:#FF5E62>अकेली बिल्ली</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>अकेली बिल्ली</b></gradient>"
+      - "<gray>कोड: </gray><aqua>:sad_cat_3:</aqua> <dark_gray>|</dark_gray> <gray>श्रेणी: </gray><yellow>बिल्लियाँ</yellow>"
+      - "<yellow>⭐ Veba स्टिकर</yellow> <gray>(भेजने के लिए क्लिक करें)</gray>"
+  sad_cat_4:
+    name: "<gradient:#FF9966:#FF5E62>खामोश उदास बिल्ली</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>खामोश उदास बिल्ली</b></gradient>"
+      - "<gray>कोड: </gray><aqua>:sad_cat_4:</aqua> <dark_gray>|</dark_gray> <gray>श्रेणी: </gray><yellow>बिल्लियाँ</yellow>"
+      - "<yellow>⭐ Veba स्टिकर</yellow> <gray>(भेजने के लिए क्लिक करें)</gray>"
+  sad_cat_5:
+    name: "<gradient:#FF9966:#FF5E62>चिंतनशील बिल्ली</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>चिंतनशील बिल्ली</b></gradient>"
+      - "<gray>कोड: </gray><aqua>:sad_cat_5:</aqua> <dark_gray>|</dark_gray> <gray>श्रेणी: </gray><yellow>बिल्लियाँ</yellow>"
+      - "<yellow>⭐ Veba स्टिकर</yellow> <gray>(भेजने के लिए क्लिक करें)</gray>"
+  sad_cat_6:
+    name: "<gradient:#FF9966:#FF5E62>भीगी आँखों वाली बिल्ली</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>भीगी आँखों वाली बिल्ली</b></gradient>"
+      - "<gray>कोड: </gray><aqua>:sad_cat_6:</aqua> <dark_gray>|</dark_gray> <gray>श्रेणी: </gray><yellow>बिल्लियाँ</yellow>"
+      - "<yellow>⭐ Veba स्टिकर</yellow> <gray>(भेजने के लिए क्लिक करें)</gray>"
+  surprised_cat_1:
+    name: "<gradient:#FF9966:#FF5E62>स्तब्ध बिल्ली</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>स्तब्ध बिल्ली</b></gradient>"
+      - "<gray>कोड: </gray><aqua>:surprised_cat_1:</aqua> <dark_gray>|</dark_gray> <gray>श्रेणी: </gray><yellow>बिल्लियाँ</yellow>"
+      - "<yellow>⭐ Veba स्टिकर</yellow> <gray>(भेजने के लिए क्लिक करें)</gray>"
+  surprised_cat_2:
+    name: "<gradient:#FF9966:#FF5E62>फटी आँखों वाली बिल्ली</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>फटी आँखों वाली बिल्ली</b></gradient>"
+      - "<gray>कोड: </gray><aqua>:surprised_cat_2:</aqua> <dark_gray>|</dark_gray> <gray>श्रेणी: </gray><yellow>बिल्लियाँ</yellow>"
+      - "<yellow>⭐ Veba स्टिकर</yellow> <gray>(भेजने के लिए क्लिक करें)</gray>"
+  surprised_cat_3:
+    name: "<gradient:#FF9966:#FF5E62>अवाक बिल्ली</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>अवाक बिल्ली</b></gradient>"
+      - "<gray>कोड: </gray><aqua>:surprised_cat_3:</aqua> <dark_gray>|</dark_gray> <gray>श्रेणी: </gray><yellow>बिल्लियाँ</yellow>"
+      - "<yellow>⭐ Veba स्टिकर</yellow> <gray>(भेजने के लिए क्लिक करें)</gray>"
+  surprised_cat_4:
+    name: "<gradient:#FF9966:#FF5E62>हक्का-बक्का बिल्ली</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>हक्का-बक्का बिल्ली</b></gradient>"
+      - "<gray>कोड: </gray><aqua>:surprised_cat_4:</aqua> <dark_gray>|</dark_gray> <gray>श्रेणी: </gray><yellow>बिल्लियाँ</yellow>"
+      - "<yellow>⭐ Veba स्टिकर</yellow> <gray>(भेजने के लिए क्लिक करें)</gray>"
+  blushing_cat_1:
+    name: "<gradient:#FF9966:#FF5E62>शरमाता बिल्ली का बच्चा</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>शरमाता बिल्ली का बच्चा</b></gradient>"
+      - "<gray>कोड: </gray><aqua>:blushing_cat_1:</aqua> <dark_gray>|</dark_gray> <gray>श्रेणी: </gray><yellow>बिल्लियाँ</yellow>"
+      - "<yellow>⭐ Veba स्टिकर</yellow> <gray>(भेजने के लिए क्लिक करें)</gray>"
+  blushing_cat_2:
+    name: "<gradient:#FF9966:#FF5E62>शर्मीली बिल्ली</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>शर्मीली बिल्ली</b></gradient>"
+      - "<gray>कोड: </gray><aqua>:blushing_cat_2:</aqua> <dark_gray>|</dark_gray> <gray>श्रेणी: </gray><yellow>बिल्लियाँ</yellow>"
+      - "<yellow>⭐ Veba स्टिकर</yellow> <gray>(भेजने के लिए क्लिक करें)</gray>"
+  bouquet_cat:
+    name: "<gradient:#FF9966:#FF5E62>गुलदस्ते वाली बिल्ली</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>गुलदस्ते वाली बिल्ली</b></gradient>"
+      - "<gray>कोड: </gray><aqua>:bouquet_cat:</aqua> <dark_gray>|</dark_gray> <gray>श्रेणी: </gray><yellow>बिल्लियाँ</yellow>"
+      - "<yellow>⭐ Veba स्टिकर</yellow> <gray>(भेजने के लिए क्लिक करें)</gray>"
+  peeking_cat:
+    name: "<gradient:#FF9966:#FF5E62>झांकती हुई बिल्ली</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>झांकती हुई बिल्ली</b></gradient>"
+      - "<gray>कोड: </gray><aqua>:peeking_cat:</aqua> <dark_gray>|</dark_gray> <gray>श्रेणी: </gray><yellow>बिल्लियाँ</yellow>"
+      - "<yellow>⭐ Veba स्टिकर</yellow> <gray>(भेजने के लिए क्लिक करें)</gray>"
+  diplomat_cat:
+    name: "<gradient:#FF9966:#FF5E62>राजनयिक बिल्ली</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>राजनयिक बिल्ली</b></gradient>"
+      - "<gray>कोड: </gray><aqua>:diplomat_cat:</aqua> <dark_gray>|</dark_gray> <gray>श्रेणी: </gray><yellow>बिल्लियाँ</yellow>"
+      - "<yellow>⭐ Veba स्टिकर</yellow> <gray>(भेजने के लिए क्लिक करें)</gray>"
+  thinking_cat:
+    name: "<gradient:#FF9966:#FF5E62>दार्शनिक बिल्ली</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>दार्शनिक बिल्ली</b></gradient>"
+      - "<gray>कोड: </gray><aqua>:thinking_cat:</aqua> <dark_gray>|</dark_gray> <gray>श्रेणी: </gray><yellow>बिल्लियाँ</yellow>"
+      - "<yellow>⭐ Veba स्टिकर</yellow> <gray>(भेजने के लिए क्लिक करें)</gray>"
+  red_cat:
+    name: "<gradient:#FF9966:#FF5E62>आग जैसी लाल बिल्ली</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>आग जैसी लाल बिल्ली</b></gradient>"
+      - "<gray>कोड: </gray><aqua>:red_cat:</aqua> <dark_gray>|</dark_gray> <gray>श्रेणी: </gray><yellow>बिल्लियाँ</yellow>"
+      - "<yellow>⭐ Veba स्टिकर</yellow> <gray>(भेजने के लिए क्लिक करें)</gray>"
+  glance_cat:
+    name: "<gradient:#FF9966:#FF5E62>तिरछी नज़र वाली बिल्ली</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>तिरछी नज़र वाली बिल्ली</b></gradient>"
+      - "<gray>कोड: </gray><aqua>:glance_cat:</aqua> <dark_gray>|</dark_gray> <gray>श्रेणी: </gray><yellow>बिल्लियाँ</yellow>"
+      - "<yellow>⭐ Veba स्टिकर</yellow> <gray>(भेजने के लिए क्लिक करें)</gray>"
+  waking_cat:
+    name: "<gradient:#FF9966:#FF5E62>सुबह की चिड़चिड़ी बिल्ली</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>सुबह की चिड़चिड़ी बिल्ली</b></gradient>"
+      - "<gray>कोड: </gray><aqua>:waking_cat:</aqua> <dark_gray>|</dark_gray> <gray>श्रेणी: </gray><yellow>बिल्लियाँ</yellow>"
+      - "<yellow>⭐ Veba स्टिकर</yellow> <gray>(भेजने के लिए क्लिक करें)</gray>"
+  xs_cat:
+    name: "<gradient:#FF9966:#FF5E62>पॉकेट बिल्ली का बच्चा</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>पॉकेट बिल्ली का बच्चा</b></gradient>"
+      - "<gray>कोड: </gray><aqua>:xs_cat:</aqua> <dark_gray>|</dark_gray> <gray>श्रेणी: </gray><yellow>बिल्लियाँ</yellow>"
+      - "<yellow>⭐ Veba स्टिकर</yellow> <gray>(भेजने के लिए क्लिक करें)</gray>"
+  screaming_cat:
+    name: "<gradient:#FF9966:#FF5E62>चीखती घबराई बिल्ली</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>चीखती घबराई बिल्ली</b></gradient>"
+      - "<gray>कोड: </gray><aqua>:screaming_cat:</aqua> <dark_gray>|</dark_gray> <gray>श्रेणी: </gray><yellow>बिल्लियाँ</yellow>"
+      - "<yellow>⭐ Veba स्टिकर</yellow> <gray>(भेजने के लिए क्लिक करें)</gray>"
+  staring_dog:
+    name: "<gradient:#4E65FF:#92EFFD>घूरता हुआ कुत्ता</gradient>"
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>घूरता हुआ कुत्ता</b></gradient>"
+      - "<gray>कोड: </gray><aqua>:staring_dog:</aqua> <dark_gray>|</dark_gray> <gray>श्रेणी: </gray><yellow>कुत्ते</yellow>"
+      - "<yellow>⭐ Veba स्टिकर</yellow> <gray>(भेजने के लिए क्लिक करें)</gray>"
+  biting_dog:
+    name: "<gradient:#4E65FF:#92EFFD>काटने वाला पिल्ला</gradient>"
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>काटने वाला पिल्ला</b></gradient>"
+      - "<gray>कोड: </gray><aqua>:biting_dog:</aqua> <dark_gray>|</dark_gray> <gray>श्रेणी: </gray><yellow>कुत्ते</yellow>"
+      - "<yellow>⭐ Veba स्टिकर</yellow> <gray>(भेजने के लिए क्लिक करें)</gray>"
+  calling_dog:
+    name: "<gradient:#4E65FF:#92EFFD>फोन पर बात करता कुत्ता</gradient>"
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>फोन पर बात करता कुत्ता</b></gradient>"
+      - "<gray>कोड: </gray><aqua>:calling_dog:</aqua> <dark_gray>|</dark_gray> <gray>श्रेणी: </gray><yellow>कुत्ते</yellow>"
+      - "<yellow>⭐ Veba स्टिकर</yellow> <gray>(भेजने के लिए क्लिक करें)</gray>"
+  halay_dog:
+    name: "<gradient:#4E65FF:#92EFFD>पार्टी डांस कुत्ता</gradient>"
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>पार्टी डांस कुत्ता</b></gradient>"
+      - "<gray>कोड: </gray><aqua>:halay_dog:</aqua> <dark_gray>|</dark_gray> <gray>श्रेणी: </gray><yellow>कुत्ते</yellow>"
+      - "<yellow>⭐ Veba स्टिकर</yellow> <gray>(भेजने के लिए क्लिक करें)</gray>"
+  scared_dog:
+    name: "<gradient:#4E65FF:#92EFFD>डरा हुआ पिल्ला</gradient>"
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>डरा हुआ पिल्ला</b></gradient>"
+      - "<gray>कोड: </gray><aqua>:scared_dog:</aqua> <dark_gray>|</dark_gray> <gray>श्रेणी: </gray><yellow>कुत्ते</yellow>"
+      - "<yellow>⭐ Veba स्टिकर</yellow> <gray>(भेजने के लिए क्लिक करें)</gray>"
+  maddening_dog:
+    name: "<gradient:#4E65FF:#92EFFD>चिढ़ाने वाला कुत्ता</gradient>"
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>चिढ़ाने वाला कुत्ता</b></gradient>"
+      - "<gray>कोड: </gray><aqua>:maddening_dog:</aqua> <dark_gray>|</dark_gray> <gray>श्रेणी: </gray><yellow>कुत्ते</yellow>"
+      - "<yellow>⭐ Veba स्टिकर</yellow> <gray>(भेजने के लिए क्लिक करें)</gray>"
+  angry_dog_1:
+    name: "<gradient:#4E65FF:#92EFFD>गुर्राता हुआ कुत्ता</gradient>"
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>गुर्राता हुआ कुत्ता</b></gradient>"
+      - "<gray>कोड: </gray><aqua>:angry_dog_1:</aqua> <dark_gray>|</dark_gray> <gray>श्रेणी: </gray><yellow>कुत्ते</yellow>"
+      - "<yellow>⭐ Veba स्टिकर</yellow> <gray>(भेजने के लिए क्लिक करें)</gray>"
+  angry_dog_2:
+    name: "<gradient:#4E65FF:#92EFFD>दाँत दिखाता कुत्ता</gradient>"
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>दाँत दिखाता कुत्ता</b></gradient>"
+      - "<gray>कोड: </gray><aqua>:angry_dog_2:</aqua> <dark_gray>|</dark_gray> <gray>श्रेणी: </gray><yellow>कुत्ते</yellow>"
+      - "<yellow>⭐ Veba स्टिकर</yellow> <gray>(भेजने के लिए क्लिक करें)</gray>"
+  blushing_dog:
+    name: "<gradient:#4E65FF:#92EFFD>शरमाता हुआ पिल्ला</gradient>"
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>शरमाता हुआ पिल्ला</b></gradient>"
+      - "<gray>कोड: </gray><aqua>:blushing_dog:</aqua> <dark_gray>|</dark_gray> <gray>श्रेणी: </gray><yellow>कुत्ते</yellow>"
+      - "<yellow>⭐ Veba स्टिकर</yellow> <gray>(भेजने के लिए क्लिक करें)</gray>"
+  sad_dog_1:
+    name: "<gradient:#4E65FF:#92EFFD>उदास आँखों वाला पिल्ला</gradient>"
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>उदास आँखों वाला पिल्ला</b></gradient>"
+      - "<gray>कोड: </gray><aqua>:sad_dog_1:</aqua> <dark_gray>|</dark_gray> <gray>श्रेणी: </gray><yellow>कुत्ते</yellow>"
+      - "<yellow>⭐ Veba स्टिकर</yellow> <gray>(भेजने के लिए क्लिक करें)</gray>"
+  sad_dog_2:
+    name: "<gradient:#4E65FF:#92EFFD>दिल टूटा कुत्ता</gradient>"
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>दिल टूटा कुत्ता</b></gradient>"
+      - "<gray>कोड: </gray><aqua>:sad_dog_2:</aqua> <dark_gray>|</dark_gray> <gray>श्रेणी: </gray><yellow>कुत्ते</yellow>"
+      - "<yellow>⭐ Veba स्टिकर</yellow> <gray>(भेजने के लिए क्लिक करें)</gray>"
+  surprised_dog_1:
+    name: "<gradient:#4E65FF:#92EFFD>उलझन में कुत्ता</gradient>"
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>उलझन में कुत्ता</b></gradient>"
+      - "<gray>कोड: </gray><aqua>:surprised_dog_1:</aqua> <dark_gray>|</dark_gray> <gray>श्रेणी: </gray><yellow>कुत्ते</yellow>"
+      - "<yellow>⭐ Veba स्टिकर</yellow> <gray>(भेजने के लिए क्लिक करें)</gray>"
+  surprised_dog_2:
+    name: "<gradient:#4E65FF:#92EFFD>सदमे में जमा कुत्ता</gradient>"
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>सदमे में जमा कुत्ता</b></gradient>"
+      - "<gray>कोड: </gray><aqua>:surprised_dog_2:</aqua> <dark_gray>|</dark_gray> <gray>श्रेणी: </gray><yellow>कुत्ते</yellow>"
+      - "<yellow>⭐ Veba स्टिकर</yellow> <gray>(भेजने के लिए क्लिक करें)</gray>"
+  surprised_dog_3:
+    name: "<gradient:#4E65FF:#92EFFD>चौड़ी आँखों वाला पिल्ला</gradient>"
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>चौड़ी आँखों वाला पिल्ला</b></gradient>"
+      - "<gray>कोड: </gray><aqua>:surprised_dog_3:</aqua> <dark_gray>|</dark_gray> <gray>श्रेणी: </gray><yellow>कुत्ते</yellow>"
+      - "<yellow>⭐ Veba स्टिकर</yellow> <gray>(भेजने के लिए क्लिक करें)</gray>"
+  surprised_dog_4:
+    name: "<gradient:#4E65FF:#92EFFD>चौंकने वाला कुत्ता</gradient>"
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>चौंकने वाला कुत्ता</b></gradient>"
+      - "<gray>कोड: </gray><aqua>:surprised_dog_4:</aqua> <dark_gray>|</dark_gray> <gray>श्रेणी: </gray><yellow>कुत्ते</yellow>"
+      - "<yellow>⭐ Veba स्टिकर</yellow> <gray>(भेजने के लिए क्लिक करें)</gray>"
+  surprised_dog_5:
+    name: "<gradient:#4E65FF:#92EFFD>आश्चर्यचकित कुत्ता</gradient>"
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>आश्चर्यचकित कुत्ता</b></gradient>"
+      - "<gray>कोड: </gray><aqua>:surprised_dog_5:</aqua> <dark_gray>|</dark_gray> <gray>श्रेणी: </gray><yellow>कुत्ते</yellow>"
+      - "<yellow>⭐ Veba स्टिकर</yellow> <gray>(भेजने के लिए क्लिक करें)</gray>"
+  surprised_dog_6:
+    name: "<gradient:#4E65FF:#92EFFD>चक्कर में पड़ा कुत्ता</gradient>"
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>चक्कर में पड़ा कुत्ता</b></gradient>"
+      - "<gray>कोड: </gray><aqua>:surprised_dog_6:</aqua> <dark_gray>|</dark_gray> <gray>श्रेणी: </gray><yellow>कुत्ते</yellow>"
+      - "<yellow>⭐ Veba स्टिकर</yellow> <gray>(भेजने के लिए क्लिक करें)</gray>"
+  enik:
+    name: "<gradient:#FF758C:#FF7EB3>प्यारा एनीक</gradient>"
+    hover-text:
+      - "<gradient:#FF758C:#FF7EB3><b>प्यारा एनीक</b></gradient>"
+      - "<gray>कोड: </gray><aqua>:enik:</aqua> <dark_gray>|</dark_gray> <gray>श्रेणी: </gray><yellow>एनीक और एनीके</yellow>"
+      - "<yellow>⭐ Veba स्टिकर</yellow> <gray>(भेजने के लिए क्लिक करें)</gray>"
+  enike:
+    name: "<gradient:#FF758C:#FF7EB3>प्यारी एनीके</gradient>"
+    hover-text:
+      - "<gradient:#FF758C:#FF7EB3><b>प्यारी एनीके</b></gradient>"
+      - "<gray>कोड: </gray><aqua>:enike:</aqua> <dark_gray>|</dark_gray> <gray>श्रेणी: </gray><yellow>एनीक और एनीके</yellow>"
+      - "<yellow>⭐ Veba स्टिकर</yellow> <gray>(भेजने के लिए क्लिक करें)</gray>"
+  enik_ve_enike:
+    name: "<gradient:#FF758C:#FF7EB3>एनीक और एनीके का सच्चा प्यार</gradient>"
+    hover-text:
+      - "<gradient:#FF758C:#FF7EB3><b>एनीक और एनीके का सच्चा प्यार</b></gradient>"
+      - "<gray>कोड: </gray><aqua>:enik_ve_enike:</aqua> <dark_gray>|</dark_gray> <gray>श्रेणी: </gray><yellow>एनीक और एनीके</yellow>"
+      - "<yellow>⭐ Veba स्टिकर</yellow> <gray>(भेजने के लिए क्लिक करें)</gray>"
+  enik_ve_enike_nisan:
+    name: "<gradient:#FF758C:#FF7EB3>एनीक और एनीके की सगाई</gradient>"
+    hover-text:
+      - "<gradient:#FF758C:#FF7EB3><b>एनीक और एनीके की सगाई</b></gradient>"
+      - "<gray>कोड: </gray><aqua>:enik_ve_enike_nisan:</aqua> <dark_gray>|</dark_gray> <gray>श्रेणी: </gray><yellow>एनीक और एनीके</yellow>"
+      - "<yellow>⭐ Veba स्टिकर</yellow> <gray>(भेजने के लिए क्लिक करें)</gray>"
+  enik_ve_enike_cocuk:
+    name: "<gradient:#FF758C:#FF7EB3>एनीक और एनीके की शिशु खुशी</gradient>"
+    hover-text:
+      - "<gradient:#FF758C:#FF7EB3><b>एनीक और एनीके की शिशु खुशी</b></gradient>"
+      - "<gray>कोड: </gray><aqua>:enik_ve_enike_cocuk:</aqua> <dark_gray>|</dark_gray> <gray>श्रेणी: </gray><yellow>एनीक और एनीके</yellow>"
+      - "<yellow>⭐ Veba स्टिकर</yellow> <gray>(भेजने के लिए क्लिक करें)</gray>"
+  enik_ve_enike_cocuklar:
+    name: "<gradient:#FF758C:#FF7EB3>एनीक और एनीके का खुशहाल परिवार</gradient>"
+    hover-text:
+      - "<gradient:#FF758C:#FF7EB3><b>एनीक और एनीके का खुशहाल परिवार</b></gradient>"
+      - "<gray>कोड: </gray><aqua>:enik_ve_enike_cocuklar:</aqua> <dark_gray>|</dark_gray> <gray>श्रेणी: </gray><yellow>एनीक और एनीके</yellow>"
+      - "<yellow>⭐ Veba स्टिकर</yellow> <gray>(भेजने के लिए क्लिक करें)</gray>"
+  patrick:
+    name: "<gradient:#FAD961:#F76B1C>पैट्रिक स्टार</gradient>"
+    hover-text:
+      - "<gradient:#FAD961:#F76B1C><b>पैट्रिक स्टार</b></gradient>"
+      - "<gray>कोड: </gray><aqua>:patrick:</aqua> <dark_gray>|</dark_gray> <gray>श्रेणी: </gray><yellow>विशेष और मीम्स</yellow>"
+      - "<yellow>⭐ Veba स्टिकर</yellow> <gray>(भेजने के लिए क्लिक करें)</gray>"
+  flirty_bee:
+    name: "<gradient:#FAD961:#F76B1C>चुलबुली मधुमक्खी</gradient>"
+    hover-text:
+      - "<gradient:#FAD961:#F76B1C><b>चुलबुली मधुमक्खी</b></gradient>"
+      - "<gray>कोड: </gray><aqua>:flirty_bee:</aqua> <dark_gray>|</dark_gray> <gray>श्रेणी: </gray><yellow>विशेष और मीम्स</yellow>"
+      - "<yellow>⭐ Veba स्टिकर</yellow> <gray>(भेजने के लिए क्लिक करें)</gray>"
+  lashed_bee:
+    name: "<gradient:#FAD961:#F76B1C>आकर्षक पलकों वाली मधुमक्खी</gradient>"
+    hover-text:
+      - "<gradient:#FAD961:#F76B1C><b>आकर्षक पलकों वाली मधुमक्खी</b></gradient>"
+      - "<gray>कोड: </gray><aqua>:lashed_bee:</aqua> <dark_gray>|</dark_gray> <gray>श्रेणी: </gray><yellow>विशेष और मीम्स</yellow>"
+      - "<yellow>⭐ Veba स्टिकर</yellow> <gray>(भेजने के लिए क्लिक करें)</gray>"
+  aykut_fan:
+    name: "<gradient:#FAD961:#F76B1C>अयकूत पंखे का प्यार</gradient>"
+    hover-text:
+      - "<gradient:#FAD961:#F76B1C><b>अयकूत पंखे का प्यार</b></gradient>"
+      - "<gray>कोड: </gray><aqua>:aykut_fan:</aqua> <dark_gray>|</dark_gray> <gray>श्रेणी: </gray><yellow>विशेष और मीम्स</yellow>"
+      - "<yellow>⭐ Veba स्टिकर</yellow> <gray>(भेजने के लिए क्लिक करें)</gray>"
+  hamster_myshyla:
+    name: "<gradient:#FAD961:#F76B1C>गोल-मटोल हैम्स्टर मिशिला</gradient>"
+    hover-text:
+      - "<gradient:#FAD961:#F76B1C><b>गोल-मटोल हैम्स्टर मिशिला</b></gradient>"
+      - "<gray>कोड: </gray><aqua>:hamster_myshyla:</aqua> <dark_gray>|</dark_gray> <gray>श्रेणी: </gray><yellow>विशेष और मीम्स</yellow>"
+      - "<yellow>⭐ Veba स्टिकर</yellow> <gray>(भेजने के लिए क्लिक करें)</gray>"
+  theodore:
+    name: "<gradient:#FAD961:#F76B1C>ज्ञानी थियोडोर</gradient>"
+    hover-text:
+      - "<gradient:#FAD961:#F76B1C><b>ज्ञानी थियोडोर</b></gradient>"
+      - "<gray>कोड: </gray><aqua>:theodore:</aqua> <dark_gray>|</dark_gray> <gray>श्रेणी: </gray><yellow>विशेष और मीम्स</yellow>"
+      - "<yellow>⭐ Veba स्टिकर</yellow> <gray>(भेजने के लिए क्लिक करें)</gray>"
+  off_mood:
+    name: "<gradient:#FAD961:#F76B1C>थका हुआ आह</gradient>"
+    hover-text:
+      - "<gradient:#FAD961:#F76B1C><b>थका हुआ आह</b></gradient>"
+      - "<gray>कोड: </gray><aqua>:off_mood:</aqua> <dark_gray>|</dark_gray> <gray>श्रेणी: </gray><yellow>विशेष और मीम्स</yellow>"
+      - "<yellow>⭐ Veba स्टिकर</yellow> <gray>(भेजने के लिए क्लिक करें)</gray>"
+  angry_rage:
+    name: "<gradient:#FAD961:#F76B1C>पूर्ण क्रोध मोड</gradient>"
+    hover-text:
+      - "<gradient:#FAD961:#F76B1C><b>पूर्ण क्रोध मोड</b></gradient>"
+      - "<gray>कोड: </gray><aqua>:angry_rage:</aqua> <dark_gray>|</dark_gray> <gray>श्रेणी: </gray><yellow>विशेष और मीम्स</yellow>"
+      - "<yellow>⭐ Veba स्टिकर</yellow> <gray>(भेजने के लिए क्लिक करें)</gray>"
+  blushing_1:
+    name: "<gradient:#FAD961:#F76B1C>शर्मीला लाल होना</gradient>"
+    hover-text:
+      - "<gradient:#FAD961:#F76B1C><b>शर्मीला लाल होना</b></gradient>"
+      - "<gray>कोड: </gray><aqua>:blushing_1:</aqua> <dark_gray>|</dark_gray> <gray>श्रेणी: </gray><yellow>विशेष और मीम्स</yellow>"
+      - "<yellow>⭐ Veba स्टिकर</yellow> <gray>(भेजने के लिए क्लिक करें)</gray>"
+  blushing_2:
+    name: "<gradient:#FAD961:#F76B1C>मनमोहक शरमाना</gradient>"
+    hover-text:
+      - "<gradient:#FAD961:#F76B1C><b>मनमोहक शरमाना</b></gradient>"
+      - "<gray>कोड: </gray><aqua>:blushing_2:</aqua> <dark_gray>|</dark_gray> <gray>श्रेणी: </gray><yellow>विशेष और मीम्स</yellow>"
+      - "<yellow>⭐ Veba स्टिकर</yellow> <gray>(भेजने के लिए क्लिक करें)</gray>"
+  inci_osurdu:
+    name: "<gradient:#FAD961:#F76B1C>इन्सी क्लासिक मीम</gradient>"
+    hover-text:
+      - "<gradient:#FAD961:#F76B1C><b>इन्सी क्लासिक मीम</b></gradient>"
+      - "<gray>कोड: </gray><aqua>:inci_osurdu:</aqua> <dark_gray>|</dark_gray> <gray>श्रेणी: </gray><yellow>विशेष और मीम्स</yellow>"
+      - "<yellow>⭐ Veba स्टिकर</yellow> <gray>(भेजने के लिए क्लिक करें)</gray>"
+
+# Emoji Picker GUI Components
+emoji-gui:
+  title: "<gradient:#FFE000:#799F0C><b>✦ इमोजी सूची ✦</b></gradient>"
+  tab-all: "<gold><b>✦ सभी इमोजी</b></gold>"
+  cat-lore:
+    - "<dark_gray>श्रेणी: <white>{category}</white></dark_gray>"
+    - "<yellow>इस श्रेणी के अनुसार फ़िल्टर करने के लिए क्लिक करें।</yellow>"
+  switch-stickers: "<gradient:#FF5555:#FFAA00><b>स्टिकर पर जाएं ➔</b></gradient>"
+  switch-lore:
+    - "<gray>गैलरी शोकेस मोड में</gray>"
+    - "<gray>पूर्ण आकार के एचडी स्टिकर देखें।</gray>"
+    - "<yellow>बदलने के लिए क्लिक करें!</yellow>"
+  available: "<green>✔ उपलब्ध</green>"
+  locked: "<red>✖ लॉक (अनुमति आवश्यक)</red>"
+  click-suggest: "<yellow>बायां क्लिक: <gray>चैट में कॉपी करें</gray></yellow>"
+  click-send: "<green>▶ बायां क्लिक: चैट में भेजें</green>"
+  shift-send: "<aqua>▶ Shift + बायां क्लिक: भेजें (खुला रखें)</aqua>"
+  right-suggest: "<yellow>▶ दायां क्लिक: चैट में जोड़ें</yellow>"
+  suggest-hint: "<gray>(चैट में जोड़ने के लिए क्लिक करें): </gray>"
+  suggest-button: "<yellow><click:suggest_command:'{code} '>[✏ जोड़ें]</click></yellow>"
+  previous-page: "<yellow>« पिछला पृष्ठ</yellow>"
+  next-page: "<yellow>अगला पृष्ठ »</yellow>"
+  page-info: "<gold>पृष्ठ {current} / {total}</gold>"
+  total-emojis: "<gray>कुल {count} इमोजी</gray>"
+  close: "<red>मेनू बंद करें</red>"
+
+# Emoji Command Messages
+emoji-cmd:
+  only-players: "<red>यह कमांड केवल खिलाड़ियों के लिए उपलब्ध है!</red>"
+  search-usage: "<red>उपयोग: </red><yellow>/emoji search <खोज></yellow>"
+  send-usage: "<red>उपयोग: </red><yellow>/emoji send <कोड/id></yellow>"
+  search-no-match: "<red>कोई मेल खाता इमोजी नहीं मिला: </red><yellow>{query}</yellow>"
+  search-header: "<gradient:#FFE000:#799F0C><b>✦ मेल खाते इमोजी ({count}) ✦</b></gradient>"
+  search-click-hint: "<yellow>चैट में कोड कॉपी करने के लिए क्लिक करें</yellow>"
+  list-header: "<gradient:#FFE000:#799F0C><b>✦ कुल {count} इमोजी उपलब्ध ✦</b></gradient>"
+  help-header: "<gradient:#FFE000:#799F0C><b>✦ VebaStickers और इमोजी ✦</b></gradient>"
+  help-gui: "<yellow>/emoji</yellow> <gray>- इंटरैक्टिव इमोजी पिकर खोलें</gray>"
+  help-send: "<yellow>/emoji send <कोड/id></yellow> <gray>- चैट में सीधे इमोजी भेजें</gray>"
+  help-search: "<yellow>/emoji search <खोज></yellow> <gray>- नाम या कोड से इमोजी खोजें</gray>"
+  help-list: "<yellow>/emoji list</yellow> <gray>- सभी इमोजी की क्लिक करने योग्य सूची देखें</gray>"
+  help-cat: "<yellow>/emoji <श्रेणी></yellow> <gray>- सीधे विशिष्ट श्रेणी खोलें</gray>"

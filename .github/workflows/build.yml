@@ -1,0 +1,86 @@
+name: Build & Release
+
+on:
+  push:
+    branches: [ main, master, dev ]
+    tags: [ 'v*' ]
+  pull_request:
+    branches: [ main, master ]
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Java 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: 'temurin'
+          java-version: '17'
+
+      - name: Setup Gradle
+        uses: gradle/actions/setup-gradle@v4
+
+      - name: Build (Clean Shadow JAR)
+        run: ./gradlew clean shadowJar
+
+      - name: Verify no obfuscation
+        run: |
+          echo "=== Verifying JAR contains readable class names ==="
+          jar -tf build/libs/*.jar | grep "com/veba/sticker/" | head -20
+          echo "---"
+          CLASS_COUNT=$(jar -tf build/libs/*.jar | grep "com/veba/sticker/" | wc -l)
+          echo "Total VebaStickers classes: $CLASS_COUNT"
+          if [ "$CLASS_COUNT" -lt 10 ]; then
+            echo "ERROR: Too few readable classes detected. JAR may still be obfuscated!"
+            exit 1
+          fi
+          echo "✓ JAR is clean (no obfuscation detected)"
+
+      - name: Run tests
+        run: ./gradlew test --no-daemon
+
+      - name: Upload JAR artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: VebaStickers-${{ github.sha }}
+          path: build/libs/VebaStickers-*.jar
+
+  release:
+    needs: build
+    if: startsWith(github.ref, 'refs/tags/v')
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Java 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: 'temurin'
+          java-version: '17'
+
+      - name: Build release JAR
+        run: ./gradlew clean shadowJar
+
+      - name: Create GitHub Release
+        uses: softprops/action-gh-release@v2
+        with:
+          files: build/libs/VebaStickers-*.jar
+          generate_release_notes: true
+          body: |
+            ## VebaStickers ${{ github.ref_name }}
+
+            Download the JAR below and place it in your server's `plugins/` folder.
+
+            **Requirements:**
+            - Java 17+
+            - Paper/Spigot 1.16.5+
+
+            **Optional dependencies:**
+            - LuckPerms, PlaceholderAPI, Vault, GeyserMC/Floodgate

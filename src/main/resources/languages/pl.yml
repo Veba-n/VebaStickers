@@ -1,0 +1,1030 @@
+# ================================================================
+#               VebaStickers - Polski Pakiet Językowy (pl.yml)
+# ================================================================
+# Obsługiwane są tagi MiniMessage (<gradient>, <color>, <bold> itp.) oraz zmienne.
+
+prefix: "<gradient:#FF5555:#FFAA00><b>[✦ VebaStickers ✦]</b></gradient> "
+
+# Wiadomości Gracza i Czatu
+no-permission: "<red>Nie masz uprawnień do wykonania tej komendy lub użycia tej funkcji!</red>"
+sticker-no-permission: "<red><b>[!]</b> Wymagane uprawnienie <gold>{permission}</gold>, aby wysłać naklejkę <yellow>{sticker}</yellow>!</red>"
+cooldown-active: "<red><b>[!]</b> Odczekaj <yellow>{time}</yellow> sek. przed wysłaniem kolejnej naklejki.</red>"
+max-limit-reached: "<red><b>[!]</b> Możesz wysłać maksymalnie <yellow>{max}</yellow> naklejek w jednej wiadomości!</red>"
+sticker-sent: "<green>Wysłano naklejkę: <white>{sticker}</white></green>"
+sticker-not-found: "<red>Nie znaleziono naklejki: <yellow>{name}</yellow></red>"
+category-not-found: "<red>Nie znaleziono kategorii: <yellow>{category}</yellow></red>"
+toggle-enabled: "<green>Efekty dźwiękowe i wizualne naklejek zostały <b>WŁĄCZONE</b>.</green>"
+toggle-disabled: "<yellow>Efekty dźwiękowe i wizualne naklejek zostały <b>WYŁĄCZONE</b>.</yellow>"
+language-changed: "<green>Twój język został zmieniony na <white>{lang}</white>!</green>"
+player-lang-set: "<green>Twoje preferencje językowe zostały zaktualizowane na <white>{lang}</white>!</green>"
+player-not-found: "<red>Nie znaleziono gracza!</red>"
+only-players: "<red>Tylko gracze w grze mogą używać tej komendy!</red>"
+banned-message: "<red>Twój dostęp do naklejek został zawieszony!</red> <gray>(Powód: {reason} | Pozostało: {time})</gray>"
+ban-time-minutes: "{minutes} min."
+ban-time-permanent: "Na stałe"
+ban-time-expired: "Wygasła"
+ban-default-reason: "Nieodpowiednie zachowanie"
+
+# Paczka Zasobów (Resource Pack)
+pack-download-sent: "<gold>⏳ Wysłano żądanie pobrania paczki zasobów naklejek.</gold>"
+pack-manual-info: " <gray>Jeśli monit o pobranie nie pojawił się na ekranie:</gray>\n <gray>▶</gray> <aqua><click:open_url:'{url}'><b>[🌐 Pobierz Ręcznie (.zip)]</b></click></aqua> <gray>i umieść plik w <i>.minecraft/resourcepacks</i>.</gray>"
+pack-bedrock-synced: "<green>✔ Paczka Bedrock/Mobilna aktywna przez Geyser! Wpisz <gold><b>/sticker</b></gold>, aby otworzyć katalog.</green>"
+pack-bedrock-declined: "<yellow>⚠ Pominięto paczkę zasobów. Naklejki będą wyświetlane jako tekst :kod:. Użyj <gold>/sticker pack</gold> w dowolnym momencie, aby włączyć tekstury HD.</yellow>"
+pack-loading-actionbar: "<gold>⏳ Pobieranie paczki naklejek Veba...</gold>"
+pack-loaded-success: "<green>✔ Paczka zasobów załadowana pomyślnie! Wpisz <b>/sticker</b>, aby otworzyć menu.</green>"
+pack-declined-warning: "<yellow>⚠ Odrzucono paczkę zasobów. Możesz ją pobrać w dowolnym momencie wpisując </yellow><gold><click:run_command:'/sticker pack'><b>[📥 /sticker pack]</b></click></gold><yellow>.</yellow>"
+pack-failed-error: "<red>❌ Nie udało się automatycznie pobrać paczki zasobów.</red>\n <gray>▶</gray> <gold><click:run_command:'/sticker pack'><b>[🔄 Ponów próbę]</b></click></gold> <gray>|</gray> <aqua><click:open_url:'{url}'><b>[🌐 Pobierz Ręcznie (.zip)]</b></click></aqua>"
+pack-fallback-badge-hover: "<gold><b>{name}</b></gold><newline><gray>Aby zobaczyć naklejkę w HD, pobierz paczkę:</gray><newline><yellow>▶ <b>/sticker pack</b></yellow>"
+pack-choice-full-success: "<green>✔ Wybrano <b>Pełne HD i Nowoczesne GUI</b>! Ładowanie paczki zasobów...</green>"
+pack-choice-stickers-success: "<green>✔ Wybrano tryb <b>Tylko Naklejki</b>! Ładowanie paczki zasobów...</green>"
+pack-prompt-gui-title: "<gradient:#FF5555:#FFAA00><b>✦ Konfiguracja VebaStickers ✦</b></gradient>"
+pack-prompt-full-title: "<gradient:#00FF87:#60EFFF><b>✦ Pełne HD + Nowoczesne GUI ✦</b></gradient> <yellow>★</yellow>"
+pack-prompt-stickers-title: "<gradient:#FFD700:#FFA500><b>✦ Tylko Naklejki (Klasyczne GUI) ✦</b></gradient>"
+pack-prompt-skip-title: "<gradient:#FF416C:#FF4B2B><b>✖ Pomiń Pobieranie (Tryb Tekstowy)</b></gradient>"
+pack-prompt-remember-title: "<gold><b>Zapamiętaj mój wybór</b></gold>"
+pack-prompt-full-lore:
+  - "<dark_gray>──────────────────────────────</dark_gray>"
+  - "<gray>Pobierz pełne doświadczenie HD:</gray>"
+  - "<white>• Animowane naklejki i emoji HD na czacie</white>"
+  - "<white>• Nowoczesne neonowe menu GUI i ramki okien</white>"
+  - "<white>• Niestandardowe ostre ikony i odznaki</white>"
+  - ""
+  - "<green>✔ Rozmiar: ~7 MB | Pobierane raz i zapisane w pamięci!</green>"
+  - "<dark_gray>──────────────────────────────</dark_gray>"
+  - "<gold><b>▶ Kliknij, aby pobrać pełną paczkę (Zalecane)</b></gold>"
+pack-prompt-stickers-lore:
+  - "<dark_gray>──────────────────────────────</dark_gray>"
+  - "<gray>Pobierz tylko naklejki:</gray>"
+  - "<white>• Animowane naklejki HD na czacie</white>"
+  - "<white>• Zachowuje klasyczny wygląd skrzyń Minecraft</white>"
+  - ""
+  - "<green>✔ Rozmiar: ~7 MB | Pobierane raz i zapisane w pamięci!</green>"
+  - "<dark_gray>──────────────────────────────</dark_gray>"
+  - "<yellow><b>▶ Kliknij, aby pobrać tylko naklejki</b></yellow>"
+pack-prompt-skip-lore:
+  - "<dark_gray>──────────────────────────────</dark_gray>"
+  - "<gray>Nie pobieraj żadnej paczki zasobów.</gray>"
+  - "<white>• Naklejki wyświetlają się jako tekst :pepe:</white>"
+  - "<white>• Brak opóźnień i dodatkowego pobierania</white>"
+  - ""
+  - "<gray>Możesz pobrać w dowolnym momencie przez </gray><yellow>/s pack</yellow>"
+  - "<dark_gray>──────────────────────────────</dark_gray>"
+  - "<red><b>▶ Kliknij, aby pominąć / Tryb tekstowy</b></red>"
+
+# Tryb Menu i Skróty
+menu-mode-set: "<green>Tryb widoku menu ustawiony na: <yellow>{mode}</yellow></green>"
+menu-mode-mobile-notice: "<yellow>Formularz dotykowy jest dostępny tylko dla graczy Bedrock. Otwieranie menu skrzyni...</yellow>"
+quick-access-item-name: "<gradient:#FF5555:#FFAA00><b>✦ Menu Naklejek ✦</b></gradient>"
+quick-access-item-lore:
+  - "<gray>Kliknij prawym przyciskiem lub dotknij ekranu</gray>"
+  - "<gray>trzymając ten przedmiot, aby otworzyć menu!</gray>"
+  - ""
+  - "<yellow>▶ Kliknij / Dotknij: Otwórz Menu</yellow>"
+
+# Interaktywny Tryb Wyszukiwania
+search-header: "<dark_gray>========================================</dark_gray>"
+search-title: "       <gradient:#FF8C00:#FFD700><b>✦ WYSZUKIWANIE NAKLEJEK ✦</b></gradient>"
+search-prompt: "<yellow>Wpisz nazwę lub kod naklejki na czacie:</yellow>"
+search-examples: "<gray>Przykłady: <white>pepe</white>, <white>cat</white>, <white>dog</white>, <white>heart</white></gray>"
+search-cancel-button: "<dark_gray>• </dark_gray><click:run_command:'/sticker cancelsearch'><hover:show_text:'<gray>Anuluj wyszukiwanie i wróć do menu.</gray>'><red><b>[❌ Anuluj Wyszukiwanie]</b></red></hover></click>"
+search-canceled: "<gray>Wyszukiwanie naklejek zostało anulowane.</gray>"
+search-no-results: "<red>Nie znaleziono naklejek dla zapytania '<yellow>{query}</yellow>'.</red>"
+search-results-found: "<green>🔍 Znaleziono <white>{count}</white> naklejek dla '<yellow>{query}</yellow>'!</green>"
+
+# Pomoc Komend
+help-header: "<gold><b>Komendy Naklejek:</b></gold>"
+help-cmd-main: "<yellow>/{label}</yellow> <gray>- Otwórz menu naklejek (lub podwójne F z pustymi rękami!).</gray>"
+help-cmd-book: "<yellow>/{label} book</yellow> <gray>- Otwórz interaktywną książkę-katalog.</gray>"
+help-cmd-mode: "<yellow>/{label} mode</yellow> <gray>- Przełącz tryb menu (Skrzynia / Prezentacja).</gray>"
+help-cmd-lang: "<yellow>/{label} lang <kod></yellow> <gray>- Zmień swój preferowany język.</gray>"
+help-cmd-search: "<yellow>/{label} search <słowo></yellow> <gray>- Szukaj naklejek.</gray>"
+help-cmd-fav: "<yellow>/{label} fav</yellow> <gray>- Otwórz ulubione naklejki.</gray>"
+help-cmd-recent: "<yellow>/{label} recent</yellow> <gray>- Ostatnio wysłane naklejki.</gray>"
+help-cmd-send: "<yellow>/{label} send <id></yellow> <gray>- Wyślij naklejkę bezpośrednio na czat.</gray>"
+help-cmd-pack: "<yellow>/{label} pack</yellow> <gray>- Pobierz paczkę zasobów.</gray>"
+help-cmd-toggle: "<yellow>/{label} toggle</yellow> <gray>- Włącz/wyłącz dźwięki naklejek.</gray>"
+
+# Komendy Administratora i Panel
+admin-help-header: "<gold><b>Komendy Administratora:</b></gold>"
+admin-only-players-gui: "<red>Panel administratora może być otwarty tylko przez gracza w grze!</red>"
+admin-reload-success: "<green>Konfiguracje, naklejki i pliki językowe VebaStickers zostały przeładowane!</green>"
+admin-give-success: "<green>Graczowi <yellow>{player}</yellow> przyznano uprawnienie do <gold>{sticker}</gold>!</green>"
+admin-take-success: "<yellow>Graczowi <yellow>{player}</yellow> odebrano uprawnienie do <gold>{sticker}</gold>!</yellow>"
+admin-lang-set: "<green>Domyślny język serwera ustawiony na <white>{lang}</white>!</green>"
+admin-lang-invalid: "<red>Nieprawidłowy kod języka! Dostępne: <yellow>{langs}</yellow></red>"
+admin-import-started: "<aqua>Rozpoczynanie asynchronicznego pobierania i rozpakowywania z <white>{source}</white>...</aqua>"
+admin-import-success: "<green>Pomyślnie zaimportowano <white>{count}</white> naklejek do paczki <gold>{category}</gold> w {time}ms! Paczka zasobów zaktualizowana.</green>"
+admin-import-failed: "<red>Błąd importowania paczki: <white>{error}</white></red>"
+admin-import-dryrun-success: "<aqua>[Podgląd]</aqua> <green>Analiza źródła <yellow>{source}</yellow> zakończona: <white>{stickers}</white> naklejek, <white>{emojis}</white> emoji, <gray>{skipped}</gray> pominiętych, <red>{missing}</red> brakujących tekstur ({time}ms).</green>"
+admin-import-migration-success: "<green>Zaimportowano <white>{count}</white> elementów (<gold>{stickers}</gold> naklejek, <aqua>{emojis}</aqua> emoji) z <yellow>{source}</yellow> do <gold>{category}</gold> w {time}ms! Kopia: <white>{backup}</white></green>"
+admin-import-rollback-started: "<yellow>Cofanie migawki importu <white>{backup}</white>...</yellow>"
+admin-import-rollback-success: "<green>Pomyślnie cofnięto import <white>{backup}</white> i zsynchronizowano paczki w {time}ms!</green>"
+admin-import-rollback-failed: "<red>Cofnięcie importu nie powiodło się: <white>{error}</white></red>"
+admin-import-no-sources: "<yellow>Nie wykryto paczek ItemsAdder, Oraxen, Nexo ani lokalnych archiwów.</yellow>"
+admin-ban-success: "<green>Gracz <yellow>{player}</yellow> został zablokowany w naklejkach na <gold>{duration}</gold> minut.</green>"
+admin-unban-success: "<green>Blokada naklejek gracza <yellow>{player}</yellow> została zdjęta.</green>"
+admin-sync-success: "<green>Dynamiczna paczka zasobów wygenerowana ponownie, SHA-1 zaktualizowany!</green>"
+admin-pack-granted: "<green>Graczowi <yellow>{player}</yellow> przyznano paczkę <gold>{pack}</gold>!</green>"
+admin-pack-unlocked-notify: "<gold>Gratulacje! Paczka naklejek <b>{pack}</b> została odblokowana! ⭐</gold>"
+admin-pack-revoked: "<yellow>Odebrano uprawnienia do paczki <gold>{pack}</gold> graczowi <white>{player}</white>.</yellow>"
+admin-add-processing: "<yellow>Przetwarzanie obrazu HD ({res}x{res}) i kompilowanie paczki...</yellow>"
+admin-add-success: "<green><b>Sukces!</b> Naklejka <yellow>{id}</yellow> została dodana z profilem HD ({profile}) i paczka zaktualizowana!</green>"
+admin-remove-processing: "<yellow>Usuwanie naklejki <white>{id}</white> i aktualizowanie paczki...</yellow>"
+admin-remove-success: "<green><b>Sukces!</b> Naklejka <yellow>{id}</yellow> została usunięta, a paczka zrekompilowana.</green>"
+admin-remove-failed: "<red>Błąd podczas usuwania naklejki lub naklejka nie istnieje.</red>"
+admin-sendpack-target: "<green>Wysłano żądanie pobrania paczki do gracza <yellow>{player}</yellow>.</green>"
+admin-sendpack-all: "<green>Wysłano żądanie pobrania paczki do wszystkich <yellow>{count}</yellow> graczy online.</green>"
+admin-test-preview: "<green>Wysyłanie podglądu testowego: {name}</green>"
+admin-test-item-added: "<aqua>Przedmiot modelu naklejki został dodany do Twojego ekwipunku.</aqua>"
+admin-stats-header: "<gradient:#FF8C00:#FFD700><b>✦ Najpopularniejsze Naklejki ✦</b></gradient>"
+admin-stats-empty: "<gray>Brak zarejestrowanych statystyk użycia.</gray>"
+admin-info-header: "<gradient:#9900EF:#4300FF><b>═════════ SZCZEGÓŁY NAKLEJKI ═════════</b></gradient>"
+admin-info-footer: "<gradient:#9900EF:#4300FF><b>═══════════════════════════════════════</b></gradient>"
+admin-list-header: "<gold><b>Zainstalowane Naklejki ({count}):</b></gold>"
+
+# Elementy GUI i Nawigacja
+gui:
+  title: "<gradient:#FF5555:#FFAA00><b>✦ Katalog Naklejek Veba ✦</b></gradient>"
+  previous-page: "<yellow><b>◀ Poprzednia Strona</b></yellow>"
+  next-page: "<yellow><b>Następna Strona ▶</b></yellow>"
+  page-info: "<gold><b>Strona {current} / {total}</b></gold>"
+  page-info-lore: "<gray>Łącznie {count} Naklejek</gray>"
+  close: "<red><b>Zamknij</b></red>"
+  close-lore: "<gray>Kliknij, aby wyjść z menu.</gray>"
+  view-gallery: "<gold><b>🖼️ Widok: Galeria (28)</b></gold>"
+  view-gallery-lore:
+    - "<gray>Aktualny tryb: <aqua>Kompaktowa Galeria</aqua></gray>"
+    - "<yellow>▶ Kliknij, aby przejść do 3x3 Mega-Prezentacji!</yellow>"
+  view-mega: "<gold><b>✨ Widok: 3x3 Mega-Prezentacja</b></gold>"
+  view-mega-lore:
+    - "<gray>Aktualny tryb: <yellow>Wielka Prezentacja</yellow></gray>"
+    - "<yellow>▶ Kliknij, aby przejść do Kompaktowej Galerii!</yellow>"
+  sound-enabled: "<green><b>🔊 Dźwięki Naklejek: WŁĄCZONE</b></green>"
+  sound-disabled: "<red><b>🔇 Dźwięki Naklejek: WYŁĄCZONE</b></red>"
+  sound-lore: "<gray>Kliknij, aby przełączyć efekty dźwiękowe.</gray>"
+  search-button: "<light_purple><b>🔍 Szukaj Naklejek</b></light_purple>"
+  search-lore:
+    - "<gray>Szukaj po nazwie lub kodzie.</gray>"
+    - "<yellow>▶ Kliknij i napisz na czacie!</yellow>"
+  search-active: "<gradient:#FF8C00:#FFD700><b>🔍 Wynik: \"{query}\"</b></gradient>"
+  search-active-lore:
+    - "<gray>Zresetuj wyszukiwanie i</gray>"
+    - "<gray>pokaż wszystkie naklejki</gray>"
+    - "<yellow>▶ Kliknij, aby zresetować</yellow>"
+
+  # Zakładki Kategorii
+  tab-all-title: "Katalog"
+  tab-favorites-title: "Ulubione ⭐"
+  tab-recents-title: "Ostatnie ⏱"
+  category-unlocked-status: "<gray>Status: <white>{unlocked}/{total} Odblokowane</white></gray>"
+  lang-current: "<gray>Aktualny język: <yellow>{name} [{code}]</yellow></gray>"
+  lang-change-prompt: "<yellow>▶ Kliknij, aby zmienić język</yellow>"
+  switch-emojis: "<gradient:#FFE000:#799F0C><b>✦ Katalog Emoji ➔</b></gradient>"
+  switch-emojis-lore:
+    - "<gray>Przeglądaj zwięzłe emoji</gray>"
+    - "<gray>oraz reakcje na czacie.</gray>"
+    - "<yellow>▶ Przejdź do Emoji!</yellow>"
+  quick-guide: "<gold><b>📖 Szybki Przewodnik</b></gold>"
+  quick-guide-lore:
+    - "<gray>Kliknij, aby otworzyć pomoc.</gray>"
+    - "<yellow>▶ Interaktywna pomoc</yellow>"
+
+  tab-all: "<gradient:#FF5555:#FFAA00><b>✦ Wszystkie Naklejki ✦</b></gradient>"
+  tab-all-lore: "<gray>Przeglądaj całą kolekcję naklejek.</gray>"
+  tab-favorites: "<yellow><b>⭐ Ulubione</b></yellow>"
+  tab-favorites-lore: "<gray>Twoje oznaczone gwiazdką naklejki.</gray>"
+  tab-recents: "<aqua><b>🕒 Ostatnie</b></aqua>"
+  tab-recents-lore: "<gray>Ostatnio wysłane przez Ciebie naklejki.</gray>"
+  tab-selected: "<green>✔ Wybrana Zakładka</green>"
+  tab-select-action: "<yellow>▶ Kliknij, aby wybrać</yellow>"
+
+  # Elementy Naklejek i Blokady
+  locked-title: "<red>🔒 Zablokowana Naklejka</red>"
+  locked-status: "<red>🔒 Zablokowana (Wymagane {permission})</red>"
+  unlocked-status: "<green>✔ Odblokowana</green>"
+  left-click-send: "<green>▶ Lewy Przycisk: Wyślij na Czat</green>"
+  shift-left-click-send: "<aqua>▶ Shift + Lewy Przycisk: Wyślij (Zostaw otwarte)</aqua>"
+  right-click-fav-add: "<gold>▶ Prawy Przycisk: Dodaj do Ulubionych</gold>"
+  right-click-fav-remove: "<gold>▶ Prawy Przycisk: Usuń z Ulubionych</gold>"
+  favorited-badge: "<yellow>⭐ Zapisano w Ulubionych</yellow>"
+  usage-count: "<gray>Użycia: <white>{count}</white></gray>"
+  chat-code: "<gray>Kod Czatu: <aqua>{code}</aqua></gray>"
+  category-name: "<gray>Kategoria: <yellow>{category}</yellow></gray>"
+  shop-price: "<gold>🛒 Cena: <yellow>{price}</yellow></gold>"
+  shop-buy-prompt: "<green>▶ Kliknij, aby kupić</green>"
+
+# Panel Administratora GUI
+admin-gui:
+  title: "<gradient:#FF5555:#FFAA00><b>✦ Panel Zarządzania VebaStickers ✦</b></gradient>"
+  status-title: "<gradient:#4E65FF:#92EFFD><b>⚡ Stan i Diagnostyka Systemu</b></gradient>"
+  status-lore:
+    - "<dark_gray>────────────────────</dark_gray>"
+    - "<gray>Aktywny Język: <white>{lang}</white></gray>"
+    - "<gray>Łącznie Naklejek: <gold>{stickers}</gold></gray>"
+    - "<gray>Łącznie Kategorii: <gold>{categories}</gold></gray>"
+    - "<gray>Serwer HTTP: <white>{http}</white></gray>"
+    - "<gray>Skrót SHA-1: <yellow>{sha1}</yellow></gray>"
+    - "<gray>Rozmiar Paczki: <aqua>{size} KB</aqua></gray>"
+    - "<dark_gray>────────────────────</dark_gray>"
+  rebuild-title: "<green><b>🔄 Przebuduj i Zsynchronizuj Paczkę</b></green>"
+  rebuild-lore:
+    - "<gray>Generuje tekstury Java, modele 3x3,</gray>"
+    - "<gray>Bedrock .mcpack oraz aktualizuje SHA-1.</gray>"
+    - "<yellow>▶ Kliknij, aby zsynchronizować</yellow>"
+  reload-title: "<gold><b>⚙ Przeładuj Konfigurację</b></gold>"
+  reload-lore:
+    - "<gray>Przeładowuje config.yml, stickers.yml i języki.</gray>"
+    - "<yellow>▶ Kliknij, aby przeładować</yellow>"
+  lang-title: "<light_purple><b>🌐 Wybór Języka Serwera</b></light_purple>"
+  lang-lore:
+    - "<gray>Aktualny: <white>{current}</white></gray>"
+    - "<yellow>▶ Kliknij, aby zmienić język serwera</yellow>"
+  stats-title: "<yellow><b>📊 Statystyki Użycia na Żywo</b></yellow>"
+  stats-lore:
+    - "<gray>Zobacz najczęściej wysyłane naklejki.</gray>"
+    - "<yellow>▶ Kliknij, aby zobaczyć ranking</yellow>"
+  moderation-title: "<red><b>🔨 Moderacja i Lista Zablokowanych</b></red>"
+  moderation-lore:
+    - "<gray>Zobacz i odblokuj ukaranych graczy.</gray>"
+    - "<yellow>▶ Kliknij, aby zobaczyć zablokowanych</yellow>"
+
+# Sticker Info Card & Favorites
+info-card-header: "<dark_gray>───────────────────────────────</dark_gray>"
+info-card-title: "<gold><b>✦ {name} ✦</b></gold>"
+info-card-line1: "<gray>Kod: </gray><aqua>{code}</aqua> <dark_gray>|</dark_gray> <gray>Kategoria: </gray><yellow>{category}</yellow>"
+info-card-line2: "<gray>Użycia: </gray><white>{usages}</white> <dark_gray>|</dark_gray> <gray>Status: </gray>{status}"
+info-card-send: "<green><click:run_command:'{code}'><b>[▶ Kliknij, aby wysłać na czat]</b></click></green>"
+fav-added: "<green>Naklejka dodana do ulubionych: <white>{name}</white></green>"
+fav-removed: "<yellow>Naklejka usunięta z ulubionych: <white>{name}</white></yellow>"
+menu-mode-mega-label: "Tryb Mega Pokazu 3x3"
+menu-mode-grid-label: "Tryb Kompaktowej Galerii (28 pól)"
+help-cmd-info: "<yellow>/{label} info <naklejka></yellow> <gray>- Szczegóły i interaktywny podgląd.</gray>"
+lang-list-header: "<gold><b>Dostępne języki (16):</b></gold> <yellow>{langs}</yellow>"
+lang-list-current: "<gray>Twój aktualny język: <white>{current}</white>. Użyj <yellow>/{label} lang <code></yellow>, aby zmienić.</gray>"
+
+# Interactive Usage Guide
+guide:
+  header: "<dark_gray>========================================</dark_gray>"
+  title: "       <gradient:#FF8C00:#FFD700><b>✦ PRZEWODNIK PO NAKLEJKACH ✦</b></gradient>"
+  step1-title: "<gold>1. Jak wysyłać?</gold>"
+  step1-line1: "   <gray>• <green>Kliknij Lewym</green> na naklejkę w menu <yellow>/sticker</yellow>.</gray>"
+  step1-line2: "   <gray>• Lub wpisz <white>:kod:</white> bezpośrednio na czacie (np. <white>:pepe_kek:</white>).</gray>"
+  step2-title: "<gold>2. System Ulubionych ⭐</gold>"
+  step2-line1: "   <gray>• <yellow>Kliknij Prawym</yellow> na naklejkę, aby zarządzać ulubionymi.</gray>"
+  step3-title: "<gold>3. Zablokowane Naklejki 🔒</gold>"
+  step3-line1: "   <gray>• Niektóre naklejki wymagają rangi VIP lub specjalnych uprawnień.</gray>"
+  step4-title: "<gold>4. Dźwięki i Ustawienia 🔊</gold>"
+  step4-line1: "   <gray>• Użyj <yellow>/sticker toggle</yellow>, aby włączyć lub wyłączyć dźwięki.</gray>"
+
+# WhatsApp Flippable Book Catalog
+book:
+  title: " Naklejki WhatsApp\n"
+  catalog: "<dark_gray>Katalog Mobilny / Naklejki</dark_gray>"
+  packs: "<gold><b>Paczki:</b></gold>"
+  open-pack: "» Otwórz paczkę: "
+  recents: "Ostatnio używane"
+  view-recents: "» Zobacz ostatnio używane naklejki"
+  nav-hint: "<dark_gray>Klikaj zakładki na dole, aby nawigować!</dark_gray>"
+  main-index: "Indeks Główny"
+  chat-code: "Kod czatu: "
+  pack: "Paczka: "
+  send-hint: "👉 Dotknij / Kliknij: Wyślij na czat"
+  locked-hint: "Brak uprawnień do tej naklejki!"
+  empty-recents: "<dark_gray>Nie użyłeś jeszcze żadnych naklejek.</dark_gray>"
+  empty-recents-sub: "<gray>Wybierz naklejkę z katalogu, aby wysłać ją na czat!</gray>"
+
+# Bedrock / Mobile Touch UI
+bedrock:
+  pack-prompt:
+    title: "§6✦ Veba Stickers - Paczka ✦"
+    content: "§7Wykryto urządzenie mobilne lub Bedrock!\n\n§fCzy chcesz włączyć paczkę zasobów HD z naklejkami i emoji dla krystalicznie czystego czatu?\n\n{status}"
+    status-remembered: "§a✔ Wybór: Zapamiętany (nie pytać ponownie)"
+    status-ask-everytime: "§e⚠ Wybór: Pytaj przy każdym logowaniu"
+    btn-download: "§a✦ Pobierz / Włącz Paczkę (Zalecane)\n§8Włącz naklejki i emoji HD na czacie"
+    btn-skip: "§c✖ Pomiń Paczkę (Tryb Tekstowy)\n§8Zachowaj tekst :kod:, oszczędzaj transfer"
+    btn-remember-active: "§e⚙ Zapamiętaj wybór: [AKTYWNE]\n§8Dotknij, aby pytać przy każdym wejściu"
+    btn-remember-inactive: "§7⚙ Zapamiętaj wybór: [NIEAKTYWNE]\n§8Dotknij, aby zapisać wybór na stałe"
+    btn-close: "§8✖ Zamknij / Później"
+  welcome:
+    title: "§6✦ Veba Stickers ✦"
+    content: "§7Paczka naklejek Bedrock załadowana pomyślnie!\n\n§7Możesz wyświetlać naklejki, emoji i animacje HD na czacie.\n§eCzy chcesz otworzyć kolekcję naklejek teraz?"
+    open: "§a✦ Otwórz Menu Naklejek\n§8Przeglądaj naklejki teraz"
+    close: "§c✖ Zamknij / Graj Dalej\n§8Wpisz /sticker w dowolnym momencie"
+  main:
+    title: "§6✦ Veba Stickers ✦"
+    content: "§7Dotykowe menu naklejek dla urządzeń mobilnych.\n§eWybierz akcję:"
+    all-stickers: "§6✦ Wszystkie Naklejki\n§8Pełna kolekcja"
+    favorites: "§e★ Ulubione\n§8[{count} Naklejek]"
+    recents: "§b⏱ Ostatnio używane\n§8Szybki dostęp"
+    search: "§d🔍 Szukaj Naklejek\n§8Według nazwy lub kodu"
+    sound-on: "§a[WŁ.] Dźwięki Naklejek\n§8Dotknij, aby wyciszyć"
+    sound-off: "§c[WYŁ.] Dźwięki Naklejek\n§8Dotknij, aby włączyć"
+    unlocked-format: "[{unlocked}/{total} Odblokowane]"
+  list:
+    content: "§7Dotknij naklejki, aby zobaczyć szczegóły lub wysłać na czat:"
+    empty: "§cNie znaleziono naklejek w tej sekcji."
+    back: "§c<< Powrót do Menu Głównego\n§8Wróć"
+  detail:
+    header: "§8---------------------------------"
+    sticker: "  §7Naklejka: §f{name}"
+    code: "  §7Kod: §e{code}"
+    pack: "  §7Paczka: §f{category}"
+    status: "  §7Status: {status}"
+    favorite: "  §7Ulubione: {fav}"
+    usages: "  §7Użycia: §a{usages}"
+    unlocked: "§aOdblokowane"
+    locked: "§cZablokowane (Wymaga VIP)"
+    in-fav: "§e★ W Ulubionych"
+    not-fav: "§7Brak w Ulubionych"
+    prompt: "§eWybierz akcję:"
+    send: "§a▶ Wyślij na Czat\n§8{code}"
+    send-touch: "§a✦ Wyślij na Czat\n§8Dotknij, aby szybko wysłać"
+    locked-touch: "§c🔒 Zablokowane (Wymaga Uprawnień)\n§8Nie możesz używać tej naklejki"
+    fav-add: "§e★ Dodaj do Ulubionych\n§8Zapisz dla szybkiego dostępu"
+    fav-remove: "§c✖ Usuń z Ulubionych\n§8Usuń z listy"
+    back: "§c<< Powrót do Listy\n§8Wróć"
+    close: "§7◀ Powrót / Zamknij\n§8Zamknij menu"
+    modal-title: "§6✦ {name} ✦"
+  search:
+    title: "§6✦ Szukaj Naklejek ✦"
+    label: "§7Wpisz nazwę lub kod naklejki:"
+    placeholder: "np. pepe, cat, dog"
+
+# Discord Integration & Webhooks
+discord-join-message: "🟢 **{player}** dołączył(a) do serwera!"
+discord-quit-message: "🔴 **{player}** opuścił(a) serwer."
+discord-death-message: "☠️ {message}"
+discord-advancement-message: "🏆 **{player}** zdobył(a) osiągnięcie: **[{title}]**"
+discord-bot-name: "Powiadomienie Serwera"
+discord-sticker-embed-title: "✦ Naklejka: {name} ✦"
+discord-test-success: "<green>✔ Test Webhooka Discord zakończony sukcesem! (HTTP {code}, {time}ms)</green>"
+discord-test-failed: "<red>✖ Test Webhooka Discord nie powiódł się! (HTTP {code}, {time}ms) - Sprawdź URL.</red>"
+discord-settings-title: "<gradient:#5865F2:#57F287><b>✦ Ustawienia Webhooka Discord ✦</b></gradient>"
+discord-toggle-updated: "<green><b>✔ Ustawienie Discord zaktualizowane:</b> <yellow>{feature}</yellow> jest teraz {status}!</green>"
+discord-url-updated: "<green><b>✔ URL Webhooka Discord został pomyślnie zaktualizowany!</b></green>"
+discord-events-url-updated: "<green><b>✔ URL Webhooka Wydarzeń Discord został pomyślnie zaktualizowany!</b></green>"
+discord-mode-updated: "<green><b>✔ Tryb przekazywania na Discord ustawiony na: <yellow>{mode}</yellow></b></green>"
+discord-avatar-updated: "<green><b>✔ Dostawca awatarów Discord ustawiony na: <yellow>{provider}</yellow></b></green>"
+discord-status-header: "<gradient:#5865F2:#57F287><b>═════════ STATUS WEBHOOKA DISCORD ═════════</b></gradient>"
+discord-status-footer: "<gradient:#5865F2:#57F287><b>═══════════════════════════════════════════</b></gradient>"
+discord-role-ping-blocked: "<red><b>[!]</b> Wzmianki ról na Discordzie są zablokowane ze względów bezpieczeństwa.</red>"
+discord-user-ping-blocked: "<red><b>[!]</b> Wzmianki użytkowników na Discordzie są zablokowane ze względów bezpieczeństwa.</red>"
+discord-rate-limited: "<yellow><b>[!]</b> Wysyłasz wiadomości zbyt szybko na Discord. Wysłano tylko w grze.</yellow>"
+
+# Admin Setup & Maintenance
+admin-only-players-command: "<red>Ta komenda może być wykonana tylko przez graczy!</red>"
+admin-welcome-prompt: "<gradient:#FF5555:#FFAA00><b>✦ Kreator Konfiguracji VebaStickers ✦</b></gradient> <gray>Witaj! Kliknij </gray><gold><click:run_command:'/vsa setup'><b>[⚙ Panel Konfiguracji]</b></click></gold> <gray>lub </gray><yellow><click:run_command:'/vsa welcome'><b>[📖 Księga Konfiguracji]</b></click></yellow> <gray>aby przejrzeć ustawienia.</gray>"
+admin-setup-completed: "<green><b>✔ Kreator konfiguracji zakończony sukcesem!</b> Witamy w VebaStickers.</green>"
+admin-purge-defaults-success: "<green><b>✔ Domyślne naklejki i emoji zostały usunięte!</b> Kopie zapasowe zapisane.</green>"
+admin-restore-defaults-success: "<green><b>✔ Domyślne naklejki i 60+ emoji zostały pomyślnie przywrócone!</b></green>"
+
+# Categories
+categories:
+  smileys:
+    name: "<gradient:#FFE000:#799F0C><b>Uśmieszki i Twarze</b></gradient>"
+    description: "<gray>Klasyczne emocje i wyrazy twarzy</gray>"
+  essentials:
+    name: "<gradient:#FF416C:#FF4B2B><b>Niezbędne i Reakcje</b></gradient>"
+    description: "<gray>Ogień, serca, czaszki i ikony reakcji</gray>"
+  minecraft:
+    name: "<gradient:#56CCF2:#2F80ED><b>Minecraft i RPG</b></gradient>"
+    description: "<gray>Diamenty, miecze, tarcze i odznaki</gray>"
+  memes:
+    name: "<gradient:#11998E:#38EF7D><b>Memy i Gry</b></gradient>"
+    description: "<gray>Pepe, GigaChad, CatVibe i kultowe memy</gray>"
+  ranks:
+    name: "<gradient:#F7971E:#FFD200><b>Rangi i Odznaki</b></gradient>"
+    description: "<gray>VIP, Admin, Korona i odznaki graczy</gray>"
+  symbols:
+    name: "<gradient:#A18CD1:#FBC2EB><b>Symbole i Strzałki</b></gradient>"
+    description: "<gray>Strzałki, gwiazdy, muzyka i glify</gray>"
+  cats:
+    name: "<gradient:#FF9966:#FF5E62><b>✦ Koty ✦</b></gradient>"
+    description: "<gray>Urocze i zabawne naklejki z kotami</gray>"
+  dogs:
+    name: "<gradient:#4E65FF:#92EFFD><b>✦ Psy ✦</b></gradient>"
+    description: "<gray>Wesołe i radosne naklejki z psami</gray>"
+  enik_enike:
+    name: "<gradient:#FF758C:#FF7EB3><b>✦ Enik i Enike ✦</b></gradient>"
+    description: "<gray>Urocze przygody Enika i Enike</gray>"
+  special_characters:
+    name: "<gradient:#FAD961:#F76B1C><b>✦ Specjalne i Postacie ✦</b></gradient>"
+    description: "<gray>Animowane i kultowe naklejki z postaciami</gray>"
+
+# Chat Emojis (72 items)
+emojis:
+  smile:
+    name: "<yellow>Uśmiech</yellow>"
+  grin:
+    name: "<yellow>Szeroki uśmiech</yellow>"
+  laugh:
+    name: "<yellow>Śmiech</yellow>"
+  joy:
+    name: "<yellow>Łzy radości</yellow>"
+  sob:
+    name: "<aqua>Głośny płacz</aqua>"
+  thinking:
+    name: "<yellow>Myślenie</yellow>"
+  clown:
+    name: "<red>Klaun</red>"
+  cool:
+    name: "<gold>Fajne okulary</gold>"
+  sunglasses:
+    name: "<gold>Okulary przeciwsłoneczne</gold>"
+  angry:
+    name: "<red>Zła twarz</red>"
+  wink:
+    name: "<yellow>Mrugnięcie</yellow>"
+  pleading:
+    name: "<yellow>Błagalne spojrzenie</yellow>"
+  flushed:
+    name: "<gold>Zaczerwieniona twarz</gold>"
+  sleepy:
+    name: "<blue>Śpiąca twarz</blue>"
+  screaming:
+    name: "<aqua>Krzyk</aqua>"
+  partying:
+    name: "<gradient:#FF416C:#8A2387>Imprezowa twarz</gradient>"
+  fire:
+    name: "<gold>Ogień</gold>"
+  heart:
+    name: "<red>Czerwone serce</red>"
+  broken_heart:
+    name: "<dark_red>Złamane serce</dark_red>"
+  sparkles:
+    name: "<yellow>Błyski</yellow>"
+  "100":
+    name: "<red>Sto punktów</red>"
+  skull:
+    name: "<gray>Czaszka</gray>"
+  check:
+    name: "<green>Ptaszek</green>"
+  cross:
+    name: "<red>Krzyżyk</red>"
+  star:
+    name: "<yellow>Złota gwiazda</yellow>"
+  warning:
+    name: "<gold>Znak ostrzegawczy</gold>"
+  eyes:
+    name: "<white>Oczy</white>"
+  thumbsup:
+    name: "<yellow>Kciuk w górę</yellow>"
+  thumbsdown:
+    name: "<yellow>Kciuk w dół</yellow>"
+  clap:
+    name: "<yellow>Oklaski</yellow>"
+  pray:
+    name: "<gold>Złożone dłonie</gold>"
+  rocket:
+    name: "<red>Rakieta</red>"
+  diamond:
+    name: "<aqua>Diament</aqua>"
+  emerald:
+    name: "<green>Szmaragd</green>"
+  netherite:
+    name: "<dark_gray>Sztabka netherytu</dark_gray>"
+  gold:
+    name: "<gold>Sztabka złota</gold>"
+  sword:
+    name: "<white>Diamentowy miecz</white>"
+  pickaxe:
+    name: "<aqua>Diamentowy kilof</aqua>"
+  bow:
+    name: "<gold>Łuk i strzała</gold>"
+  shield:
+    name: "<yellow>Tarcza bojowa</yellow>"
+  totem:
+    name: "<yellow>Totem nieśmiertelności</yellow>"
+  golden_apple:
+    name: "<gold>Złote jabłko</gold>"
+  creeper:
+    name: "<green>Twarz Creepera</green>"
+  heart_pixel:
+    name: "<red>Pikselowe serce</red>"
+  half_heart:
+    name: "<dark_red>Pół serca</dark_red>"
+  xp_bottle:
+    name: "<green>Butelka z doświadczeniem</green>"
+  ender_pearl:
+    name: "<dark_aqua>Perła Endera</dark_aqua>"
+  pepe_kek:
+    name: "<green>Pepe Kek</green>"
+  pepe_sad:
+    name: "<blue>Smutny Pepe</blue>"
+  pepe_clap:
+    name: "<green>Klaszczący Pepe</green>"
+  gigachad:
+    name: "<gray>GigaChad</gray>"
+  cat_vibe:
+    name: "<yellow>Koci rytm</yellow>"
+  doge:
+    name: "<gold>Doge Wow</gold>"
+  popcat:
+    name: "<white>Pop Cat</white>"
+  rip:
+    name: "<dark_gray>Ś.P.</dark_gray>"
+  gg:
+    name: "<gold>Dobra gra (GG)</gold>"
+  f:
+    name: "<red>Wciśnij F</red>"
+  ez:
+    name: "<green>Łatwo (EZ)</green>"
+  sus:
+    name: "<red>Podejrzany (SUS)</red>"
+  crown:
+    name: "<gold>Królewska korona</gold>"
+  vip:
+    name: "<green>Odznaka VIP</green>"
+  mod:
+    name: "<blue>Tarcza moderatora</blue>"
+  admin:
+    name: "<red>Administrator</red>"
+  coin:
+    name: "<gold>Złota moneta</gold>"
+  trophy:
+    name: "<yellow>Puchar mistrza</yellow>"
+  verified:
+    name: "<aqua>Zweryfikowana odznaka</aqua>"
+  arrow_right:
+    name: "<yellow>Strzałka w prawo</yellow>"
+  arrow_left:
+    name: "<yellow>Strzałka w lewo</yellow>"
+  arrow_up:
+    name: "<yellow>Strzałka w górę</yellow>"
+  lightning:
+    name: "<gold>Błyskawica</gold>"
+  music:
+    name: "<light_purple>Nuta muzyczna</light_purple>"
+  bell:
+    name: "<yellow>Dzwonek powiadomień</yellow>"
+
+# Sticker Display Names (71 items)
+stickers:
+  happy_cat:
+    name: "<gradient:#FF9966:#FF5E62>Szczęśliwy Kot</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Szczęśliwy Kot</b></gradient>"
+      - "<gray>Kod: </gray><aqua>:happy_cat:</aqua> <dark_gray>|</dark_gray> <gray>Kategoria: </gray><yellow>Koty</yellow>"
+      - "<yellow>⭐ Veba Naklejka</yellow> <gray>(Kliknij, aby wysłać)</gray>"
+  happy_cat_2:
+    name: "<gradient:#FF9966:#FF5E62>Uśmiechnięty Kot</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Uśmiechnięty Kot</b></gradient>"
+      - "<gray>Kod: </gray><aqua>:happy_cat_2:</aqua> <dark_gray>|</dark_gray> <gray>Kategoria: </gray><yellow>Koty</yellow>"
+      - "<yellow>⭐ Veba Naklejka</yellow> <gray>(Kliknij, aby wysłać)</gray>"
+  happy_cat_3:
+    name: "<gradient:#FF9966:#FF5E62>Zachwycony Kot</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Zachwycony Kot</b></gradient>"
+      - "<gray>Kod: </gray><aqua>:happy_cat_3:</aqua> <dark_gray>|</dark_gray> <gray>Kategoria: </gray><yellow>Koty</yellow>"
+      - "<yellow>⭐ Veba Naklejka</yellow> <gray>(Kliknij, aby wysłać)</gray>"
+  happy_cat_4:
+    name: "<gradient:#FF9966:#FF5E62>Wyluzowany Kot</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Wyluzowany Kot</b></gradient>"
+      - "<gray>Kod: </gray><aqua>:happy_cat_4:</aqua> <dark_gray>|</dark_gray> <gray>Kategoria: </gray><yellow>Koty</yellow>"
+      - "<yellow>⭐ Veba Naklejka</yellow> <gray>(Kliknij, aby wysłać)</gray>"
+  angry_cat:
+    name: "<gradient:#FF9966:#FF5E62>Wściekły Kot</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Wściekły Kot</b></gradient>"
+      - "<gray>Kod: </gray><aqua>:angry_cat:</aqua> <dark_gray>|</dark_gray> <gray>Kategoria: </gray><yellow>Koty</yellow>"
+      - "<yellow>⭐ Veba Naklejka</yellow> <gray>(Kliknij, aby wysłać)</gray>"
+  angry_cat_2:
+    name: "<gradient:#FF9966:#FF5E62>Syczący Kot</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Syczący Kot</b></gradient>"
+      - "<gray>Kod: </gray><aqua>:angry_cat_2:</aqua> <dark_gray>|</dark_gray> <gray>Kategoria: </gray><yellow>Koty</yellow>"
+      - "<yellow>⭐ Veba Naklejka</yellow> <gray>(Kliknij, aby wysłać)</gray>"
+  angry_cat_3:
+    name: "<gradient:#FF9966:#FF5E62>Wściekła Bestia</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Wściekła Bestia</b></gradient>"
+      - "<gray>Kod: </gray><aqua>:angry_cat_3:</aqua> <dark_gray>|</dark_gray> <gray>Kategoria: </gray><yellow>Koty</yellow>"
+      - "<yellow>⭐ Veba Naklejka</yellow> <gray>(Kliknij, aby wysłać)</gray>"
+  angry_cat_4:
+    name: "<gradient:#FF9966:#FF5E62>Drapiący Kot</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Drapiący Kot</b></gradient>"
+      - "<gray>Kod: </gray><aqua>:angry_cat_4:</aqua> <dark_gray>|</dark_gray> <gray>Kategoria: </gray><yellow>Koty</yellow>"
+      - "<yellow>⭐ Veba Naklejka</yellow> <gray>(Kliknij, aby wysłać)</gray>"
+  crying_cat_1:
+    name: "<gradient:#FF9966:#FF5E62>Płaczący Kotek</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Płaczący Kotek</b></gradient>"
+      - "<gray>Kod: </gray><aqua>:crying_cat_1:</aqua> <dark_gray>|</dark_gray> <gray>Kategoria: </gray><yellow>Koty</yellow>"
+      - "<yellow>⭐ Veba Naklejka</yellow> <gray>(Kliknij, aby wysłać)</gray>"
+  crying_cat_2:
+    name: "<gradient:#FF9966:#FF5E62>Łkający Kot</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Łkający Kot</b></gradient>"
+      - "<gray>Kod: </gray><aqua>:crying_cat_2:</aqua> <dark_gray>|</dark_gray> <gray>Kategoria: </gray><yellow>Koty</yellow>"
+      - "<yellow>⭐ Veba Naklejka</yellow> <gray>(Kliknij, aby wysłać)</gray>"
+  crying_cat_3:
+    name: "<gradient:#FF9966:#FF5E62>Zapłakany Kot</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Zapłakany Kot</b></gradient>"
+      - "<gray>Kod: </gray><aqua>:crying_cat_3:</aqua> <dark_gray>|</dark_gray> <gray>Kategoria: </gray><yellow>Koty</yellow>"
+      - "<yellow>⭐ Veba Naklejka</yellow> <gray>(Kliknij, aby wysłać)</gray>"
+  love_cat_1:
+    name: "<gradient:#FF9966:#FF5E62>Kot z Sercami w Oczach</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Kot z Sercami w Oczach</b></gradient>"
+      - "<gray>Kod: </gray><aqua>:love_cat_1:</aqua> <dark_gray>|</dark_gray> <gray>Kategoria: </gray><yellow>Koty</yellow>"
+      - "<yellow>⭐ Veba Naklejka</yellow> <gray>(Kliknij, aby wysłać)</gray>"
+  love_cat_2:
+    name: "<gradient:#FF9966:#FF5E62>Zakochany Kot</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Zakochany Kot</b></gradient>"
+      - "<gray>Kod: </gray><aqua>:love_cat_2:</aqua> <dark_gray>|</dark_gray> <gray>Kategoria: </gray><yellow>Koty</yellow>"
+      - "<yellow>⭐ Veba Naklejka</yellow> <gray>(Kliknij, aby wysłać)</gray>"
+  love_cat_3:
+    name: "<gradient:#FF9966:#FF5E62>Przytulaśny Kot</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Przytulaśny Kot</b></gradient>"
+      - "<gray>Kod: </gray><aqua>:love_cat_3:</aqua> <dark_gray>|</dark_gray> <gray>Kategoria: </gray><yellow>Koty</yellow>"
+      - "<yellow>⭐ Veba Naklejka</yellow> <gray>(Kliknij, aby wysłać)</gray>"
+  love_cat_4:
+    name: "<gradient:#FF9966:#FF5E62>Kot Ślący Całusa</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Kot Ślący Całusa</b></gradient>"
+      - "<gray>Kod: </gray><aqua>:love_cat_4:</aqua> <dark_gray>|</dark_gray> <gray>Kategoria: </gray><yellow>Koty</yellow>"
+      - "<yellow>⭐ Veba Naklejka</yellow> <gray>(Kliknij, aby wysłać)</gray>"
+  love_cat_5:
+    name: "<gradient:#FF9966:#FF5E62>Romantyczny Kot</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Romantyczny Kot</b></gradient>"
+      - "<gray>Kod: </gray><aqua>:love_cat_5:</aqua> <dark_gray>|</dark_gray> <gray>Kategoria: </gray><yellow>Koty</yellow>"
+      - "<yellow>⭐ Veba Naklejka</yellow> <gray>(Kliknij, aby wysłać)</gray>"
+  sad_cat_1:
+    name: "<gradient:#FF9966:#FF5E62>Załamany Kot</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Załamany Kot</b></gradient>"
+      - "<gray>Kod: </gray><aqua>:sad_cat_1:</aqua> <dark_gray>|</dark_gray> <gray>Kategoria: </gray><yellow>Koty</yellow>"
+      - "<yellow>⭐ Veba Naklejka</yellow> <gray>(Kliknij, aby wysłać)</gray>"
+  sad_cat_2:
+    name: "<gradient:#FF9966:#FF5E62>Przygnębiony Kot</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Przygnębiony Kot</b></gradient>"
+      - "<gray>Kod: </gray><aqua>:sad_cat_2:</aqua> <dark_gray>|</dark_gray> <gray>Kategoria: </gray><yellow>Koty</yellow>"
+      - "<yellow>⭐ Veba Naklejka</yellow> <gray>(Kliknij, aby wysłać)</gray>"
+  sad_cat_3:
+    name: "<gradient:#FF9966:#FF5E62>Samotny Kot</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Samotny Kot</b></gradient>"
+      - "<gray>Kod: </gray><aqua>:sad_cat_3:</aqua> <dark_gray>|</dark_gray> <gray>Kategoria: </gray><yellow>Koty</yellow>"
+      - "<yellow>⭐ Veba Naklejka</yellow> <gray>(Kliknij, aby wysłać)</gray>"
+  sad_cat_4:
+    name: "<gradient:#FF9966:#FF5E62>Melancholijny Kot</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Melancholijny Kot</b></gradient>"
+      - "<gray>Kod: </gray><aqua>:sad_cat_4:</aqua> <dark_gray>|</dark_gray> <gray>Kategoria: </gray><yellow>Koty</yellow>"
+      - "<yellow>⭐ Veba Naklejka</yellow> <gray>(Kliknij, aby wysłać)</gray>"
+  sad_cat_5:
+    name: "<gradient:#FF9966:#FF5E62>Zatroskany Kot</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Zatroskany Kot</b></gradient>"
+      - "<gray>Kod: </gray><aqua>:sad_cat_5:</aqua> <dark_gray>|</dark_gray> <gray>Kategoria: </gray><yellow>Koty</yellow>"
+      - "<yellow>⭐ Veba Naklejka</yellow> <gray>(Kliknij, aby wysłać)</gray>"
+  sad_cat_6:
+    name: "<gradient:#FF9966:#FF5E62>Wzruszony Kot</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Wzruszony Kot</b></gradient>"
+      - "<gray>Kod: </gray><aqua>:sad_cat_6:</aqua> <dark_gray>|</dark_gray> <gray>Kategoria: </gray><yellow>Koty</yellow>"
+      - "<yellow>⭐ Veba Naklejka</yellow> <gray>(Kliknij, aby wysłać)</gray>"
+  surprised_cat_1:
+    name: "<gradient:#FF9966:#FF5E62>Zszokowany Kot</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Zszokowany Kot</b></gradient>"
+      - "<gray>Kod: </gray><aqua>:surprised_cat_1:</aqua> <dark_gray>|</dark_gray> <gray>Kategoria: </gray><yellow>Koty</yellow>"
+      - "<yellow>⭐ Veba Naklejka</yellow> <gray>(Kliknij, aby wysłać)</gray>"
+  surprised_cat_2:
+    name: "<gradient:#FF9966:#FF5E62>Kot z Wielkimi Oczami</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Kot z Wielkimi Oczami</b></gradient>"
+      - "<gray>Kod: </gray><aqua>:surprised_cat_2:</aqua> <dark_gray>|</dark_gray> <gray>Kategoria: </gray><yellow>Koty</yellow>"
+      - "<yellow>⭐ Veba Naklejka</yellow> <gray>(Kliknij, aby wysłać)</gray>"
+  surprised_cat_3:
+    name: "<gradient:#FF9966:#FF5E62>Oniemiały Kot</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Oniemiały Kot</b></gradient>"
+      - "<gray>Kod: </gray><aqua>:surprised_cat_3:</aqua> <dark_gray>|</dark_gray> <gray>Kategoria: </gray><yellow>Koty</yellow>"
+      - "<yellow>⭐ Veba Naklejka</yellow> <gray>(Kliknij, aby wysłać)</gray>"
+  surprised_cat_4:
+    name: "<gradient:#FF9966:#FF5E62>Zdumiony Kot</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Zdumiony Kot</b></gradient>"
+      - "<gray>Kod: </gray><aqua>:surprised_cat_4:</aqua> <dark_gray>|</dark_gray> <gray>Kategoria: </gray><yellow>Koty</yellow>"
+      - "<yellow>⭐ Veba Naklejka</yellow> <gray>(Kliknij, aby wysłać)</gray>"
+  blushing_cat_1:
+    name: "<gradient:#FF9966:#FF5E62>Zarumieniony Kotek</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Zarumieniony Kotek</b></gradient>"
+      - "<gray>Kod: </gray><aqua>:blushing_cat_1:</aqua> <dark_gray>|</dark_gray> <gray>Kategoria: </gray><yellow>Koty</yellow>"
+      - "<yellow>⭐ Veba Naklejka</yellow> <gray>(Kliknij, aby wysłać)</gray>"
+  blushing_cat_2:
+    name: "<gradient:#FF9966:#FF5E62>Nieśmiały Kot</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Nieśmiały Kot</b></gradient>"
+      - "<gray>Kod: </gray><aqua>:blushing_cat_2:</aqua> <dark_gray>|</dark_gray> <gray>Kategoria: </gray><yellow>Koty</yellow>"
+      - "<yellow>⭐ Veba Naklejka</yellow> <gray>(Kliknij, aby wysłać)</gray>"
+  bouquet_cat:
+    name: "<gradient:#FF9966:#FF5E62>Kot z Bukietem</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Kot z Bukietem</b></gradient>"
+      - "<gray>Kod: </gray><aqua>:bouquet_cat:</aqua> <dark_gray>|</dark_gray> <gray>Kategoria: </gray><yellow>Koty</yellow>"
+      - "<yellow>⭐ Veba Naklejka</yellow> <gray>(Kliknij, aby wysłać)</gray>"
+  peeking_cat:
+    name: "<gradient:#FF9966:#FF5E62>Podglądający Kot</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Podglądający Kot</b></gradient>"
+      - "<gray>Kod: </gray><aqua>:peeking_cat:</aqua> <dark_gray>|</dark_gray> <gray>Kategoria: </gray><yellow>Koty</yellow>"
+      - "<yellow>⭐ Veba Naklejka</yellow> <gray>(Kliknij, aby wysłać)</gray>"
+  diplomat_cat:
+    name: "<gradient:#FF9966:#FF5E62>Kot Dyplomata</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Kot Dyplomata</b></gradient>"
+      - "<gray>Kod: </gray><aqua>:diplomat_cat:</aqua> <dark_gray>|</dark_gray> <gray>Kategoria: </gray><yellow>Koty</yellow>"
+      - "<yellow>⭐ Veba Naklejka</yellow> <gray>(Kliknij, aby wysłać)</gray>"
+  thinking_cat:
+    name: "<gradient:#FF9966:#FF5E62>Kot Filozof</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Kot Filozof</b></gradient>"
+      - "<gray>Kod: </gray><aqua>:thinking_cat:</aqua> <dark_gray>|</dark_gray> <gray>Kategoria: </gray><yellow>Koty</yellow>"
+      - "<yellow>⭐ Veba Naklejka</yellow> <gray>(Kliknij, aby wysłać)</gray>"
+  red_cat:
+    name: "<gradient:#FF9966:#FF5E62>Ognisty Rudy Kot</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Ognisty Rudy Kot</b></gradient>"
+      - "<gray>Kod: </gray><aqua>:red_cat:</aqua> <dark_gray>|</dark_gray> <gray>Kategoria: </gray><yellow>Koty</yellow>"
+      - "<yellow>⭐ Veba Naklejka</yellow> <gray>(Kliknij, aby wysłać)</gray>"
+  glance_cat:
+    name: "<gradient:#FF9966:#FF5E62>Kot z Ukosa</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Kot z Ukosa</b></gradient>"
+      - "<gray>Kod: </gray><aqua>:glance_cat:</aqua> <dark_gray>|</dark_gray> <gray>Kategoria: </gray><yellow>Koty</yellow>"
+      - "<yellow>⭐ Veba Naklejka</yellow> <gray>(Kliknij, aby wysłać)</gray>"
+  waking_cat:
+    name: "<gradient:#FF9966:#FF5E62>Kot Śpioch Poranny</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Kot Śpioch Poranny</b></gradient>"
+      - "<gray>Kod: </gray><aqua>:waking_cat:</aqua> <dark_gray>|</dark_gray> <gray>Kategoria: </gray><yellow>Koty</yellow>"
+      - "<yellow>⭐ Veba Naklejka</yellow> <gray>(Kliknij, aby wysłać)</gray>"
+  xs_cat:
+    name: "<gradient:#FF9966:#FF5E62>Kieszonkowy Kotek</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Kieszonkowy Kotek</b></gradient>"
+      - "<gray>Kod: </gray><aqua>:xs_cat:</aqua> <dark_gray>|</dark_gray> <gray>Kategoria: </gray><yellow>Koty</yellow>"
+      - "<yellow>⭐ Veba Naklejka</yellow> <gray>(Kliknij, aby wysłać)</gray>"
+  screaming_cat:
+    name: "<gradient:#FF9966:#FF5E62>Panikujący Krzyczący Kot</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Panikujący Krzyczący Kot</b></gradient>"
+      - "<gray>Kod: </gray><aqua>:screaming_cat:</aqua> <dark_gray>|</dark_gray> <gray>Kategoria: </gray><yellow>Koty</yellow>"
+      - "<yellow>⭐ Veba Naklejka</yellow> <gray>(Kliknij, aby wysłać)</gray>"
+  staring_dog:
+    name: "<gradient:#4E65FF:#92EFFD>Wpatrujący się Pies</gradient>"
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>Wpatrujący się Pies</b></gradient>"
+      - "<gray>Kod: </gray><aqua>:staring_dog:</aqua> <dark_gray>|</dark_gray> <gray>Kategoria: </gray><yellow>Psy</yellow>"
+      - "<yellow>⭐ Veba Naklejka</yellow> <gray>(Kliknij, aby wysłać)</gray>"
+  biting_dog:
+    name: "<gradient:#4E65FF:#92EFFD>Gryzący Szczeniak</gradient>"
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>Gryzący Szczeniak</b></gradient>"
+      - "<gray>Kod: </gray><aqua>:biting_dog:</aqua> <dark_gray>|</dark_gray> <gray>Kategoria: </gray><yellow>Psy</yellow>"
+      - "<yellow>⭐ Veba Naklejka</yellow> <gray>(Kliknij, aby wysłać)</gray>"
+  calling_dog:
+    name: "<gradient:#4E65FF:#92EFFD>Pies Przy Telefonie</gradient>"
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>Pies Przy Telefonie</b></gradient>"
+      - "<gray>Kod: </gray><aqua>:calling_dog:</aqua> <dark_gray>|</dark_gray> <gray>Kategoria: </gray><yellow>Psy</yellow>"
+      - "<yellow>⭐ Veba Naklejka</yellow> <gray>(Kliknij, aby wysłać)</gray>"
+  halay_dog:
+    name: "<gradient:#4E65FF:#92EFFD>Tańczący Pies Imprezowy</gradient>"
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>Tańczący Pies Imprezowy</b></gradient>"
+      - "<gray>Kod: </gray><aqua>:halay_dog:</aqua> <dark_gray>|</dark_gray> <gray>Kategoria: </gray><yellow>Psy</yellow>"
+      - "<yellow>⭐ Veba Naklejka</yellow> <gray>(Kliknij, aby wysłać)</gray>"
+  scared_dog:
+    name: "<gradient:#4E65FF:#92EFFD>Przestraszony Szczeniak</gradient>"
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>Przestraszony Szczeniak</b></gradient>"
+      - "<gray>Kod: </gray><aqua>:scared_dog:</aqua> <dark_gray>|</dark_gray> <gray>Kategoria: </gray><yellow>Psy</yellow>"
+      - "<yellow>⭐ Veba Naklejka</yellow> <gray>(Kliknij, aby wysłać)</gray>"
+  maddening_dog:
+    name: "<gradient:#4E65FF:#92EFFD>Pies Troll Śmieszek</gradient>"
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>Pies Troll Śmieszek</b></gradient>"
+      - "<gray>Kod: </gray><aqua>:maddening_dog:</aqua> <dark_gray>|</dark_gray> <gray>Kategoria: </gray><yellow>Psy</yellow>"
+      - "<yellow>⭐ Veba Naklejka</yellow> <gray>(Kliknij, aby wysłać)</gray>"
+  angry_dog_1:
+    name: "<gradient:#4E65FF:#92EFFD>Warczący Pies</gradient>"
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>Warczący Pies</b></gradient>"
+      - "<gray>Kod: </gray><aqua>:angry_dog_1:</aqua> <dark_gray>|</dark_gray> <gray>Kategoria: </gray><yellow>Psy</yellow>"
+      - "<yellow>⭐ Veba Naklejka</yellow> <gray>(Kliknij, aby wysłać)</gray>"
+  angry_dog_2:
+    name: "<gradient:#4E65FF:#92EFFD>Szczerzący Kły Pies</gradient>"
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>Szczerzący Kły Pies</b></gradient>"
+      - "<gray>Kod: </gray><aqua>:angry_dog_2:</aqua> <dark_gray>|</dark_gray> <gray>Kategoria: </gray><yellow>Psy</yellow>"
+      - "<yellow>⭐ Veba Naklejka</yellow> <gray>(Kliknij, aby wysłać)</gray>"
+  blushing_dog:
+    name: "<gradient:#4E65FF:#92EFFD>Zarumieniony Szczeniak</gradient>"
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>Zarumieniony Szczeniak</b></gradient>"
+      - "<gray>Kod: </gray><aqua>:blushing_dog:</aqua> <dark_gray>|</dark_gray> <gray>Kategoria: </gray><yellow>Psy</yellow>"
+      - "<yellow>⭐ Veba Naklejka</yellow> <gray>(Kliknij, aby wysłać)</gray>"
+  sad_dog_1:
+    name: "<gradient:#4E65FF:#92EFFD>Szczeniak o Smutnych Oczach</gradient>"
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>Szczeniak o Smutnych Oczach</b></gradient>"
+      - "<gray>Kod: </gray><aqua>:sad_dog_1:</aqua> <dark_gray>|</dark_gray> <gray>Kategoria: </gray><yellow>Psy</yellow>"
+      - "<yellow>⭐ Veba Naklejka</yellow> <gray>(Kliknij, aby wysłać)</gray>"
+  sad_dog_2:
+    name: "<gradient:#4E65FF:#92EFFD>Pies ze Złamanym Sercem</gradient>"
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>Pies ze Złamanym Sercem</b></gradient>"
+      - "<gray>Kod: </gray><aqua>:sad_dog_2:</aqua> <dark_gray>|</dark_gray> <gray>Kategoria: </gray><yellow>Psy</yellow>"
+      - "<yellow>⭐ Veba Naklejka</yellow> <gray>(Kliknij, aby wysłać)</gray>"
+  surprised_dog_1:
+    name: "<gradient:#4E65FF:#92EFFD>Zdezorientowany Pies</gradient>"
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>Zdezorientowany Pies</b></gradient>"
+      - "<gray>Kod: </gray><aqua>:surprised_dog_1:</aqua> <dark_gray>|</dark_gray> <gray>Kategoria: </gray><yellow>Psy</yellow>"
+      - "<yellow>⭐ Veba Naklejka</yellow> <gray>(Kliknij, aby wysłać)</gray>"
+  surprised_dog_2:
+    name: "<gradient:#4E65FF:#92EFFD>Zastygły w Szoku Pies</gradient>"
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>Zastygły w Szoku Pies</b></gradient>"
+      - "<gray>Kod: </gray><aqua>:surprised_dog_2:</aqua> <dark_gray>|</dark_gray> <gray>Kategoria: </gray><yellow>Psy</yellow>"
+      - "<yellow>⭐ Veba Naklejka</yellow> <gray>(Kliknij, aby wysłać)</gray>"
+  surprised_dog_3:
+    name: "<gradient:#4E65FF:#92EFFD>Szczeniak z Szeroko Otwartymi Oczami</gradient>"
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>Szczeniak z Szeroko Otwartymi Oczami</b></gradient>"
+      - "<gray>Kod: </gray><aqua>:surprised_dog_3:</aqua> <dark_gray>|</dark_gray> <gray>Kategoria: </gray><yellow>Psy</yellow>"
+      - "<yellow>⭐ Veba Naklejka</yellow> <gray>(Kliknij, aby wysłać)</gray>"
+  surprised_dog_4:
+    name: "<gradient:#4E65FF:#92EFFD>Wystraszony Pies</gradient>"
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>Wystraszony Pies</b></gradient>"
+      - "<gray>Kod: </gray><aqua>:surprised_dog_4:</aqua> <dark_gray>|</dark_gray> <gray>Kategoria: </gray><yellow>Psy</yellow>"
+      - "<yellow>⭐ Veba Naklejka</yellow> <gray>(Kliknij, aby wysłać)</gray>"
+  surprised_dog_5:
+    name: "<gradient:#4E65FF:#92EFFD>Oczarowany Pies</gradient>"
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>Oczarowany Pies</b></gradient>"
+      - "<gray>Kod: </gray><aqua>:surprised_dog_5:</aqua> <dark_gray>|</dark_gray> <gray>Kategoria: </gray><yellow>Psy</yellow>"
+      - "<yellow>⭐ Veba Naklejka</yellow> <gray>(Kliknij, aby wysłać)</gray>"
+  surprised_dog_6:
+    name: "<gradient:#4E65FF:#92EFFD>Oszołomiony Pies</gradient>"
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>Oszołomiony Pies</b></gradient>"
+      - "<gray>Kod: </gray><aqua>:surprised_dog_6:</aqua> <dark_gray>|</dark_gray> <gray>Kategoria: </gray><yellow>Psy</yellow>"
+      - "<yellow>⭐ Veba Naklejka</yellow> <gray>(Kliknij, aby wysłać)</gray>"
+  enik:
+    name: "<gradient:#FF758C:#FF7EB3>Uroczy Enik</gradient>"
+    hover-text:
+      - "<gradient:#FF758C:#FF7EB3><b>Uroczy Enik</b></gradient>"
+      - "<gray>Kod: </gray><aqua>:enik:</aqua> <dark_gray>|</dark_gray> <gray>Kategoria: </gray><yellow>Enik i Enike</yellow>"
+      - "<yellow>⭐ Veba Naklejka</yellow> <gray>(Kliknij, aby wysłać)</gray>"
+  enike:
+    name: "<gradient:#FF758C:#FF7EB3>Śliczna Enike</gradient>"
+    hover-text:
+      - "<gradient:#FF758C:#FF7EB3><b>Śliczna Enike</b></gradient>"
+      - "<gray>Kod: </gray><aqua>:enike:</aqua> <dark_gray>|</dark_gray> <gray>Kategoria: </gray><yellow>Enik i Enike</yellow>"
+      - "<yellow>⭐ Veba Naklejka</yellow> <gray>(Kliknij, aby wysłać)</gray>"
+  enik_ve_enike:
+    name: "<gradient:#FF758C:#FF7EB3>Enik i Enike Prawdziwa Miłość</gradient>"
+    hover-text:
+      - "<gradient:#FF758C:#FF7EB3><b>Enik i Enike Prawdziwa Miłość</b></gradient>"
+      - "<gray>Kod: </gray><aqua>:enik_ve_enike:</aqua> <dark_gray>|</dark_gray> <gray>Kategoria: </gray><yellow>Enik i Enike</yellow>"
+      - "<yellow>⭐ Veba Naklejka</yellow> <gray>(Kliknij, aby wysłać)</gray>"
+  enik_ve_enike_nisan:
+    name: "<gradient:#FF758C:#FF7EB3>Enik i Enike Zaręczyny</gradient>"
+    hover-text:
+      - "<gradient:#FF758C:#FF7EB3><b>Enik i Enike Zaręczyny</b></gradient>"
+      - "<gray>Kod: </gray><aqua>:enik_ve_enike_nisan:</aqua> <dark_gray>|</dark_gray> <gray>Kategoria: </gray><yellow>Enik i Enike</yellow>"
+      - "<yellow>⭐ Veba Naklejka</yellow> <gray>(Kliknij, aby wysłać)</gray>"
+  enik_ve_enike_cocuk:
+    name: "<gradient:#FF758C:#FF7EB3>Enik i Enike Radość z Dziecka</gradient>"
+    hover-text:
+      - "<gradient:#FF758C:#FF7EB3><b>Enik i Enike Radość z Dziecka</b></gradient>"
+      - "<gray>Kod: </gray><aqua>:enik_ve_enike_cocuk:</aqua> <dark_gray>|</dark_gray> <gray>Kategoria: </gray><yellow>Enik i Enike</yellow>"
+      - "<yellow>⭐ Veba Naklejka</yellow> <gray>(Kliknij, aby wysłać)</gray>"
+  enik_ve_enike_cocuklar:
+    name: "<gradient:#FF758C:#FF7EB3>Enik i Enike Szczęśliwa Rodzina</gradient>"
+    hover-text:
+      - "<gradient:#FF758C:#FF7EB3><b>Enik i Enike Szczęśliwa Rodzina</b></gradient>"
+      - "<gray>Kod: </gray><aqua>:enik_ve_enike_cocuklar:</aqua> <dark_gray>|</dark_gray> <gray>Kategoria: </gray><yellow>Enik i Enike</yellow>"
+      - "<yellow>⭐ Veba Naklejka</yellow> <gray>(Kliknij, aby wysłać)</gray>"
+  patrick:
+    name: "<gradient:#FAD961:#F76B1C>Patryk Rozgwiazda</gradient>"
+    hover-text:
+      - "<gradient:#FAD961:#F76B1C><b>Patryk Rozgwiazda</b></gradient>"
+      - "<gray>Kod: </gray><aqua>:patrick:</aqua> <dark_gray>|</dark_gray> <gray>Kategoria: </gray><yellow>Specjalne i Memy</yellow>"
+      - "<yellow>⭐ Veba Naklejka</yellow> <gray>(Kliknij, aby wysłać)</gray>"
+  flirty_bee:
+    name: "<gradient:#FAD961:#F76B1C>Zalotna Pszczółka</gradient>"
+    hover-text:
+      - "<gradient:#FAD961:#F76B1C><b>Zalotna Pszczółka</b></gradient>"
+      - "<gray>Kod: </gray><aqua>:flirty_bee:</aqua> <dark_gray>|</dark_gray> <gray>Kategoria: </gray><yellow>Specjalne i Memy</yellow>"
+      - "<yellow>⭐ Veba Naklejka</yellow> <gray>(Kliknij, aby wysłać)</gray>"
+  lashed_bee:
+    name: "<gradient:#FAD961:#F76B1C>Pszczoła z Rzęsami</gradient>"
+    hover-text:
+      - "<gradient:#FAD961:#F76B1C><b>Pszczoła z Rzęsami</b></gradient>"
+      - "<gray>Kod: </gray><aqua>:lashed_bee:</aqua> <dark_gray>|</dark_gray> <gray>Kategoria: </gray><yellow>Specjalne i Memy</yellow>"
+      - "<yellow>⭐ Veba Naklejka</yellow> <gray>(Kliknij, aby wysłać)</gray>"
+  aykut_fan:
+    name: "<gradient:#FAD961:#F76B1C>Aykut Miłość do Wentylatora</gradient>"
+    hover-text:
+      - "<gradient:#FAD961:#F76B1C><b>Aykut Miłość do Wentylatora</b></gradient>"
+      - "<gray>Kod: </gray><aqua>:aykut_fan:</aqua> <dark_gray>|</dark_gray> <gray>Kategoria: </gray><yellow>Specjalne i Memy</yellow>"
+      - "<yellow>⭐ Veba Naklejka</yellow> <gray>(Kliknij, aby wysłać)</gray>"
+  hamster_myshyla:
+    name: "<gradient:#FAD961:#F76B1C>Puszysty Chomik Myshyla</gradient>"
+    hover-text:
+      - "<gradient:#FAD961:#F76B1C><b>Puszysty Chomik Myshyla</b></gradient>"
+      - "<gray>Kod: </gray><aqua>:hamster_myshyla:</aqua> <dark_gray>|</dark_gray> <gray>Kategoria: </gray><yellow>Specjalne i Memy</yellow>"
+      - "<yellow>⭐ Veba Naklejka</yellow> <gray>(Kliknij, aby wysłać)</gray>"
+  theodore:
+    name: "<gradient:#FAD961:#F76B1C>Mądry Theodore</gradient>"
+    hover-text:
+      - "<gradient:#FAD961:#F76B1C><b>Mądry Theodore</b></gradient>"
+      - "<gray>Kod: </gray><aqua>:theodore:</aqua> <dark_gray>|</dark_gray> <gray>Kategoria: </gray><yellow>Specjalne i Memy</yellow>"
+      - "<yellow>⭐ Veba Naklejka</yellow> <gray>(Kliknij, aby wysłać)</gray>"
+  off_mood:
+    name: "<gradient:#FAD961:#F76B1C>Wyczerpane Westchnienie</gradient>"
+    hover-text:
+      - "<gradient:#FAD961:#F76B1C><b>Wyczerpane Westchnienie</b></gradient>"
+      - "<gray>Kod: </gray><aqua>:off_mood:</aqua> <dark_gray>|</dark_gray> <gray>Kategoria: </gray><yellow>Specjalne i Memy</yellow>"
+      - "<yellow>⭐ Veba Naklejka</yellow> <gray>(Kliknij, aby wysłać)</gray>"
+  angry_rage:
+    name: "<gradient:#FAD961:#F76B1C>Tryb Totalnego Szału</gradient>"
+    hover-text:
+      - "<gradient:#FAD961:#F76B1C><b>Tryb Totalnego Szału</b></gradient>"
+      - "<gray>Kod: </gray><aqua>:angry_rage:</aqua> <dark_gray>|</dark_gray> <gray>Kategoria: </gray><yellow>Specjalne i Memy</yellow>"
+      - "<yellow>⭐ Veba Naklejka</yellow> <gray>(Kliknij, aby wysłać)</gray>"
+  blushing_1:
+    name: "<gradient:#FAD961:#F76B1C>Nieśmiały Rumieniec</gradient>"
+    hover-text:
+      - "<gradient:#FAD961:#F76B1C><b>Nieśmiały Rumieniec</b></gradient>"
+      - "<gray>Kod: </gray><aqua>:blushing_1:</aqua> <dark_gray>|</dark_gray> <gray>Kategoria: </gray><yellow>Specjalne i Memy</yellow>"
+      - "<yellow>⭐ Veba Naklejka</yellow> <gray>(Kliknij, aby wysłać)</gray>"
+  blushing_2:
+    name: "<gradient:#FAD961:#F76B1C>Zalotny Rumieniec</gradient>"
+    hover-text:
+      - "<gradient:#FAD961:#F76B1C><b>Zalotny Rumieniec</b></gradient>"
+      - "<gray>Kod: </gray><aqua>:blushing_2:</aqua> <dark_gray>|</dark_gray> <gray>Kategoria: </gray><yellow>Specjalne i Memy</yellow>"
+      - "<yellow>⭐ Veba Naklejka</yellow> <gray>(Kliknij, aby wysłać)</gray>"
+  inci_osurdu:
+    name: "<gradient:#FAD961:#F76B1C>Inci Klasyczny Mem</gradient>"
+    hover-text:
+      - "<gradient:#FAD961:#F76B1C><b>Inci Klasyczny Mem</b></gradient>"
+      - "<gray>Kod: </gray><aqua>:inci_osurdu:</aqua> <dark_gray>|</dark_gray> <gray>Kategoria: </gray><yellow>Specjalne i Memy</yellow>"
+      - "<yellow>⭐ Veba Naklejka</yellow> <gray>(Kliknij, aby wysłać)</gray>"
+
+# Emoji Picker GUI Components
+emoji-gui:
+  title: "<gradient:#FFE000:#799F0C><b>✦ Katalog Emoji ✦</b></gradient>"
+  tab-all: "<gold><b>✦ Wszystkie Emoji</b></gold>"
+  cat-lore:
+    - "<dark_gray>Kategoria: <white>{category}</white></dark_gray>"
+    - "<yellow>Kliknij, aby filtrować według tej kategorii.</yellow>"
+  switch-stickers: "<gradient:#FF5555:#FFAA00><b>Przełącz na Naklejki ➔</b></gradient>"
+  switch-lore:
+    - "<gray>Przeglądaj pełnowymiarowe naklejki HD</gray>"
+    - "<gray>w trybie galerii.</gray>"
+    - "<yellow>Kliknij, aby przełączyć!</yellow>"
+  available: "<green>✔ Dostępne</green>"
+  locked: "<red>✖ Zablokowane (Wymaga uprawnień)</red>"
+  click-suggest: "<yellow>Lewy klik: <gray>Kopiuj / wklej na czat</gray></yellow>"
+  click-send: "<green>▶ Lewy klik: Wyślij na czat</green>"
+  shift-send: "<aqua>▶ Shift + Lewy klik: Wyślij (Pozostaw otwarte)</aqua>"
+  right-suggest: "<yellow>▶ Prawy klik: Dodaj do czatu</yellow>"
+  suggest-hint: "<gray>(Kliknij, aby dodać do czatu): </gray>"
+  suggest-button: "<yellow><click:suggest_command:'{code} '>[✏ Dodaj]</click></yellow>"
+  previous-page: "<yellow>« Poprzednia strona</yellow>"
+  next-page: "<yellow>Następna strona »</yellow>"
+  page-info: "<gold>Strona {current} / {total}</gold>"
+  total-emojis: "<gray>Łącznie {count} Emoji</gray>"
+  close: "<red>Zamknij menu</red>"
+
+# Emoji Command Messages
+emoji-cmd:
+  only-players: "<red>Ta komenda jest dostępna tylko dla graczy!</red>"
+  search-usage: "<red>Użycie: </red><yellow>/emoji search <fraza></yellow>"
+  send-usage: "<red>Użycie: </red><yellow>/emoji send <kod/id></yellow>"
+  search-no-match: "<red>Nie znaleziono pasujących emoji: </red><yellow>{query}</yellow>"
+  search-header: "<gradient:#FFE000:#799F0C><b>✦ Pasujące Emoji ({count}) ✦</b></gradient>"
+  search-click-hint: "<yellow>Kliknij, aby wkleić kod na czat</yellow>"
+  list-header: "<gradient:#FFE000:#799F0C><b>✦ Łącznie dostępnych {count} Emoji ✦</b></gradient>"
+  help-header: "<gradient:#FFE000:#799F0C><b>✦ VebaStickers i Emoji ✦</b></gradient>"
+  help-gui: "<yellow>/emoji</yellow> <gray>- Otwiera interaktywne menu wyboru emoji</gray>"
+  help-send: "<yellow>/emoji send <kod/id></yellow> <gray>- Wysyła emoji bezpośrednio na czat</gray>"
+  help-search: "<yellow>/emoji search <fraza></yellow> <gray>- Wyszukuje emoji po nazwie lub kodzie</gray>"
+  help-list: "<yellow>/emoji list</yellow> <gray>- Wyświetla klikalną listę wszystkich emoji</gray>"
+  help-cat: "<yellow>/emoji <kategoria></yellow> <gray>- Otwiera wybraną kategorię w menu</gray>"

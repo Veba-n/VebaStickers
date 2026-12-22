@@ -1,0 +1,1095 @@
+# ================================================================
+#                   VebaStickers Sticker Configuration
+#          Premium Library with 70+ Rich Default Stickers
+# ================================================================
+
+categories:
+  cats:
+    name: "<gradient:#FF9966:#FF5E62><b>✦ Cats ✦</b></gradient>"
+    icon: FISHING_ROD
+    description: "<gray>Cute, funny, and expressive cat stickers</gray>"
+    permission: "sticker.use"
+
+  dogs:
+    name: "<gradient:#4E65FF:#92EFFD><b>✦ Dogs ✦</b></gradient>"
+    icon: BONE
+    description: "<gray>Playful, loyal, and silly dog stickers</gray>"
+    permission: "sticker.use"
+
+  enik_enike:
+    name: "<gradient:#FF758C:#FF7EB3><b>✦ Enik & Enike ✦</b></gradient>"
+    icon: PINK_PETALS
+    description: "<gray>Adorable Enik and Enike adventure stickers</gray>"
+    permission: "sticker.use"
+
+  special_characters:
+    name: "<gradient:#FAD961:#F76B1C><b>✦ Special & Memes ✦</b></gradient>"
+    icon: NETHER_STAR
+    description: "<gray>Special animated and iconic character stickers</gray>"
+    permission: "sticker.use"
+
+stickers:
+  "happy_cat":
+    name: "<gradient:#FF9966:#FF5E62>Happy Cat</gradient>"
+    code: ":happy_cat:"
+    unicode: ""
+    large-unicode: ""
+    category: "cats"
+    permission: "sticker.use"
+    icon-material: PAPER
+    custom-model-data: 1001
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Happy Cat</b></gradient>"
+      - "<gray>Code: </gray><aqua>:happy_cat:</aqua> <dark_gray>|</dark_gray> <gray>Category: </gray><yellow>Cats</yellow>"
+      - "<yellow>⭐ Veba Sticker</yellow> <gray>(Click to Send)</gray>"
+    newline-padding: 3
+
+  "happy_cat_2":
+    name: "<gradient:#FF9966:#FF5E62>Grinning Cat</gradient>"
+    code: ":happy_cat_2:"
+    unicode: ""
+    large-unicode: ""
+    category: "cats"
+    permission: "sticker.use"
+    icon-material: PAPER
+    custom-model-data: 1007
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Grinning Cat</b></gradient>"
+      - "<gray>Code: </gray><aqua>:happy_cat_2:</aqua> <dark_gray>|</dark_gray> <gray>Category: </gray><yellow>Cats</yellow>"
+      - "<yellow>⭐ Veba Sticker</yellow> <gray>(Click to Send)</gray>"
+    newline-padding: 3
+
+  "happy_cat_3":
+    name: "<gradient:#FF9966:#FF5E62>Overjoyed Cat</gradient>"
+    code: ":happy_cat_3:"
+    unicode: ""
+    large-unicode: ""
+    category: "cats"
+    permission: "sticker.use"
+    icon-material: PAPER
+    custom-model-data: 1008
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Overjoyed Cat</b></gradient>"
+      - "<gray>Code: </gray><aqua>:happy_cat_3:</aqua> <dark_gray>|</dark_gray> <gray>Category: </gray><yellow>Cats</yellow>"
+      - "<yellow>⭐ Veba Sticker</yellow> <gray>(Click to Send)</gray>"
+    newline-padding: 3
+
+  "happy_cat_4":
+    name: "<gradient:#FF9966:#FF5E62>Chilling Cat</gradient>"
+    code: ":happy_cat_4:"
+    unicode: ""
+    large-unicode: ""
+    category: "cats"
+    permission: "sticker.use"
+    icon-material: PAPER
+    custom-model-data: 1009
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Chilling Cat</b></gradient>"
+      - "<gray>Code: </gray><aqua>:happy_cat_4:</aqua> <dark_gray>|</dark_gray> <gray>Category: </gray><yellow>Cats</yellow>"
+      - "<yellow>⭐ Veba Sticker</yellow> <gray>(Click to Send)</gray>"
+    newline-padding: 3
+
+  "angry_cat":
+    name: "<gradient:#FF9966:#FF5E62>Angry Cat</gradient>"
+    code: ":angry_cat:"
+    unicode: ""
+    large-unicode: ""
+    category: "cats"
+    permission: "sticker.use"
+    icon-material: PAPER
+    custom-model-data: 1002
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Angry Cat</b></gradient>"
+      - "<gray>Code: </gray><aqua>:angry_cat:</aqua> <dark_gray>|</dark_gray> <gray>Category: </gray><yellow>Cats</yellow>"
+      - "<yellow>⭐ Veba Sticker</yellow> <gray>(Click to Send)</gray>"
+    newline-padding: 3
+
+  "angry_cat_2":
+    name: "<gradient:#FF9966:#FF5E62>Hissing Cat</gradient>"
+    code: ":angry_cat_2:"
+    unicode: ""
+    large-unicode: ""
+    category: "cats"
+    permission: "sticker.use"
+    icon-material: PAPER
+    custom-model-data: 1010
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Hissing Cat</b></gradient>"
+      - "<gray>Code: </gray><aqua>:angry_cat_2:</aqua> <dark_gray>|</dark_gray> <gray>Category: </gray><yellow>Cats</yellow>"
+      - "<yellow>⭐ Veba Sticker</yellow> <gray>(Click to Send)</gray>"
+    newline-padding: 3
+
+  "angry_cat_3":
+    name: "<gradient:#FF9966:#FF5E62>Furious Cat</gradient>"
+    code: ":angry_cat_3:"
+    unicode: ""
+    large-unicode: ""
+    category: "cats"
+    permission: "sticker.use"
+    icon-material: PAPER
+    custom-model-data: 1011
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Furious Cat</b></gradient>"
+      - "<gray>Code: </gray><aqua>:angry_cat_3:</aqua> <dark_gray>|</dark_gray> <gray>Category: </gray><yellow>Cats</yellow>"
+      - "<yellow>⭐ Veba Sticker</yellow> <gray>(Click to Send)</gray>"
+    newline-padding: 3
+
+  "angry_cat_4":
+    name: "<gradient:#FF9966:#FF5E62>Clawing Cat</gradient>"
+    code: ":angry_cat_4:"
+    unicode: ""
+    large-unicode: ""
+    category: "cats"
+    permission: "sticker.use"
+    icon-material: PAPER
+    custom-model-data: 1012
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Clawing Cat</b></gradient>"
+      - "<gray>Code: </gray><aqua>:angry_cat_4:</aqua> <dark_gray>|</dark_gray> <gray>Category: </gray><yellow>Cats</yellow>"
+      - "<yellow>⭐ Veba Sticker</yellow> <gray>(Click to Send)</gray>"
+    newline-padding: 3
+
+  "crying_cat_1":
+    name: "<gradient:#FF9966:#FF5E62>Crying Kitten</gradient>"
+    code: ":crying_cat_1:"
+    unicode: ""
+    large-unicode: ""
+    category: "cats"
+    permission: "sticker.use"
+    icon-material: PAPER
+    custom-model-data: 1013
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Crying Kitten</b></gradient>"
+      - "<gray>Code: </gray><aqua>:crying_cat_1:</aqua> <dark_gray>|</dark_gray> <gray>Category: </gray><yellow>Cats</yellow>"
+      - "<yellow>⭐ Veba Sticker</yellow> <gray>(Click to Send)</gray>"
+    newline-padding: 3
+
+  "crying_cat_2":
+    name: "<gradient:#FF9966:#FF5E62>Sobbing Cat</gradient>"
+    code: ":crying_cat_2:"
+    unicode: ""
+    large-unicode: ""
+    category: "cats"
+    permission: "sticker.use"
+    icon-material: PAPER
+    custom-model-data: 1014
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Sobbing Cat</b></gradient>"
+      - "<gray>Code: </gray><aqua>:crying_cat_2:</aqua> <dark_gray>|</dark_gray> <gray>Category: </gray><yellow>Cats</yellow>"
+      - "<yellow>⭐ Veba Sticker</yellow> <gray>(Click to Send)</gray>"
+    newline-padding: 3
+
+  "crying_cat_3":
+    name: "<gradient:#FF9966:#FF5E62>Tearful Cat</gradient>"
+    code: ":crying_cat_3:"
+    unicode: ""
+    large-unicode: ""
+    category: "cats"
+    permission: "sticker.use"
+    icon-material: PAPER
+    custom-model-data: 1015
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Tearful Cat</b></gradient>"
+      - "<gray>Code: </gray><aqua>:crying_cat_3:</aqua> <dark_gray>|</dark_gray> <gray>Category: </gray><yellow>Cats</yellow>"
+      - "<yellow>⭐ Veba Sticker</yellow> <gray>(Click to Send)</gray>"
+    newline-padding: 3
+
+  "love_cat_1":
+    name: "<gradient:#FF9966:#FF5E62>Heart Eyes Cat</gradient>"
+    code: ":love_cat_1:"
+    unicode: ""
+    large-unicode: ""
+    category: "cats"
+    permission: "sticker.use"
+    icon-material: PAPER
+    custom-model-data: 1016
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Heart Eyes Cat</b></gradient>"
+      - "<gray>Code: </gray><aqua>:love_cat_1:</aqua> <dark_gray>|</dark_gray> <gray>Category: </gray><yellow>Cats</yellow>"
+      - "<yellow>⭐ Veba Sticker</yellow> <gray>(Click to Send)</gray>"
+    newline-padding: 3
+
+  "love_cat_2":
+    name: "<gradient:#FF9966:#FF5E62>Love Struck Cat</gradient>"
+    code: ":love_cat_2:"
+    unicode: ""
+    large-unicode: ""
+    category: "cats"
+    permission: "sticker.use"
+    icon-material: PAPER
+    custom-model-data: 1017
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Love Struck Cat</b></gradient>"
+      - "<gray>Code: </gray><aqua>:love_cat_2:</aqua> <dark_gray>|</dark_gray> <gray>Category: </gray><yellow>Cats</yellow>"
+      - "<yellow>⭐ Veba Sticker</yellow> <gray>(Click to Send)</gray>"
+    newline-padding: 3
+
+  "love_cat_3":
+    name: "<gradient:#FF9966:#FF5E62>Cuddling Cat</gradient>"
+    code: ":love_cat_3:"
+    unicode: ""
+    large-unicode: ""
+    category: "cats"
+    permission: "sticker.use"
+    icon-material: PAPER
+    custom-model-data: 1018
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Cuddling Cat</b></gradient>"
+      - "<gray>Code: </gray><aqua>:love_cat_3:</aqua> <dark_gray>|</dark_gray> <gray>Category: </gray><yellow>Cats</yellow>"
+      - "<yellow>⭐ Veba Sticker</yellow> <gray>(Click to Send)</gray>"
+    newline-padding: 3
+
+  "love_cat_4":
+    name: "<gradient:#FF9966:#FF5E62>Blowing Kiss Cat</gradient>"
+    code: ":love_cat_4:"
+    unicode: ""
+    large-unicode: ""
+    category: "cats"
+    permission: "sticker.use"
+    icon-material: PAPER
+    custom-model-data: 1019
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Blowing Kiss Cat</b></gradient>"
+      - "<gray>Code: </gray><aqua>:love_cat_4:</aqua> <dark_gray>|</dark_gray> <gray>Category: </gray><yellow>Cats</yellow>"
+      - "<yellow>⭐ Veba Sticker</yellow> <gray>(Click to Send)</gray>"
+    newline-padding: 3
+
+  "love_cat_5":
+    name: "<gradient:#FF9966:#FF5E62>Romantic Cat</gradient>"
+    code: ":love_cat_5:"
+    unicode: ""
+    large-unicode: ""
+    category: "cats"
+    permission: "sticker.use"
+    icon-material: PAPER
+    custom-model-data: 1020
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Romantic Cat</b></gradient>"
+      - "<gray>Code: </gray><aqua>:love_cat_5:</aqua> <dark_gray>|</dark_gray> <gray>Category: </gray><yellow>Cats</yellow>"
+      - "<yellow>⭐ Veba Sticker</yellow> <gray>(Click to Send)</gray>"
+    newline-padding: 3
+
+  "sad_cat_1":
+    name: "<gradient:#FF9966:#FF5E62>Devastated Cat</gradient>"
+    code: ":sad_cat_1:"
+    unicode: ""
+    large-unicode: ""
+    category: "cats"
+    permission: "sticker.use"
+    icon-material: PAPER
+    custom-model-data: 1021
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Devastated Cat</b></gradient>"
+      - "<gray>Code: </gray><aqua>:sad_cat_1:</aqua> <dark_gray>|</dark_gray> <gray>Category: </gray><yellow>Cats</yellow>"
+      - "<yellow>⭐ Veba Sticker</yellow> <gray>(Click to Send)</gray>"
+    newline-padding: 3
+
+  "sad_cat_2":
+    name: "<gradient:#FF9966:#FF5E62>Depressed Cat</gradient>"
+    code: ":sad_cat_2:"
+    unicode: ""
+    large-unicode: ""
+    category: "cats"
+    permission: "sticker.use"
+    icon-material: PAPER
+    custom-model-data: 1022
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Depressed Cat</b></gradient>"
+      - "<gray>Code: </gray><aqua>:sad_cat_2:</aqua> <dark_gray>|</dark_gray> <gray>Category: </gray><yellow>Cats</yellow>"
+      - "<yellow>⭐ Veba Sticker</yellow> <gray>(Click to Send)</gray>"
+    newline-padding: 3
+
+  "sad_cat_3":
+    name: "<gradient:#FF9966:#FF5E62>Lonely Cat</gradient>"
+    code: ":sad_cat_3:"
+    unicode: ""
+    large-unicode: ""
+    category: "cats"
+    permission: "sticker.use"
+    icon-material: PAPER
+    custom-model-data: 1023
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Lonely Cat</b></gradient>"
+      - "<gray>Code: </gray><aqua>:sad_cat_3:</aqua> <dark_gray>|</dark_gray> <gray>Category: </gray><yellow>Cats</yellow>"
+      - "<yellow>⭐ Veba Sticker</yellow> <gray>(Click to Send)</gray>"
+    newline-padding: 3
+
+  "sad_cat_4":
+    name: "<gradient:#FF9966:#FF5E62>Melancholy Cat</gradient>"
+    code: ":sad_cat_4:"
+    unicode: ""
+    large-unicode: ""
+    category: "cats"
+    permission: "sticker.use"
+    icon-material: PAPER
+    custom-model-data: 1024
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Melancholy Cat</b></gradient>"
+      - "<gray>Code: </gray><aqua>:sad_cat_4:</aqua> <dark_gray>|</dark_gray> <gray>Category: </gray><yellow>Cats</yellow>"
+      - "<yellow>⭐ Veba Sticker</yellow> <gray>(Click to Send)</gray>"
+    newline-padding: 3
+
+  "sad_cat_5":
+    name: "<gradient:#FF9966:#FF5E62>Brooding Cat</gradient>"
+    code: ":sad_cat_5:"
+    unicode: ""
+    large-unicode: ""
+    category: "cats"
+    permission: "sticker.use"
+    icon-material: PAPER
+    custom-model-data: 1025
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Brooding Cat</b></gradient>"
+      - "<gray>Code: </gray><aqua>:sad_cat_5:</aqua> <dark_gray>|</dark_gray> <gray>Category: </gray><yellow>Cats</yellow>"
+      - "<yellow>⭐ Veba Sticker</yellow> <gray>(Click to Send)</gray>"
+    newline-padding: 3
+
+  "sad_cat_6":
+    name: "<gradient:#FF9966:#FF5E62>Misty Eyed Cat</gradient>"
+    code: ":sad_cat_6:"
+    unicode: ""
+    large-unicode: ""
+    category: "cats"
+    permission: "sticker.use"
+    icon-material: PAPER
+    custom-model-data: 1026
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Misty Eyed Cat</b></gradient>"
+      - "<gray>Code: </gray><aqua>:sad_cat_6:</aqua> <dark_gray>|</dark_gray> <gray>Category: </gray><yellow>Cats</yellow>"
+      - "<yellow>⭐ Veba Sticker</yellow> <gray>(Click to Send)</gray>"
+    newline-padding: 3
+
+  "surprised_cat_1":
+    name: "<gradient:#FF9966:#FF5E62>Shocked Cat</gradient>"
+    code: ":surprised_cat_1:"
+    unicode: ""
+    large-unicode: ""
+    category: "cats"
+    permission: "sticker.use"
+    icon-material: PAPER
+    custom-model-data: 1027
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Shocked Cat</b></gradient>"
+      - "<gray>Code: </gray><aqua>:surprised_cat_1:</aqua> <dark_gray>|</dark_gray> <gray>Category: </gray><yellow>Cats</yellow>"
+      - "<yellow>⭐ Veba Sticker</yellow> <gray>(Click to Send)</gray>"
+    newline-padding: 3
+
+  "surprised_cat_2":
+    name: "<gradient:#FF9966:#FF5E62>Bug Eyed Cat</gradient>"
+    code: ":surprised_cat_2:"
+    unicode: ""
+    large-unicode: ""
+    category: "cats"
+    permission: "sticker.use"
+    icon-material: PAPER
+    custom-model-data: 1028
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Bug Eyed Cat</b></gradient>"
+      - "<gray>Code: </gray><aqua>:surprised_cat_2:</aqua> <dark_gray>|</dark_gray> <gray>Category: </gray><yellow>Cats</yellow>"
+      - "<yellow>⭐ Veba Sticker</yellow> <gray>(Click to Send)</gray>"
+    newline-padding: 3
+
+  "surprised_cat_3":
+    name: "<gradient:#FF9966:#FF5E62>Speechless Cat</gradient>"
+    code: ":surprised_cat_3:"
+    unicode: ""
+    large-unicode: ""
+    category: "cats"
+    permission: "sticker.use"
+    icon-material: PAPER
+    custom-model-data: 1029
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Speechless Cat</b></gradient>"
+      - "<gray>Code: </gray><aqua>:surprised_cat_3:</aqua> <dark_gray>|</dark_gray> <gray>Category: </gray><yellow>Cats</yellow>"
+      - "<yellow>⭐ Veba Sticker</yellow> <gray>(Click to Send)</gray>"
+    newline-padding: 3
+
+  "surprised_cat_4":
+    name: "<gradient:#FF9966:#FF5E62>Flabbergasted Cat</gradient>"
+    code: ":surprised_cat_4:"
+    unicode: ""
+    large-unicode: ""
+    category: "cats"
+    permission: "sticker.use"
+    icon-material: PAPER
+    custom-model-data: 1030
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Flabbergasted Cat</b></gradient>"
+      - "<gray>Code: </gray><aqua>:surprised_cat_4:</aqua> <dark_gray>|</dark_gray> <gray>Category: </gray><yellow>Cats</yellow>"
+      - "<yellow>⭐ Veba Sticker</yellow> <gray>(Click to Send)</gray>"
+    newline-padding: 3
+
+  "blushing_cat_1":
+    name: "<gradient:#FF9966:#FF5E62>Blushing Kitten</gradient>"
+    code: ":blushing_cat_1:"
+    unicode: ""
+    large-unicode: ""
+    category: "cats"
+    permission: "sticker.use"
+    icon-material: PAPER
+    custom-model-data: 1031
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Blushing Kitten</b></gradient>"
+      - "<gray>Code: </gray><aqua>:blushing_cat_1:</aqua> <dark_gray>|</dark_gray> <gray>Category: </gray><yellow>Cats</yellow>"
+      - "<yellow>⭐ Veba Sticker</yellow> <gray>(Click to Send)</gray>"
+    newline-padding: 3
+
+  "blushing_cat_2":
+    name: "<gradient:#FF9966:#FF5E62>Shy Cat</gradient>"
+    code: ":blushing_cat_2:"
+    unicode: ""
+    large-unicode: ""
+    category: "cats"
+    permission: "sticker.use"
+    icon-material: PAPER
+    custom-model-data: 1032
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Shy Cat</b></gradient>"
+      - "<gray>Code: </gray><aqua>:blushing_cat_2:</aqua> <dark_gray>|</dark_gray> <gray>Category: </gray><yellow>Cats</yellow>"
+      - "<yellow>⭐ Veba Sticker</yellow> <gray>(Click to Send)</gray>"
+    newline-padding: 3
+
+  "bouquet_cat":
+    name: "<gradient:#FF9966:#FF5E62>Bouquet Cat</gradient>"
+    code: ":bouquet_cat:"
+    unicode: ""
+    large-unicode: ""
+    category: "cats"
+    permission: "sticker.use"
+    icon-material: PAPER
+    custom-model-data: 1033
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Bouquet Cat</b></gradient>"
+      - "<gray>Code: </gray><aqua>:bouquet_cat:</aqua> <dark_gray>|</dark_gray> <gray>Category: </gray><yellow>Cats</yellow>"
+      - "<yellow>⭐ Veba Sticker</yellow> <gray>(Click to Send)</gray>"
+    newline-padding: 3
+
+  "peeking_cat":
+    name: "<gradient:#FF9966:#FF5E62>Peeking Cat</gradient>"
+    code: ":peeking_cat:"
+    unicode: ""
+    large-unicode: ""
+    category: "cats"
+    permission: "sticker.use"
+    icon-material: PAPER
+    custom-model-data: 1034
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Peeking Cat</b></gradient>"
+      - "<gray>Code: </gray><aqua>:peeking_cat:</aqua> <dark_gray>|</dark_gray> <gray>Category: </gray><yellow>Cats</yellow>"
+      - "<yellow>⭐ Veba Sticker</yellow> <gray>(Click to Send)</gray>"
+    newline-padding: 3
+
+  "diplomat_cat":
+    name: "<gradient:#FF9966:#FF5E62>Diplomat Cat</gradient>"
+    code: ":diplomat_cat:"
+    unicode: ""
+    large-unicode: ""
+    category: "cats"
+    permission: "sticker.use"
+    icon-material: PAPER
+    custom-model-data: 1035
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Diplomat Cat</b></gradient>"
+      - "<gray>Code: </gray><aqua>:diplomat_cat:</aqua> <dark_gray>|</dark_gray> <gray>Category: </gray><yellow>Cats</yellow>"
+      - "<yellow>⭐ Veba Sticker</yellow> <gray>(Click to Send)</gray>"
+    newline-padding: 3
+
+  "thinking_cat":
+    name: "<gradient:#FF9966:#FF5E62>Philosopher Cat</gradient>"
+    code: ":thinking_cat:"
+    unicode: ""
+    large-unicode: ""
+    category: "cats"
+    permission: "sticker.use"
+    icon-material: PAPER
+    custom-model-data: 1036
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Philosopher Cat</b></gradient>"
+      - "<gray>Code: </gray><aqua>:thinking_cat:</aqua> <dark_gray>|</dark_gray> <gray>Category: </gray><yellow>Cats</yellow>"
+      - "<yellow>⭐ Veba Sticker</yellow> <gray>(Click to Send)</gray>"
+    newline-padding: 3
+
+  "red_cat":
+    name: "<gradient:#FF9966:#FF5E62>Fiery Red Cat</gradient>"
+    code: ":red_cat:"
+    unicode: ""
+    large-unicode: ""
+    category: "cats"
+    permission: "sticker.use"
+    icon-material: PAPER
+    custom-model-data: 1038
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Fiery Red Cat</b></gradient>"
+      - "<gray>Code: </gray><aqua>:red_cat:</aqua> <dark_gray>|</dark_gray> <gray>Category: </gray><yellow>Cats</yellow>"
+      - "<yellow>⭐ Veba Sticker</yellow> <gray>(Click to Send)</gray>"
+    newline-padding: 3
+
+  "glance_cat":
+    name: "<gradient:#FF9966:#FF5E62>Side Eye Cat</gradient>"
+    code: ":glance_cat:"
+    unicode: ""
+    large-unicode: ""
+    category: "cats"
+    permission: "sticker.use"
+    icon-material: PAPER
+    custom-model-data: 1039
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Side Eye Cat</b></gradient>"
+      - "<gray>Code: </gray><aqua>:glance_cat:</aqua> <dark_gray>|</dark_gray> <gray>Category: </gray><yellow>Cats</yellow>"
+      - "<yellow>⭐ Veba Sticker</yellow> <gray>(Click to Send)</gray>"
+    newline-padding: 3
+
+  "waking_cat":
+    name: "<gradient:#FF9966:#FF5E62>Grumpy Morning Cat</gradient>"
+    code: ":waking_cat:"
+    unicode: ""
+    large-unicode: ""
+    category: "cats"
+    permission: "sticker.use"
+    icon-material: PAPER
+    custom-model-data: 1040
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Grumpy Morning Cat</b></gradient>"
+      - "<gray>Code: </gray><aqua>:waking_cat:</aqua> <dark_gray>|</dark_gray> <gray>Category: </gray><yellow>Cats</yellow>"
+      - "<yellow>⭐ Veba Sticker</yellow> <gray>(Click to Send)</gray>"
+    newline-padding: 3
+
+  "xs_cat":
+    name: "<gradient:#FF9966:#FF5E62>Pocket Kitten</gradient>"
+    code: ":xs_cat:"
+    unicode: ""
+    large-unicode: ""
+    category: "cats"
+    permission: "sticker.use"
+    icon-material: PAPER
+    custom-model-data: 1041
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Pocket Kitten</b></gradient>"
+      - "<gray>Code: </gray><aqua>:xs_cat:</aqua> <dark_gray>|</dark_gray> <gray>Category: </gray><yellow>Cats</yellow>"
+      - "<yellow>⭐ Veba Sticker</yellow> <gray>(Click to Send)</gray>"
+    newline-padding: 3
+
+  "screaming_cat":
+    name: "<gradient:#FF9966:#FF5E62>Screaming Panic Cat</gradient>"
+    code: ":screaming_cat:"
+    unicode: ""
+    large-unicode: ""
+    category: "cats"
+    permission: "sticker.use"
+    icon-material: PAPER
+    custom-model-data: 1042
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Screaming Panic Cat</b></gradient>"
+      - "<gray>Code: </gray><aqua>:screaming_cat:</aqua> <dark_gray>|</dark_gray> <gray>Category: </gray><yellow>Cats</yellow>"
+      - "<yellow>⭐ Veba Sticker</yellow> <gray>(Click to Send)</gray>"
+    newline-padding: 3
+
+  "staring_dog":
+    name: "<gradient:#4E65FF:#92EFFD>Staring Dog</gradient>"
+    code: ":staring_dog:"
+    unicode: ""
+    large-unicode: ""
+    category: "dogs"
+    permission: "sticker.use"
+    icon-material: PAPER
+    custom-model-data: 1003
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>Staring Dog</b></gradient>"
+      - "<gray>Code: </gray><aqua>:staring_dog:</aqua> <dark_gray>|</dark_gray> <gray>Category: </gray><yellow>Dogs</yellow>"
+      - "<yellow>⭐ Veba Sticker</yellow> <gray>(Click to Send)</gray>"
+    newline-padding: 3
+
+  "biting_dog":
+    name: "<gradient:#4E65FF:#92EFFD>Biting Puppy</gradient>"
+    code: ":biting_dog:"
+    unicode: ""
+    large-unicode: ""
+    category: "dogs"
+    permission: "sticker.use"
+    icon-material: PAPER
+    custom-model-data: 1004
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>Biting Puppy</b></gradient>"
+      - "<gray>Code: </gray><aqua>:biting_dog:</aqua> <dark_gray>|</dark_gray> <gray>Category: </gray><yellow>Dogs</yellow>"
+      - "<yellow>⭐ Veba Sticker</yellow> <gray>(Click to Send)</gray>"
+    newline-padding: 3
+
+  "calling_dog":
+    name: "<gradient:#4E65FF:#92EFFD>Phone Call Dog</gradient>"
+    code: ":calling_dog:"
+    unicode: ""
+    large-unicode: ""
+    category: "dogs"
+    permission: "sticker.use"
+    icon-material: PAPER
+    custom-model-data: 1043
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>Phone Call Dog</b></gradient>"
+      - "<gray>Code: </gray><aqua>:calling_dog:</aqua> <dark_gray>|</dark_gray> <gray>Category: </gray><yellow>Dogs</yellow>"
+      - "<yellow>⭐ Veba Sticker</yellow> <gray>(Click to Send)</gray>"
+    newline-padding: 3
+
+  "halay_dog":
+    name: "<gradient:#4E65FF:#92EFFD>Party Dance Dog</gradient>"
+    code: ":halay_dog:"
+    unicode: ""
+    large-unicode: ""
+    category: "dogs"
+    permission: "sticker.use"
+    icon-material: PAPER
+    custom-model-data: 1044
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>Party Dance Dog</b></gradient>"
+      - "<gray>Code: </gray><aqua>:halay_dog:</aqua> <dark_gray>|</dark_gray> <gray>Category: </gray><yellow>Dogs</yellow>"
+      - "<yellow>⭐ Veba Sticker</yellow> <gray>(Click to Send)</gray>"
+    newline-padding: 3
+
+  "scared_dog":
+    name: "<gradient:#4E65FF:#92EFFD>Terrified Pup</gradient>"
+    code: ":scared_dog:"
+    unicode: ""
+    large-unicode: ""
+    category: "dogs"
+    permission: "sticker.use"
+    icon-material: PAPER
+    custom-model-data: 1045
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>Terrified Pup</b></gradient>"
+      - "<gray>Code: </gray><aqua>:scared_dog:</aqua> <dark_gray>|</dark_gray> <gray>Category: </gray><yellow>Dogs</yellow>"
+      - "<yellow>⭐ Veba Sticker</yellow> <gray>(Click to Send)</gray>"
+    newline-padding: 3
+
+  "maddening_dog":
+    name: "<gradient:#4E65FF:#92EFFD>Troll Smirk Dog</gradient>"
+    code: ":maddening_dog:"
+    unicode: ""
+    large-unicode: ""
+    category: "dogs"
+    permission: "sticker.use"
+    icon-material: PAPER
+    custom-model-data: 1046
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>Troll Smirk Dog</b></gradient>"
+      - "<gray>Code: </gray><aqua>:maddening_dog:</aqua> <dark_gray>|</dark_gray> <gray>Category: </gray><yellow>Dogs</yellow>"
+      - "<yellow>⭐ Veba Sticker</yellow> <gray>(Click to Send)</gray>"
+    newline-padding: 3
+
+  "angry_dog_1":
+    name: "<gradient:#4E65FF:#92EFFD>Growling Dog</gradient>"
+    code: ":angry_dog_1:"
+    unicode: ""
+    large-unicode: ""
+    category: "dogs"
+    permission: "sticker.use"
+    icon-material: PAPER
+    custom-model-data: 1047
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>Growling Dog</b></gradient>"
+      - "<gray>Code: </gray><aqua>:angry_dog_1:</aqua> <dark_gray>|</dark_gray> <gray>Category: </gray><yellow>Dogs</yellow>"
+      - "<yellow>⭐ Veba Sticker</yellow> <gray>(Click to Send)</gray>"
+    newline-padding: 3
+
+  "angry_dog_2":
+    name: "<gradient:#4E65FF:#92EFFD>Snarling Dog</gradient>"
+    code: ":angry_dog_2:"
+    unicode: ""
+    large-unicode: ""
+    category: "dogs"
+    permission: "sticker.use"
+    icon-material: PAPER
+    custom-model-data: 1048
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>Snarling Dog</b></gradient>"
+      - "<gray>Code: </gray><aqua>:angry_dog_2:</aqua> <dark_gray>|</dark_gray> <gray>Category: </gray><yellow>Dogs</yellow>"
+      - "<yellow>⭐ Veba Sticker</yellow> <gray>(Click to Send)</gray>"
+    newline-padding: 3
+
+  "blushing_dog":
+    name: "<gradient:#4E65FF:#92EFFD>Blushing Puppy</gradient>"
+    code: ":blushing_dog:"
+    unicode: ""
+    large-unicode: ""
+    category: "dogs"
+    permission: "sticker.use"
+    icon-material: PAPER
+    custom-model-data: 1049
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>Blushing Puppy</b></gradient>"
+      - "<gray>Code: </gray><aqua>:blushing_dog:</aqua> <dark_gray>|</dark_gray> <gray>Category: </gray><yellow>Dogs</yellow>"
+      - "<yellow>⭐ Veba Sticker</yellow> <gray>(Click to Send)</gray>"
+    newline-padding: 3
+
+  "sad_dog_1":
+    name: "<gradient:#4E65FF:#92EFFD>Sad Puppy Eyes</gradient>"
+    code: ":sad_dog_1:"
+    unicode: ""
+    large-unicode: ""
+    category: "dogs"
+    permission: "sticker.use"
+    icon-material: PAPER
+    custom-model-data: 1050
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>Sad Puppy Eyes</b></gradient>"
+      - "<gray>Code: </gray><aqua>:sad_dog_1:</aqua> <dark_gray>|</dark_gray> <gray>Category: </gray><yellow>Dogs</yellow>"
+      - "<yellow>⭐ Veba Sticker</yellow> <gray>(Click to Send)</gray>"
+    newline-padding: 3
+
+  "sad_dog_2":
+    name: "<gradient:#4E65FF:#92EFFD>Heartbroken Dog</gradient>"
+    code: ":sad_dog_2:"
+    unicode: ""
+    large-unicode: ""
+    category: "dogs"
+    permission: "sticker.use"
+    icon-material: PAPER
+    custom-model-data: 1051
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>Heartbroken Dog</b></gradient>"
+      - "<gray>Code: </gray><aqua>:sad_dog_2:</aqua> <dark_gray>|</dark_gray> <gray>Category: </gray><yellow>Dogs</yellow>"
+      - "<yellow>⭐ Veba Sticker</yellow> <gray>(Click to Send)</gray>"
+    newline-padding: 3
+
+  "surprised_dog_1":
+    name: "<gradient:#4E65FF:#92EFFD>Puzzled Dog</gradient>"
+    code: ":surprised_dog_1:"
+    unicode: ""
+    large-unicode: ""
+    category: "dogs"
+    permission: "sticker.use"
+    icon-material: PAPER
+    custom-model-data: 1052
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>Puzzled Dog</b></gradient>"
+      - "<gray>Code: </gray><aqua>:surprised_dog_1:</aqua> <dark_gray>|</dark_gray> <gray>Category: </gray><yellow>Dogs</yellow>"
+      - "<yellow>⭐ Veba Sticker</yellow> <gray>(Click to Send)</gray>"
+    newline-padding: 3
+
+  "surprised_dog_2":
+    name: "<gradient:#4E65FF:#92EFFD>Frozen Shock Dog</gradient>"
+    code: ":surprised_dog_2:"
+    unicode: ""
+    large-unicode: ""
+    category: "dogs"
+    permission: "sticker.use"
+    icon-material: PAPER
+    custom-model-data: 1053
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>Frozen Shock Dog</b></gradient>"
+      - "<gray>Code: </gray><aqua>:surprised_dog_2:</aqua> <dark_gray>|</dark_gray> <gray>Category: </gray><yellow>Dogs</yellow>"
+      - "<yellow>⭐ Veba Sticker</yellow> <gray>(Click to Send)</gray>"
+    newline-padding: 3
+
+  "surprised_dog_3":
+    name: "<gradient:#4E65FF:#92EFFD>Wide Eyed Pup</gradient>"
+    code: ":surprised_dog_3:"
+    unicode: ""
+    large-unicode: ""
+    category: "dogs"
+    permission: "sticker.use"
+    icon-material: PAPER
+    custom-model-data: 1054
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>Wide Eyed Pup</b></gradient>"
+      - "<gray>Code: </gray><aqua>:surprised_dog_3:</aqua> <dark_gray>|</dark_gray> <gray>Category: </gray><yellow>Dogs</yellow>"
+      - "<yellow>⭐ Veba Sticker</yellow> <gray>(Click to Send)</gray>"
+    newline-padding: 3
+
+  "surprised_dog_4":
+    name: "<gradient:#4E65FF:#92EFFD>Startled Dog</gradient>"
+    code: ":surprised_dog_4:"
+    unicode: ""
+    large-unicode: ""
+    category: "dogs"
+    permission: "sticker.use"
+    icon-material: PAPER
+    custom-model-data: 1055
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>Startled Dog</b></gradient>"
+      - "<gray>Code: </gray><aqua>:surprised_dog_4:</aqua> <dark_gray>|</dark_gray> <gray>Category: </gray><yellow>Dogs</yellow>"
+      - "<yellow>⭐ Veba Sticker</yellow> <gray>(Click to Send)</gray>"
+    newline-padding: 3
+
+  "surprised_dog_5":
+    name: "<gradient:#4E65FF:#92EFFD>Astonished Dog</gradient>"
+    code: ":surprised_dog_5:"
+    unicode: ""
+    large-unicode: ""
+    category: "dogs"
+    permission: "sticker.use"
+    icon-material: PAPER
+    custom-model-data: 1056
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>Astonished Dog</b></gradient>"
+      - "<gray>Code: </gray><aqua>:surprised_dog_5:</aqua> <dark_gray>|</dark_gray> <gray>Category: </gray><yellow>Dogs</yellow>"
+      - "<yellow>⭐ Veba Sticker</yellow> <gray>(Click to Send)</gray>"
+    newline-padding: 3
+
+  "surprised_dog_6":
+    name: "<gradient:#4E65FF:#92EFFD>Dazed Dog</gradient>"
+    code: ":surprised_dog_6:"
+    unicode: ""
+    large-unicode: ""
+    category: "dogs"
+    permission: "sticker.use"
+    icon-material: PAPER
+    custom-model-data: 1057
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>Dazed Dog</b></gradient>"
+      - "<gray>Code: </gray><aqua>:surprised_dog_6:</aqua> <dark_gray>|</dark_gray> <gray>Category: </gray><yellow>Dogs</yellow>"
+      - "<yellow>⭐ Veba Sticker</yellow> <gray>(Click to Send)</gray>"
+    newline-padding: 3
+
+  "enik":
+    name: "<gradient:#FF758C:#FF7EB3>Adorable Enik</gradient>"
+    code: ":enik:"
+    unicode: ""
+    large-unicode: ""
+    category: "enik_enike"
+    permission: "sticker.use"
+    icon-material: PAPER
+    custom-model-data: 1058
+    hover-text:
+      - "<gradient:#FF758C:#FF7EB3><b>Adorable Enik</b></gradient>"
+      - "<gray>Code: </gray><aqua>:enik:</aqua> <dark_gray>|</dark_gray> <gray>Category: </gray><yellow>Enik & Enike</yellow>"
+      - "<yellow>⭐ Veba Sticker</yellow> <gray>(Click to Send)</gray>"
+    newline-padding: 3
+
+  "enike":
+    name: "<gradient:#FF758C:#FF7EB3>Sweet Enike</gradient>"
+    code: ":enike:"
+    unicode: ""
+    large-unicode: ""
+    category: "enik_enike"
+    permission: "sticker.use"
+    icon-material: PAPER
+    custom-model-data: 1059
+    hover-text:
+      - "<gradient:#FF758C:#FF7EB3><b>Sweet Enike</b></gradient>"
+      - "<gray>Code: </gray><aqua>:enike:</aqua> <dark_gray>|</dark_gray> <gray>Category: </gray><yellow>Enik & Enike</yellow>"
+      - "<yellow>⭐ Veba Sticker</yellow> <gray>(Click to Send)</gray>"
+    newline-padding: 3
+
+  "enik_ve_enike":
+    name: "<gradient:#FF758C:#FF7EB3>Enik & Enike True Love</gradient>"
+    code: ":enik_ve_enike:"
+    unicode: ""
+    large-unicode: ""
+    category: "enik_enike"
+    permission: "sticker.use"
+    icon-material: PAPER
+    custom-model-data: 1060
+    hover-text:
+      - "<gradient:#FF758C:#FF7EB3><b>Enik & Enike True Love</b></gradient>"
+      - "<gray>Code: </gray><aqua>:enik_ve_enike:</aqua> <dark_gray>|</dark_gray> <gray>Category: </gray><yellow>Enik & Enike</yellow>"
+      - "<yellow>⭐ Veba Sticker</yellow> <gray>(Click to Send)</gray>"
+    newline-padding: 3
+
+  "enik_ve_enike_nisan":
+    name: "<gradient:#FF758C:#FF7EB3>Enik & Enike Engagement</gradient>"
+    code: ":enik_ve_enike_nisan:"
+    unicode: ""
+    large-unicode: ""
+    category: "enik_enike"
+    permission: "sticker.use"
+    icon-material: PAPER
+    custom-model-data: 1061
+    hover-text:
+      - "<gradient:#FF758C:#FF7EB3><b>Enik & Enike Engagement</b></gradient>"
+      - "<gray>Code: </gray><aqua>:enik_ve_enike_nisan:</aqua> <dark_gray>|</dark_gray> <gray>Category: </gray><yellow>Enik & Enike</yellow>"
+      - "<yellow>⭐ Veba Sticker</yellow> <gray>(Click to Send)</gray>"
+    newline-padding: 3
+
+  "enik_ve_enike_cocuk":
+    name: "<gradient:#FF758C:#FF7EB3>Enik & Enike Baby Joy</gradient>"
+    code: ":enik_ve_enike_cocuk:"
+    unicode: ""
+    large-unicode: ""
+    category: "enik_enike"
+    permission: "sticker.use"
+    icon-material: PAPER
+    custom-model-data: 1062
+    hover-text:
+      - "<gradient:#FF758C:#FF7EB3><b>Enik & Enike Baby Joy</b></gradient>"
+      - "<gray>Code: </gray><aqua>:enik_ve_enike_cocuk:</aqua> <dark_gray>|</dark_gray> <gray>Category: </gray><yellow>Enik & Enike</yellow>"
+      - "<yellow>⭐ Veba Sticker</yellow> <gray>(Click to Send)</gray>"
+    newline-padding: 3
+
+  "enik_ve_enike_cocuklar":
+    name: "<gradient:#FF758C:#FF7EB3>Enik & Enike Family</gradient>"
+    code: ":enik_ve_enike_cocuklar:"
+    unicode: ""
+    large-unicode: ""
+    category: "enik_enike"
+    permission: "sticker.use"
+    icon-material: PAPER
+    custom-model-data: 1063
+    hover-text:
+      - "<gradient:#FF758C:#FF7EB3><b>Enik & Enike Family</b></gradient>"
+      - "<gray>Code: </gray><aqua>:enik_ve_enike_cocuklar:</aqua> <dark_gray>|</dark_gray> <gray>Category: </gray><yellow>Enik & Enike</yellow>"
+      - "<yellow>⭐ Veba Sticker</yellow> <gray>(Click to Send)</gray>"
+    newline-padding: 3
+
+  "patrick":
+    name: "<gradient:#FAD961:#F76B1C>Patrick Star</gradient>"
+    code: ":patrick:"
+    unicode: ""
+    large-unicode: ""
+    category: "special_characters"
+    permission: "sticker.use"
+    icon-material: PAPER
+    custom-model-data: 1005
+    hover-text:
+      - "<gradient:#FAD961:#F76B1C><b>Patrick Star</b></gradient>"
+      - "<gray>Code: </gray><aqua>:patrick:</aqua> <dark_gray>|</dark_gray> <gray>Category: </gray><yellow>Special & Memes</yellow>"
+      - "<yellow>⭐ Veba Sticker</yellow> <gray>(Click to Send)</gray>"
+    newline-padding: 3
+
+  "flirty_bee":
+    name: "<gradient:#FAD961:#F76B1C>Flirty Honey Bee</gradient>"
+    code: ":flirty_bee:"
+    unicode: ""
+    large-unicode: ""
+    category: "special_characters"
+    permission: "sticker.use"
+    icon-material: PAPER
+    custom-model-data: 1006
+    hover-text:
+      - "<gradient:#FAD961:#F76B1C><b>Flirty Honey Bee</b></gradient>"
+      - "<gray>Code: </gray><aqua>:flirty_bee:</aqua> <dark_gray>|</dark_gray> <gray>Category: </gray><yellow>Special & Memes</yellow>"
+      - "<yellow>⭐ Veba Sticker</yellow> <gray>(Click to Send)</gray>"
+    newline-padding: 3
+
+  "lashed_bee":
+    name: "<gradient:#FAD961:#F76B1C>Glamorous Eyelash Bee</gradient>"
+    code: ":lashed_bee:"
+    unicode: ""
+    large-unicode: ""
+    category: "special_characters"
+    permission: "sticker.use"
+    icon-material: PAPER
+    custom-model-data: 1064
+    hover-text:
+      - "<gradient:#FAD961:#F76B1C><b>Glamorous Eyelash Bee</b></gradient>"
+      - "<gray>Code: </gray><aqua>:lashed_bee:</aqua> <dark_gray>|</dark_gray> <gray>Category: </gray><yellow>Special & Memes</yellow>"
+      - "<yellow>⭐ Veba Sticker</yellow> <gray>(Click to Send)</gray>"
+    newline-padding: 3
+
+  "aykut_fan":
+    name: "<gradient:#FAD961:#F76B1C>Aykut Spinning Fan Love</gradient>"
+    code: ":aykut_fan:"
+    unicode: ""
+    large-unicode: ""
+    category: "special_characters"
+    permission: "sticker.use"
+    icon-material: PAPER
+    custom-model-data: 1065
+    hover-text:
+      - "<gradient:#FAD961:#F76B1C><b>Aykut Spinning Fan Love</b></gradient>"
+      - "<gray>Code: </gray><aqua>:aykut_fan:</aqua> <dark_gray>|</dark_gray> <gray>Category: </gray><yellow>Special & Memes</yellow>"
+      - "<yellow>⭐ Veba Sticker</yellow> <gray>(Click to Send)</gray>"
+    newline-padding: 3
+
+  "hamster_myshyla":
+    name: "<gradient:#FAD961:#F76B1C>Chubby Hamster Myshyla</gradient>"
+    code: ":hamster_myshyla:"
+    unicode: ""
+    large-unicode: ""
+    category: "special_characters"
+    permission: "sticker.use"
+    icon-material: PAPER
+    custom-model-data: 1066
+    hover-text:
+      - "<gradient:#FAD961:#F76B1C><b>Chubby Hamster Myshyla</b></gradient>"
+      - "<gray>Code: </gray><aqua>:hamster_myshyla:</aqua> <dark_gray>|</dark_gray> <gray>Category: </gray><yellow>Special & Memes</yellow>"
+      - "<yellow>⭐ Veba Sticker</yellow> <gray>(Click to Send)</gray>"
+    newline-padding: 3
+
+  "theodore":
+    name: "<gradient:#FAD961:#F76B1C>Wise Theodore</gradient>"
+    code: ":theodore:"
+    unicode: ""
+    large-unicode: ""
+    category: "special_characters"
+    permission: "sticker.use"
+    icon-material: PAPER
+    custom-model-data: 1067
+    hover-text:
+      - "<gradient:#FAD961:#F76B1C><b>Wise Theodore</b></gradient>"
+      - "<gray>Code: </gray><aqua>:theodore:</aqua> <dark_gray>|</dark_gray> <gray>Category: </gray><yellow>Special & Memes</yellow>"
+      - "<yellow>⭐ Veba Sticker</yellow> <gray>(Click to Send)</gray>"
+    newline-padding: 3
+
+  "off_mood":
+    name: "<gradient:#FAD961:#F76B1C>Exhausted Sigh</gradient>"
+    code: ":off_mood:"
+    unicode: ""
+    large-unicode: ""
+    category: "special_characters"
+    permission: "sticker.use"
+    icon-material: PAPER
+    custom-model-data: 1068
+    hover-text:
+      - "<gradient:#FAD961:#F76B1C><b>Exhausted Sigh</b></gradient>"
+      - "<gray>Code: </gray><aqua>:off_mood:</aqua> <dark_gray>|</dark_gray> <gray>Category: </gray><yellow>Special & Memes</yellow>"
+      - "<yellow>⭐ Veba Sticker</yellow> <gray>(Click to Send)</gray>"
+    newline-padding: 3
+
+  "angry_rage":
+    name: "<gradient:#FAD961:#F76B1C>Full Rage Mode</gradient>"
+    code: ":angry_rage:"
+    unicode: ""
+    large-unicode: ""
+    category: "special_characters"
+    permission: "sticker.use"
+    icon-material: PAPER
+    custom-model-data: 1069
+    hover-text:
+      - "<gradient:#FAD961:#F76B1C><b>Full Rage Mode</b></gradient>"
+      - "<gray>Code: </gray><aqua>:angry_rage:</aqua> <dark_gray>|</dark_gray> <gray>Category: </gray><yellow>Special & Memes</yellow>"
+      - "<yellow>⭐ Veba Sticker</yellow> <gray>(Click to Send)</gray>"
+    newline-padding: 3
+
+  "blushing_1":
+    name: "<gradient:#FAD961:#F76B1C>Bashful Blush</gradient>"
+    code: ":blushing_1:"
+    unicode: ""
+    large-unicode: ""
+    category: "special_characters"
+    permission: "sticker.use"
+    icon-material: PAPER
+    custom-model-data: 1070
+    hover-text:
+      - "<gradient:#FAD961:#F76B1C><b>Bashful Blush</b></gradient>"
+      - "<gray>Code: </gray><aqua>:blushing_1:</aqua> <dark_gray>|</dark_gray> <gray>Category: </gray><yellow>Special & Memes</yellow>"
+      - "<yellow>⭐ Veba Sticker</yellow> <gray>(Click to Send)</gray>"
+    newline-padding: 3
+
+  "blushing_2":
+    name: "<gradient:#FAD961:#F76B1C>Coy Blush</gradient>"
+    code: ":blushing_2:"
+    unicode: ""
+    large-unicode: ""
+    category: "special_characters"
+    permission: "sticker.use"
+    icon-material: PAPER
+    custom-model-data: 1071
+    hover-text:
+      - "<gradient:#FAD961:#F76B1C><b>Coy Blush</b></gradient>"
+      - "<gray>Code: </gray><aqua>:blushing_2:</aqua> <dark_gray>|</dark_gray> <gray>Category: </gray><yellow>Special & Memes</yellow>"
+      - "<yellow>⭐ Veba Sticker</yellow> <gray>(Click to Send)</gray>"
+    newline-padding: 3
+
+  "inci_osurdu":
+    name: "<gradient:#FAD961:#F76B1C>Inci Classic Meme</gradient>"
+    code: ":inci_osurdu:"
+    unicode: ""
+    large-unicode: ""
+    category: "special_characters"
+    permission: "sticker.use"
+    icon-material: PAPER
+    custom-model-data: 1073
+    hover-text:
+      - "<gradient:#FAD961:#F76B1C><b>Inci Classic Meme</b></gradient>"
+      - "<gray>Code: </gray><aqua>:inci_osurdu:</aqua> <dark_gray>|</dark_gray> <gray>Category: </gray><yellow>Special & Memes</yellow>"
+      - "<yellow>⭐ Veba Sticker</yellow> <gray>(Click to Send)</gray>"
+    newline-padding: 3

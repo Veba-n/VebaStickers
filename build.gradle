@@ -1,0 +1,112 @@
+plugins {
+    id 'java'
+    id 'com.gradleup.shadow' version '9.0.0-beta13'
+}
+
+group = 'com.veba.sticker'
+version = '2.0.0'
+description = 'VebaStickers - Universal Minecraft Chat Sticker & Emoji Plugin (1.12.x - 1.21.x+)'
+
+java {
+    toolchain {
+        languageVersion = JavaLanguageVersion.of(17)
+    }
+}
+
+repositories {
+    mavenCentral()
+    maven {
+        name = "papermc"
+        url = uri("https://repo.papermc.io/repository/maven-public/")
+    }
+    maven {
+        name = "sonatype"
+        url = uri("https://oss.sonatype.org/content/groups/public/")
+    }
+    maven {
+        name = "opencollab"
+        url = uri("https://repo.opencollab.dev/main/")
+    }
+    maven {
+        name = "extendedclip"
+        url = uri("https://repo.extendedclip.com/content/repositories/placeholderapi/")
+    }
+    maven {
+        name = "jitpack"
+        url = uri("https://jitpack.io")
+    }
+}
+
+dependencies {
+    compileOnly 'io.papermc.paper:paper-api:1.20.4-R0.1-SNAPSHOT'
+    compileOnly 'net.luckperms:api:5.4'
+    compileOnly 'me.clip:placeholderapi:2.11.5'
+    compileOnly 'com.github.MilkBowl:VaultAPI:1.7'
+    compileOnly 'org.geysermc.floodgate:api:2.2.3-SNAPSHOT'
+    compileOnly 'org.geysermc.geyser:api:2.4.2-SNAPSHOT'
+    compileOnly 'org.geysermc.cumulus:cumulus:1.1.2'
+    
+    // bStats Metrics
+    implementation 'org.bstats:bstats-bukkit:3.2.1'
+    
+    // Annotations
+    compileOnly 'org.jetbrains:annotations:24.1.0'
+    
+    testImplementation platform('org.junit:junit-bom:5.10.2')
+    testImplementation 'org.junit.jupiter:junit-jupiter'
+    testImplementation 'io.papermc.paper:paper-api:1.20.4-R0.1-SNAPSHOT'
+    testImplementation 'net.luckperms:api:5.4'
+    testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+}
+
+processResources {
+    def props = [version: version]
+    inputs.properties props
+    filteringCharset = 'UTF-8'
+    filesMatching('plugin.yml') {
+        expand props
+    }
+}
+
+test {
+    useJUnitPlatform()
+}
+
+// Standard JAR — marked as plain so shadowJar is the primary distribution artifact without output collision
+jar {
+    archiveClassifier.set('plain')
+    manifest {
+        attributes(
+            'Implementation-Title': project.name,
+            'Implementation-Version': project.version,
+        )
+    }
+}
+
+// Shadow JAR — relocate bStats to avoid conflicts with other plugins
+shadowJar {
+    archiveClassifier.set('')
+    manifest {
+        attributes(
+            'Implementation-Title': project.name,
+            'Implementation-Version': project.version,
+        )
+    }
+    relocate 'org.bstats', 'com.veba.sticker.lib.bstats'
+    minimize {
+        exclude(dependency('org.bstats:.*'))
+    }
+}
+
+// Reproducible builds — deterministic output for Modrinth verification
+tasks.withType(AbstractArchiveTask).configureEach {
+    preserveFileTimestamps = false
+    reproducibleFileOrder = true
+}
+
+// Make 'build' task produce the shadow JAR
+build.dependsOn shadowJar

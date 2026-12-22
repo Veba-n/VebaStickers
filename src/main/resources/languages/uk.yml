@@ -1,0 +1,1030 @@
+# ================================================================
+#               VebaStickers - Український мовний пакет (uk.yml)
+# ================================================================
+# Підтримуються теги MiniMessage (<gradient>, <color>, <bold> тощо) та плейсхолдери.
+
+prefix: "<gradient:#FF5555:#FFAA00><b>[✦ VebaStickers ✦]</b></gradient> "
+
+# Повідомлення гравця та чату
+no-permission: "<red>У вас немає дозволу на виконання цієї команди або використання цієї функції!</red>"
+sticker-no-permission: "<red><b>[!]</b> Вам потрібен дозвіл <gold>{permission}</gold>, щоб надіслати <yellow>{sticker}</yellow>!</red>"
+cooldown-active: "<red><b>[!]</b> Будь ласка, зачекайте <yellow>{time}</yellow> сек. перед надсиланням наступного наліпки.</red>"
+max-limit-reached: "<red><b>[!]</b> Ви можете надіслати не більше <yellow>{max}</yellow> наліпок в одному повідомленні!</red>"
+sticker-sent: "<green>Наліпку надіслано: <white>{sticker}</white></green>"
+sticker-not-found: "<red>Наліпку не знайдено: <yellow>{name}</yellow></red>"
+category-not-found: "<red>Категорію не знайдено: <yellow>{category}</yellow></red>"
+toggle-enabled: "<green>Звукові та візуальні ефекти наліпок <b>УВІМКНЕНО</b>.</green>"
+toggle-disabled: "<yellow>Звукові та візуальні ефекти наліпок <b>ВИМКНЕНО</b>.</yellow>"
+language-changed: "<green>Вашу мову змінено на <white>{lang}</white>!</green>"
+player-lang-set: "<green>Ваші мовні налаштування оновлено на <white>{lang}</white>!</green>"
+player-not-found: "<red>Гравця не знайдено!</red>"
+only-players: "<red>Ця команда доступна лише для гравців у грі!</red>"
+banned-message: "<red>Ваш доступ до наліпок призупинено!</red> <gray>(Причина: {reason} | Залишилось: {time})</gray>"
+ban-time-minutes: "{minutes} хв."
+ban-time-permanent: "Назавжди"
+ban-time-expired: "Закінчився"
+ban-default-reason: "Неналежне використання"
+
+# Ресурс-пак
+pack-download-sent: "<gold>⏳ Запит на завантаження ресурс-паку наліпок надіслано.</gold>"
+pack-manual-info: " <gray>Якщо вікно завантаження не з'явилося на екрані:</gray>\n <gray>▶</gray> <aqua><click:open_url:'{url}'><b>[🌐 Завантажити вручну (.zip)]</b></click></aqua> <gray>та помістіть у папку <i>.minecraft/resourcepacks</i>.</gray>"
+pack-bedrock-synced: "<green>✔ Пак наліпок для Bedrock/телефонів активний через Geyser! Введіть <gold><b>/sticker</b></gold>, щоб відкрити меню.</green>"
+pack-bedrock-declined: "<yellow>⚠ Текстур-пак пропущено. Наліпки відображатимуться як текст :код:. Використовуйте <gold>/sticker pack</gold> у будь-який час для активації HD-текстур.</yellow>"
+pack-loading-actionbar: "<gold>⏳ Завантаження ресурс-паку наліпок Veba...</gold>"
+pack-loaded-success: "<green>✔ Ресурс-пак наліпок успішно завантажено! Введіть <b>/sticker</b> для відкриття меню.</green>"
+pack-declined-warning: "<yellow>⚠ Ви відхилили ресурс-пак. Ви можете завантажити його будь-коли командою </yellow><gold><click:run_command:'/sticker pack'><b>[📥 /sticker pack]</b></click></gold><yellow>.</yellow>"
+pack-failed-error: "<red>❌ Не вдалося автоматично завантажити ресурс-пак.</red>\n <gray>▶</gray> <gold><click:run_command:'/sticker pack'><b>[🔄 Спробувати знову]</b></click></gold> <gray>|</gray> <aqua><click:open_url:'{url}'><b>[🌐 Завантажити вручну (.zip)]</b></click></aqua>"
+pack-fallback-badge-hover: "<gold><b>{name}</b></gold><newline><gray>Щоб бачити наліпку в HD, завантажте пак:</gray><newline><yellow>▶ <b>/sticker pack</b></yellow>"
+pack-choice-full-success: "<green>✔ Обрано режим <b>Full HD та сучасний інтерфейс</b>! Завантаження ресурс-пака...</green>"
+pack-choice-stickers-success: "<green>✔ Обрано режим <b>Тільки наліпки</b>! Завантаження ресурс-пака...</green>"
+pack-prompt-gui-title: "<gradient:#FF5555:#FFAA00><b>✦ Налаштування VebaStickers ✦</b></gradient>"
+pack-prompt-full-title: "<gradient:#00FF87:#60EFFF><b>✦ Full HD + Сучасний GUI ✦</b></gradient> <yellow>★</yellow>"
+pack-prompt-stickers-title: "<gradient:#FFD700:#FFA500><b>✦ Тільки наліпки (Класичний GUI) ✦</b></gradient>"
+pack-prompt-skip-title: "<gradient:#FF416C:#FF4B2B><b>✖ Пропустити завантаження (Текстовий режим)</b></gradient>"
+pack-prompt-remember-title: "<gold><b>Запам'ятати мій вибір</b></gold>"
+pack-prompt-full-lore:
+  - "<dark_gray>──────────────────────────────</dark_gray>"
+  - "<gray>Завантажте повний набір HD-якості:</gray>"
+  - "<white>• HD анімовані наліпки та емодзі в чаті</white>"
+  - "<white>• Сучасні неонові меню та рамки вікон</white>"
+  - "<white>• Чіткі значки та унікальні відзнаки</white>"
+  - ""
+  - "<green>✔ Розмір: ~7 МБ | Завантажується один раз і кешується!</green>"
+  - "<dark_gray>──────────────────────────────</dark_gray>"
+  - "<gold><b>▶ Натисніть для завантаження повного пакета (Рекомендовано)</b></gold>"
+pack-prompt-stickers-lore:
+  - "<dark_gray>──────────────────────────────</dark_gray>"
+  - "<gray>Завантажте тільки наліпки:</gray>"
+  - "<white>• HD анімовані наліпки в чаті</white>"
+  - "<white>• Зберігає класичні скрині Minecraft</white>"
+  - ""
+  - "<green>✔ Розмір: ~7 МБ | Завантажується один раз і кешується!</green>"
+  - "<dark_gray>──────────────────────────────</dark_gray>"
+  - "<yellow><b>▶ Натисніть для завантаження тільки наліпок</b></yellow>"
+pack-prompt-skip-lore:
+  - "<dark_gray>──────────────────────────────</dark_gray>"
+  - "<gray>Не завантажувати текстур-пак.</gray>"
+  - "<white>• Наліпки відображаються як текст :pepe: у чаті</white>"
+  - "<white>• Без затримок та зайвого навантаження</white>"
+  - ""
+  - "<gray>Ви завжди можете завантажити пак командою </gray><yellow>/s pack</yellow>"
+  - "<dark_gray>──────────────────────────────</dark_gray>"
+  - "<red><b>▶ Натисніть, щоб пропустити / Текстовий режим</b></red>"
+
+# Режими меню та гарячі клавіші
+menu-mode-set: "<green>Режим відображення меню встановлено на: <yellow>{mode}</yellow></green>"
+menu-mode-mobile-notice: "<yellow>Сенсорна форма доступна лише для Bedrock гравців. Відкриття меню скрині...</yellow>"
+quick-access-item-name: "<gradient:#FF5555:#FFAA00><b>✦ Меню наліпок ✦</b></gradient>"
+quick-access-item-lore:
+  - "<gray>Натисніть ПКМ або торкніться екрана з цим предметом,</gray>"
+  - "<gray>щоб миттєво відкрити меню наліпок!</gray>"
+  - ""
+  - "<yellow>▶ Клік / Тап: Відкрити меню</yellow>"
+
+# Інтерактивний пошук
+search-header: "<dark_gray>========================================</dark_gray>"
+search-title: "       <gradient:#FF8C00:#FFD700><b>✦ ПОШУК НАЛІПОК ✦</b></gradient>"
+search-prompt: "<yellow>Введіть назву або код наліпки в чат:</yellow>"
+search-examples: "<gray>Приклади: <white>pepe</white>, <white>cat</white>, <white>dog</white>, <white>heart</white></gray>"
+search-cancel-button: "<dark_gray>• </dark_gray><click:run_command:'/sticker cancelsearch'><hover:show_text:'<gray>Скасувати пошук і повернутися в меню.</gray>'><red><b>[❌ Скасувати пошук]</b></red></hover></click>"
+search-canceled: "<gray>Пошук наліпок скасовано.</gray>"
+search-no-results: "<red>За запитом '<yellow>{query}</yellow>' наліпок не знайдено.</red>"
+search-results-found: "<green>🔍 За запитом '<yellow>{query}</yellow>' знайдено <white>{count}</white> наліпок!</green>"
+
+# Довідка команд
+help-header: "<gold><b>Команди наліпок:</b></gold>"
+help-cmd-main: "<yellow>/{label}</yellow> <gray>- Відкрити меню наліпок (або двічі натисніть F з порожніми руками!).</gray>"
+help-cmd-book: "<yellow>/{label} book</yellow> <gray>- Відкрити інтерактивну книгу-каталог.</gray>"
+help-cmd-mode: "<yellow>/{label} mode</yellow> <gray>- Змінити режим меню (Скриня / Вітрина).</gray>"
+help-cmd-lang: "<yellow>/{label} lang <код></yellow> <gray>- Змінити мову.</gray>"
+help-cmd-search: "<yellow>/{label} search <слово></yellow> <gray>- Пошук наліпок.</gray>"
+help-cmd-fav: "<yellow>/{label} fav</yellow> <gray>- Відкрити улюблені наліпки.</gray>"
+help-cmd-recent: "<yellow>/{label} recent</yellow> <gray>- Нещодавно надіслані наліпки.</gray>"
+help-cmd-send: "<yellow>/{label} send <id></yellow> <gray>- Надіслати наліпку прямо в чат.</gray>"
+help-cmd-pack: "<yellow>/{label} pack</yellow> <gray>- Завантажити ресурс-пак наліпок.</gray>"
+help-cmd-toggle: "<yellow>/{label} toggle</yellow> <gray>- Увімкнути/вимкнути звуки наліпок.</gray>"
+
+# Команди адміністратора та панель
+admin-help-header: "<gold><b>Команди адміністратора:</b></gold>"
+admin-only-players-gui: "<red>Панель управління доступна лише гравцям у грі!</red>"
+admin-reload-success: "<green>Конфігурації, наліпки та мовні пакети VebaStickers перезавантажено!</green>"
+admin-give-success: "<green>Гравцю <yellow>{player}</yellow> надано право на наліпку <gold>{sticker}</gold>!</green>"
+admin-take-success: "<yellow>У гравця <yellow>{player}</yellow> забрано право на наліпку <gold>{sticker}</gold>!</yellow>"
+admin-lang-set: "<green>Основну мову сервера встановлено на <white>{lang}</white>!</green>"
+admin-lang-invalid: "<red>Невірний код мови! Доступні: <yellow>{langs}</yellow></red>"
+admin-import-started: "<aqua>Почато асинхронне завантаження та розпакування з <white>{source}</white>...</aqua>"
+admin-import-success: "<green>Успішно імпортовано <white>{count}</white> наліпок у категорію <gold>{category}</gold> за {time}мс! Ресурс-пак оновлено.</green>"
+admin-import-failed: "<red>Не вдалося імпортувати пак: <white>{error}</white></red>"
+admin-import-dryrun-success: "<aqua>[Попередній перегляд]</aqua> <green>Аналіз <yellow>{source}</yellow> завершено: <white>{stickers}</white> наліпок, <white>{emojis}</white> емодзі, <gray>{skipped}</gray> пропущено, <red>{missing}</red> без текстур ({time}ms).</green>"
+admin-import-migration-success: "<green>Імпортовано <white>{count}</white> елементів (<gold>{stickers}</gold> наліпок, <aqua>{emojis}</aqua> емодзі) з <yellow>{source}</yellow> до <gold>{category}</gold> за {time}ms! Резервна копія: <white>{backup}</white></green>"
+admin-import-rollback-started: "<yellow>Відкат знімка імпорту <white>{backup}</white>...</yellow>"
+admin-import-rollback-success: "<green>Імпорт <white>{backup}</white> успішно скасовано та паки синхронізовано за {time}ms!</green>"
+admin-import-rollback-failed: "<red>Помилка відкату імпорту: <white>{error}</white></red>"
+admin-import-no-sources: "<yellow>Не виявлено паків ItemsAdder, Oraxen, Nexo або локальних архівів.</yellow>"
+admin-ban-success: "<green>Гравця <yellow>{player}</yellow> заблоковано в наліпках на <gold>{duration}</gold> хвилин.</green>"
+admin-unban-success: "<green>Блокування наліпок гравця <yellow>{player}</yellow> знято.</green>"
+admin-sync-success: "<green>Динамічний ресурс-пак перезавантажено, SHA-1 оновлено!</green>"
+admin-pack-granted: "<green>Гравцю <yellow>{player}</yellow> надано права на пак <gold>{pack}</gold>!</green>"
+admin-pack-unlocked-notify: "<gold>Вітаємо! Пак наліпок <b>{pack}</b> розблоковано! ⭐</gold>"
+admin-pack-revoked: "<yellow>У гравця <white>{player}</white> забрано права на пак <gold>{pack}</gold>.</yellow>"
+admin-add-processing: "<yellow>Обробка HD зображення ({res}x{res}) та збірка ресурс-паку...</yellow>"
+admin-add-success: "<green><b>Успішно!</b> Наліпку <yellow>{id}</yellow> додано з HD профілем ({profile}), ресурс-пак оновлено!</green>"
+admin-remove-processing: "<yellow>Видалення наліпки <white>{id}</white> та оновлення ресурс-паку...</yellow>"
+admin-remove-success: "<green><b>Успішно!</b> Наліпку <yellow>{id}</yellow> видалено, пак перезібрано.</green>"
+admin-remove-failed: "<red>Помилка при видаленні наліпки або наліпку не знайдено.</red>"
+admin-sendpack-target: "<green>Запит на завантаження ресурс-паку надіслано гравцю <yellow>{player}</yellow>.</green>"
+admin-sendpack-all: "<green>Запити на завантаження надіслано всім <yellow>{count}</yellow> гравцям онлайн.</green>"
+admin-test-preview: "<green>Тестовий перегляд: {name}</green>"
+admin-test-item-added: "<aqua>Предмет моделі наліпки додано до вашого інвентарю.</aqua>"
+admin-stats-header: "<gradient:#FF8C00:#FFD700><b>✦ Найпопулярніші наліпки ✦</b></gradient>"
+admin-stats-empty: "<gray>Статистика використання поки що порожня.</gray>"
+admin-info-header: "<gradient:#9900EF:#4300FF><b>═════════ ДЕТАЛІ НАЛІПКИ ═════════</b></gradient>"
+admin-info-footer: "<gradient:#9900EF:#4300FF><b>══════════════════════════════════</b></gradient>"
+admin-list-header: "<gold><b>Встановлені наліпки ({count}):</b></gold>"
+
+# GUI компоненти та навігація
+gui:
+  title: "<gradient:#FF5555:#FFAA00><b>✦ Каталог наліпок Veba ✦</b></gradient>"
+  previous-page: "<yellow><b>◀ Попередня</b></yellow>"
+  next-page: "<yellow><b>Наступна ▶</b></yellow>"
+  page-info: "<gold><b>Сторінка {current} / {total}</b></gold>"
+  page-info-lore: "<gray>Всього {count} наліпок</gray>"
+  close: "<red><b>Закрити</b></red>"
+  close-lore: "<gray>Натисніть, щоб вийти з меню.</gray>"
+  view-gallery: "<gold><b>🖼️ Вигляд: Галерея (28)</b></gold>"
+  view-gallery-lore:
+    - "<gray>Поточний режим: <aqua>Компактна галерея</aqua></gray>"
+    - "<yellow>▶ Натисніть для переходу в 3x3 Мега-Вітрину!</yellow>"
+  view-mega: "<gold><b>✨ Вигляд: 3x3 Мега-Вітрина</b></gold>"
+  view-mega-lore:
+    - "<gray>Поточний режим: <yellow>Велика вітрина</yellow></gray>"
+    - "<yellow>▶ Натисніть для переходу в Компактну галерею!</yellow>"
+  sound-enabled: "<green><b>🔊 Звуки наліпок: УВІМК</b></green>"
+  sound-disabled: "<red><b>🔇 Звуки наліпок: ВИМК</b></red>"
+  sound-lore: "<gray>Натисніть для перемикання звуків.</gray>"
+  search-button: "<light_purple><b>🔍 Пошук наліпок</b></light_purple>"
+  search-lore:
+    - "<gray>Пошук за назвою або кодом.</gray>"
+    - "<yellow>▶ Натисніть і напишіть у чат!</yellow>"
+  search-active: "<gradient:#FF8C00:#FFD700><b>🔍 Результат: \"{query}\"</b></gradient>"
+  search-active-lore:
+    - "<gray>Скинути фільтр і</gray>"
+    - "<gray>показати всі наліпки</gray>"
+    - "<yellow>▶ Натисніть для скидання</yellow>"
+
+  # Вкладки категорій
+  tab-all-title: "Каталог"
+  tab-favorites-title: "Улюблені ⭐"
+  tab-recents-title: "Недавні ⏱"
+  category-unlocked-status: "<gray>Статус: <white>{unlocked}/{total} Розблоковано</white></gray>"
+  lang-current: "<gray>Поточна мова: <yellow>{name} [{code}]</yellow></gray>"
+  lang-change-prompt: "<yellow>▶ Натисніть для зміни мови</yellow>"
+  switch-emojis: "<gradient:#FFE000:#799F0C><b>✦ Каталог емодзі ➔</b></gradient>"
+  switch-emojis-lore:
+    - "<gray>Перегляд компактних емодзі</gray>"
+    - "<gray>для чату та реакцій.</gray>"
+    - "<yellow>▶ Перейти до емодзі!</yellow>"
+  quick-guide: "<gold><b>📖 Швидка довідка</b></gold>"
+  quick-guide-lore:
+    - "<gray>Натисніть для посібника в чаті.</gray>"
+    - "<yellow>▶ Інтерактивна допомога</yellow>"
+
+  tab-all: "<gradient:#FF5555:#FFAA00><b>✦ Всі наліпки ✦</b></gradient>"
+  tab-all-lore: "<gray>Переглянути всю колекцію наліпок.</gray>"
+  tab-favorites: "<yellow><b>⭐ Улюблені</b></yellow>"
+  tab-favorites-lore: "<gray>Ваші відмічені наліпки.</gray>"
+  tab-recents: "<aqua><b>🕒 Нещодавні</b></aqua>"
+  tab-recents-lore: "<gray>Нещодавно надіслані вами наліпки.</gray>"
+  tab-selected: "<green>✔ Вибрана вкладка</green>"
+  tab-select-action: "<yellow>▶ Натисніть, щоб вибрати</yellow>"
+
+  # Елементи наліпок та блокування
+  locked-title: "<red>🔒 Заблокована наліпка</red>"
+  locked-status: "<red>🔒 Заблоковано (Потрібно {permission})</red>"
+  unlocked-status: "<green>✔ Розблоковано</green>"
+  left-click-send: "<green>▶ ЛКМ: Надіслати в чат</green>"
+  shift-left-click-send: "<aqua>▶ Shift + ЛКМ: Надіслати (Залишити відкритим)</aqua>"
+  right-click-fav-add: "<gold>▶ ПКМ: Додати до улюблених</gold>"
+  right-click-fav-remove: "<gold>▶ ПКМ: Видалити з улюблених</gold>"
+  favorited-badge: "<yellow>⭐ Збережено в улюблених</yellow>"
+  usage-count: "<gray>Використань: <white>{count}</white></gray>"
+  chat-code: "<gray>Код у чаті: <aqua>{code}</aqua></gray>"
+  category-name: "<gray>Категорія: <yellow>{category}</yellow></gray>"
+  shop-price: "<gold>🛒 Ціна: <yellow>{price}</yellow></gold>"
+  shop-buy-prompt: "<green>▶ Натисніть, щоб купити</green>"
+
+# Панель адміністратора GUI
+admin-gui:
+  title: "<gradient:#FF5555:#FFAA00><b>✦ Панель управління VebaStickers ✦</b></gradient>"
+  status-title: "<gradient:#4E65FF:#92EFFD><b>⚡ Стан та діагностика системи</b></gradient>"
+  status-lore:
+    - "<dark_gray>────────────────────</dark_gray>"
+    - "<gray>Поточна мова: <white>{lang}</white></gray>"
+    - "<gray>Всього наліпок: <gold>{stickers}</gold></gray>"
+    - "<gray>Всього категорій: <gold>{categories}</gold></gray>"
+    - "<gray>HTTP Сервер: <white>{http}</white></gray>"
+    - "<gray>SHA-1 Хеш: <yellow>{sha1}</yellow></gray>"
+    - "<gray>Розмір паку: <aqua>{size} КБ</aqua></gray>"
+    - "<dark_gray>────────────────────</dark_gray>"
+  rebuild-title: "<green><b>🔄 Перезібрати та синхронізувати пак</b></green>"
+  rebuild-lore:
+    - "<gray>Оновлює Java-текстури, 3x3 моделі,</gray>"
+    - "<gray>Bedrock .mcpack та SHA-1.</gray>"
+    - "<yellow>▶ Натисніть для запуску синхронізації</yellow>"
+  reload-title: "<gold><b>⚙ Перезавантажити конфігурацію</b></gold>"
+  reload-lore:
+    - "<gray>Перезавантажує config.yml, stickers.yml та мови.</gray>"
+    - "<yellow>▶ Натисніть для перезавантаження</yellow>"
+  lang-title: "<light_purple><b>🌐 Вибір мови сервера</b></light_purple>"
+  lang-lore:
+    - "<gray>Поточна: <white>{current}</white></gray>"
+    - "<yellow>▶ Натисніть для зміни мови сервера</yellow>"
+  stats-title: "<yellow><b>📊 Статистика використання</b></yellow>"
+  stats-lore:
+    - "<gray>Переглянути найпопулярніші наліпки.</gray>"
+    - "<yellow>▶ Натисніть для перегляду рейтингу</yellow>"
+  moderation-title: "<red><b>🔨 Модерація та список заблокованих</b></red>"
+  moderation-lore:
+    - "<gray>Перегляд та зняття обмежень гравців.</gray>"
+    - "<yellow>▶ Натисніть для списку заблокованих</yellow>"
+
+# Sticker Info Card & Favorites
+info-card-header: "<dark_gray>───────────────────────────────</dark_gray>"
+info-card-title: "<gold><b>✦ {name} ✦</b></gold>"
+info-card-line1: "<gray>Код: </gray><aqua>{code}</aqua> <dark_gray>|</dark_gray> <gray>Категорія: </gray><yellow>{category}</yellow>"
+info-card-line2: "<gray>Використано: </gray><white>{usages}</white> <dark_gray>|</dark_gray> <gray>Статус: </gray>{status}"
+info-card-send: "<green><click:run_command:'{code}'><b>[▶ Натисніть для надсилання в чат]</b></click></green>"
+fav-added: "<green>Наліпку додано до улюблених: <white>{name}</white></green>"
+fav-removed: "<yellow>Наліпку вилучено з улюблених: <white>{name}</white></yellow>"
+menu-mode-mega-label: "Режим Мега-вітрини 3x3"
+menu-mode-grid-label: "Режим Компактної галереї (28 слотів)"
+help-cmd-info: "<yellow>/{label} info <наліпка></yellow> <gray>- Деталі наліпки та інтерактивний перегляд.</gray>"
+lang-list-header: "<gold><b>Доступні мови (16):</b></gold> <yellow>{langs}</yellow>"
+lang-list-current: "<gray>Ваша поточна мова: <white>{current}</white>. Використовуйте <yellow>/{label} lang <code></yellow> для зміни.</gray>"
+
+# Interactive Usage Guide
+guide:
+  header: "<dark_gray>========================================</dark_gray>"
+  title: "       <gradient:#FF8C00:#FFD700><b>✦ ДОВІДНИК З НАЛІПОК ✦</b></gradient>"
+  step1-title: "<gold>1. Як надіслати?</gold>"
+  step1-line1: "   <gray>• Натисніть <green>ЛКМ</green> на наліпку в меню <yellow>/sticker</yellow>.</gray>"
+  step1-line2: "   <gray>• Або введіть <white>:код:</white> безпосередньо в чат (наприклад, <white>:pepe_kek:</white>).</gray>"
+  step2-title: "<gold>2. Система улюблених ⭐</gold>"
+  step2-line1: "   <gray>• Натисніть <yellow>ПКМ</yellow> на наліпку, щоб додати або вилучити з улюблених.</gray>"
+  step3-title: "<gold>3. Заблоковані наліпки 🔒</gold>"
+  step3-line1: "   <gray>• Деякі наліпки вимагають VIP-ранг або спеціальні дозволи.</gray>"
+  step4-title: "<gold>4. Звуки та налаштування 🔊</gold>"
+  step4-line1: "   <gray>• Використовуйте <yellow>/sticker toggle</yellow> для вмикання/вимикання звуку.</gray>"
+
+# WhatsApp Flippable Book Catalog
+book:
+  title: " Наліпки WhatsApp\n"
+  catalog: "<dark_gray>Мобільний каталог наліпок</dark_gray>"
+  packs: "<gold><b>Набори:</b></gold>"
+  open-pack: "» Відкрити набір: "
+  recents: "Недавні"
+  view-recents: "» Нещодавно надіслані наліпки"
+  nav-hint: "<dark_gray>Натискайте на вкладки для навігації!</dark_gray>"
+  main-index: "Головний каталог"
+  chat-code: "Код чату: "
+  pack: "Набір: "
+  send-hint: "👉 Натисніть: Надіслати в чат"
+  locked-hint: "У вас немає дозволу на цю наліпку!"
+  empty-recents: "<dark_gray>Ви ще не використовували наліпки.</dark_gray>"
+  empty-recents-sub: "<gray>Оберіть наліпку в каталозі, щоб надіслати її!</gray>"
+
+# Bedrock / Mobile Touch UI
+bedrock:
+  pack-prompt:
+    title: "§6✦ Veba Stickers - Набір ✦"
+    content: "§7Виявлено мобільний пристрій або Bedrock!\n\n§fБажаєте увімкнути HD ресурс-пак з наліпками та емодзі для чіткого чату?\n\n{status}"
+    status-remembered: "§a✔ Вибір: Запам'ятовано (більше не запитувати)"
+    status-ask-everytime: "§e⚠ Вибір: Запитувати при кожному вході"
+    btn-download: "§a✦ Завантажити / Увімкнути Набір (Рекомендовано)\n§8Активувати HD наліпки та емодзі в чаті"
+    btn-skip: "§c✖ Пропустити Набір (Текстовий режим)\n§8Залишити текстовий режим :код:, заощадити трафік"
+    btn-remember-active: "§e⚙ Запам'ятати вибір: [АКТИВНО]\n§8Торкніться, щоб запитувати при кожному вході"
+    btn-remember-inactive: "§7⚙ Запам'ятати вибір: [НЕАКТИВНО]\n§8Торкніться, щоб зберегти вибір назавжди"
+    btn-close: "§8✖ Закрити / Пізніше"
+  welcome:
+    title: "§6✦ Veba Stickers ✦"
+    content: "§7Набір наліпок Bedrock успішно завантажено!\n\n§7Тепер ви бачите HD наліпки, емодзі та анімації у чаті.\n§eБажаєте відкрити колекцію наліпок зараз?"
+    open: "§a✦ Відкрити Меню Наліпок\n§8Дослідити наліпки зараз"
+    close: "§c✖ Закрити / Продовжити Гру\n§8Введіть /sticker у будь-який час"
+  main:
+    title: "§6✦ Veba Stickers ✦"
+    content: "§7Сенсорне меню наліпок для мобільних пристроїв.\n§eОберіть дію:"
+    all-stickers: "§6✦ Всі Наліпки\n§8Повна колекція"
+    favorites: "§e★ Обране\n§8[{count} Наліпок]"
+    recents: "§b⏱ Нещодавні\n§8Швидкий доступ"
+    search: "§d🔍 Пошук Наліпок\n§8За назвою або кодом"
+    sound-on: "§a[УВІМК] Звуки Наліпок\n§8Торкніться для вимкнення"
+    sound-off: "§c[ВИМК] Звуки Наліпок\n§8Торкніться для ввімкнення"
+    unlocked-format: "[{unlocked}/{total} Розблоковано]"
+  list:
+    content: "§7Торкніться наліпки для перегляду деталей або надсилання у чат:"
+    empty: "§cУ цьому розділі наліпок не знайдено."
+    back: "§c<< Назад до Головного Меню\n§8Назад"
+  detail:
+    header: "§8---------------------------------"
+    sticker: "  §7Наліпка: §f{name}"
+    code: "  §7Чат-код: §e{code}"
+    pack: "  §7Набір: §f{category}"
+    status: "  §7Статус: {status}"
+    favorite: "  §7Обране: {fav}"
+    usages: "  §7Використань: §a{usages}"
+    unlocked: "§aРозблоковано"
+    locked: "§cЗаблоковано (Потрібен VIP)"
+    in-fav: "§e★ В Обраному"
+    not-fav: "§7Не в Обраному"
+    prompt: "§eОберіть дію:"
+    send: "§a▶ Надіслати в Чат\n§8{code}"
+    send-touch: "§a✦ Надіслати в Чат\n§8Торкніться для швидкого надсилання"
+    locked-touch: "§c🔒 Заблоковано (Немає прав)\n§8Ви не можете використовувати цю наліпку"
+    fav-add: "§e★ Додати в Обране\n§8Зберегти для швидкого доступу"
+    fav-remove: "§c✖ Вилучити з Обраного\n§8Прибрати зі списку"
+    back: "§c<< Назад до Списку\n§8Назад"
+    close: "§7◀ Назад / Закрити\n§8Закрити меню"
+    modal-title: "§6✦ {name} ✦"
+  search:
+    title: "§6✦ Пошук Наліпок ✦"
+    label: "§7Введіть назву наліпки або код:"
+    placeholder: "напр. pepe, cat, dog"
+
+# Discord Integration & Webhooks
+discord-join-message: "🟢 **{player}** приєднався(-лася) до сервера!"
+discord-quit-message: "🔴 **{player}** залишив(-ла) сервер."
+discord-death-message: "☠️ {message}"
+discord-advancement-message: "🏆 **{player}** здобув(-ла) досягнення: **[{title}]**"
+discord-bot-name: "Сповіщення Сервера"
+discord-sticker-embed-title: "✦ Наліпка: {name} ✦"
+discord-test-success: "<green>✔ Тест вебхука Discord успішний! (HTTP {code}, {time}ms)</green>"
+discord-test-failed: "<red>✖ Помилка тесту вебхука Discord! (HTTP {code}, {time}ms) - Перевірте URL.</red>"
+discord-settings-title: "<gradient:#5865F2:#57F287><b>✦ Налаштування Вебхука Discord ✦</b></gradient>"
+discord-toggle-updated: "<green><b>✔ Налаштування Discord оновлено:</b> <yellow>{feature}</yellow> тепер {status}!</green>"
+discord-url-updated: "<green><b>✔ URL вебхука Discord успішно оновлено!</b></green>"
+discord-events-url-updated: "<green><b>✔ URL вебхука подій Discord успішно оновлено!</b></green>"
+discord-mode-updated: "<green><b>✔ Режим пересилання в Discord встановлено на: <yellow>{mode}</yellow></b></green>"
+discord-avatar-updated: "<green><b>✔ Провайдер аватарів Discord встановлено на: <yellow>{provider}</yellow></b></green>"
+discord-status-header: "<gradient:#5865F2:#57F287><b>═════════ СТАТУС ВЕБХУКА DISCORD ═════════</b></gradient>"
+discord-status-footer: "<gradient:#5865F2:#57F287><b>═══════════════════════════════════════════</b></gradient>"
+discord-role-ping-blocked: "<red><b>[!]</b> Згадування ролей у Discord заблоковано для безпеки.</red>"
+discord-user-ping-blocked: "<red><b>[!]</b> Згадування користувачів у Discord заблоковано для безпеки.</red>"
+discord-rate-limited: "<yellow><b>[!]</b> Ви занадто швидко надсилаєте повідомлення в Discord. Надіслано лише у грі.</yellow>"
+
+# Admin Setup & Maintenance
+admin-only-players-command: "<red>Цю команду можуть виконувати лише гравці!</red>"
+admin-welcome-prompt: "<gradient:#FF5555:#FFAA00><b>✦ Майстер Налаштування VebaStickers ✦</b></gradient> <gray>Ласкаво просимо! Натисніть </gray><gold><click:run_command:'/vsa setup'><b>[⚙ Панель Налаштування]</b></click></gold> <gray>або </gray><yellow><click:run_command:'/vsa welcome'><b>[📖 Книга Налаштування]</b></click></yellow> <gray>для перегляду параметрів.</gray>"
+admin-setup-completed: "<green><b>✔ Майстер налаштування успішно завершено!</b> Ласкаво просимо до VebaStickers.</green>"
+admin-purge-defaults-success: "<green><b>✔ Стандартні наліпки та емодзі очищено!</b> Резервні копії збережено.</green>"
+admin-restore-defaults-success: "<green><b>✔ Стандартні наліпки та 60+ емодзі успішно відновлено!</b></green>"
+
+# Categories
+categories:
+  smileys:
+    name: "<gradient:#FFE000:#799F0C><b>Смайлики та Обличчя</b></gradient>"
+    description: "<gray>Класичні емоції та вирази обличчя</gray>"
+  essentials:
+    name: "<gradient:#FF416C:#FF4B2B><b>Основне та Реакції</b></gradient>"
+    description: "<gray>Вогонь, серця, черепи та іконки реакцій</gray>"
+  minecraft:
+    name: "<gradient:#56CCF2:#2F80ED><b>Minecraft та RPG</b></gradient>"
+    description: "<gray>Діаманти, мечі, щити та ігрові значки</gray>"
+  memes:
+    name: "<gradient:#11998E:#38EF7D><b>Меми та Ігри</b></gradient>"
+    description: "<gray>Pepe, GigaChad, CatVibe та вірусні меми</gray>"
+  ranks:
+    name: "<gradient:#F7971E:#FFD200><b>Ранги та Відзнаки</b></gradient>"
+    description: "<gray>VIP, Адмін, Корона та значки гравців</gray>"
+  symbols:
+    name: "<gradient:#A18CD1:#FBC2EB><b>Символи та Стрілки</b></gradient>"
+    description: "<gray>Стрілки, зірки, музика та декоративні знаки</gray>"
+  cats:
+    name: "<gradient:#FF9966:#FF5E62><b>✦ Котики ✦</b></gradient>"
+    description: "<gray>Милі та кумедні наліпки з котиками</gray>"
+  dogs:
+    name: "<gradient:#4E65FF:#92EFFD><b>✦ Собачки ✦</b></gradient>"
+    description: "<gray>Веселі та грайливі наліпки з собачками</gray>"
+  enik_enike:
+    name: "<gradient:#FF758C:#FF7EB3><b>✦ Енік та Еніке ✦</b></gradient>"
+    description: "<gray>Чарівні пригоди Еніка та Еніке</gray>"
+  special_characters:
+    name: "<gradient:#FAD961:#F76B1C><b>✦ Особливе та Персонажі ✦</b></gradient>"
+    description: "<gray>Анімовані та культові наліпки персонажів</gray>"
+
+# Chat Emojis (72 items)
+emojis:
+  smile:
+    name: "<yellow>Усмішка</yellow>"
+  grin:
+    name: "<yellow>Широка усмішка</yellow>"
+  laugh:
+    name: "<yellow>Сміх</yellow>"
+  joy:
+    name: "<yellow>Сльози радості</yellow>"
+  sob:
+    name: "<aqua>Гіркий плач</aqua>"
+  thinking:
+    name: "<yellow>Роздуми</yellow>"
+  clown:
+    name: "<red>Клоун</red>"
+  cool:
+    name: "<gold>Круті окуляри</gold>"
+  sunglasses:
+    name: "<gold>Сонцезахисні окуляри</gold>"
+  angry:
+    name: "<red>Зле обличчя</red>"
+  wink:
+    name: "<yellow>Підморгування</yellow>"
+  pleading:
+    name: "<yellow>Благальні очі</yellow>"
+  flushed:
+    name: "<gold>Збентежене обличчя</gold>"
+  sleepy:
+    name: "<blue>Сонне обличчя</blue>"
+  screaming:
+    name: "<aqua>Крик</aqua>"
+  partying:
+    name: "<gradient:#FF416C:#8A2387>Святкове обличчя</gradient>"
+  fire:
+    name: "<gold>Вогонь</gold>"
+  heart:
+    name: "<red>Червоне серце</red>"
+  broken_heart:
+    name: "<dark_red>Розбите серце</dark_red>"
+  sparkles:
+    name: "<yellow>Іскри</yellow>"
+  "100":
+    name: "<red>Сто балів</red>"
+  skull:
+    name: "<gray>Череп</gray>"
+  check:
+    name: "<green>Галочка</green>"
+  cross:
+    name: "<red>Хрестик</red>"
+  star:
+    name: "<yellow>Золота зірка</yellow>"
+  warning:
+    name: "<gold>Знак попередження</gold>"
+  eyes:
+    name: "<white>Очі</white>"
+  thumbsup:
+    name: "<yellow>Палець догори</yellow>"
+  thumbsdown:
+    name: "<yellow>Палець донизу</yellow>"
+  clap:
+    name: "<yellow>Оплески</yellow>"
+  pray:
+    name: "<gold>Молитва</gold>"
+  rocket:
+    name: "<red>Ракета</red>"
+  diamond:
+    name: "<aqua>Діамант</aqua>"
+  emerald:
+    name: "<green>Смарагд</green>"
+  netherite:
+    name: "<dark_gray>Незеритовий зливок</dark_gray>"
+  gold:
+    name: "<gold>Золотий зливок</gold>"
+  sword:
+    name: "<white>Діамантовий меч</white>"
+  pickaxe:
+    name: "<aqua>Діамантове кайло</aqua>"
+  bow:
+    name: "<gold>Лук і стріли</gold>"
+  shield:
+    name: "<yellow>Бойовий щит</yellow>"
+  totem:
+    name: "<yellow>Тотем безсмертя</yellow>"
+  golden_apple:
+    name: "<gold>Золоте яблуко</gold>"
+  creeper:
+    name: "<green>Обличчя кріпера</green>"
+  heart_pixel:
+    name: "<red>Піксельне серце</red>"
+  half_heart:
+    name: "<dark_red>Половина серця</dark_red>"
+  xp_bottle:
+    name: "<green>Пляшечка досвіду</green>"
+  ender_pearl:
+    name: "<dark_aqua>Ендер-перлина</dark_aqua>"
+  pepe_kek:
+    name: "<green>Пепе Кек</green>"
+  pepe_sad:
+    name: "<blue>Сумний Пепе</blue>"
+  pepe_clap:
+    name: "<green>Аплодуючий Пепе</green>"
+  gigachad:
+    name: "<gray>Гігачад</gray>"
+  cat_vibe:
+    name: "<yellow>Вайбовий кіт</yellow>"
+  doge:
+    name: "<gold>Доге Вау</gold>"
+  popcat:
+    name: "<white>Поп-Кіт</white>"
+  rip:
+    name: "<dark_gray>Спочивай з миром</dark_gray>"
+  gg:
+    name: "<gold>Гарна гра (GG)</gold>"
+  f:
+    name: "<red>Натисніть F</red>"
+  ez:
+    name: "<green>Легко (EZ)</green>"
+  sus:
+    name: "<red>Підозріло (SUS)</red>"
+  crown:
+    name: "<gold>Королівська корона</gold>"
+  vip:
+    name: "<green>Значок VIP</green>"
+  mod:
+    name: "<blue>Щит модератора</blue>"
+  admin:
+    name: "<red>Адміністратор</red>"
+  coin:
+    name: "<gold>Золота монета</gold>"
+  trophy:
+    name: "<yellow>Кубок чемпіона</yellow>"
+  verified:
+    name: "<aqua>Знак верифікації</aqua>"
+  arrow_right:
+    name: "<yellow>Стрілка праворуч</yellow>"
+  arrow_left:
+    name: "<yellow>Стрілка ліворуч</yellow>"
+  arrow_up:
+    name: "<yellow>Стрілка вгору</yellow>"
+  lightning:
+    name: "<gold>Блискавка</gold>"
+  music:
+    name: "<light_purple>Музична нота</light_purple>"
+  bell:
+    name: "<yellow>Дзвіночок сповіщень</yellow>"
+
+# Sticker Display Names (71 items)
+stickers:
+  happy_cat:
+    name: "<gradient:#FF9966:#FF5E62>Щасливий котик</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Щасливий котик</b></gradient>"
+      - "<gray>Код: </gray><aqua>:happy_cat:</aqua> <dark_gray>|</dark_gray> <gray>Категорія: </gray><yellow>Котики</yellow>"
+      - "<yellow>⭐ Veba Наліпка</yellow> <gray>(Натисніть для відправки)</gray>"
+  happy_cat_2:
+    name: "<gradient:#FF9966:#FF5E62>Усміхнений котик</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Усміхнений котик</b></gradient>"
+      - "<gray>Код: </gray><aqua>:happy_cat_2:</aqua> <dark_gray>|</dark_gray> <gray>Категорія: </gray><yellow>Котики</yellow>"
+      - "<yellow>⭐ Veba Наліпка</yellow> <gray>(Натисніть для відправки)</gray>"
+  happy_cat_3:
+    name: "<gradient:#FF9966:#FF5E62>Радісний котик</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Радісний котик</b></gradient>"
+      - "<gray>Код: </gray><aqua>:happy_cat_3:</aqua> <dark_gray>|</dark_gray> <gray>Категорія: </gray><yellow>Котики</yellow>"
+      - "<yellow>⭐ Veba Наліпка</yellow> <gray>(Натисніть для відправки)</gray>"
+  happy_cat_4:
+    name: "<gradient:#FF9966:#FF5E62>Релаксуючий котик</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Релаксуючий котик</b></gradient>"
+      - "<gray>Код: </gray><aqua>:happy_cat_4:</aqua> <dark_gray>|</dark_gray> <gray>Категорія: </gray><yellow>Котики</yellow>"
+      - "<yellow>⭐ Veba Наліпка</yellow> <gray>(Натисніть для відправки)</gray>"
+  angry_cat:
+    name: "<gradient:#FF9966:#FF5E62>Сердитий котик</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Сердитий котик</b></gradient>"
+      - "<gray>Код: </gray><aqua>:angry_cat:</aqua> <dark_gray>|</dark_gray> <gray>Категорія: </gray><yellow>Котики</yellow>"
+      - "<yellow>⭐ Veba Наліпка</yellow> <gray>(Натисніть для відправки)</gray>"
+  angry_cat_2:
+    name: "<gradient:#FF9966:#FF5E62>Шиплячий котик</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Шиплячий котик</b></gradient>"
+      - "<gray>Код: </gray><aqua>:angry_cat_2:</aqua> <dark_gray>|</dark_gray> <gray>Категорія: </gray><yellow>Котики</yellow>"
+      - "<yellow>⭐ Veba Наліпка</yellow> <gray>(Натисніть для відправки)</gray>"
+  angry_cat_3:
+    name: "<gradient:#FF9966:#FF5E62>Розлючений котик</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Розлючений котик</b></gradient>"
+      - "<gray>Код: </gray><aqua>:angry_cat_3:</aqua> <dark_gray>|</dark_gray> <gray>Категорія: </gray><yellow>Котики</yellow>"
+      - "<yellow>⭐ Veba Наліпка</yellow> <gray>(Натисніть для відправки)</gray>"
+  angry_cat_4:
+    name: "<gradient:#FF9966:#FF5E62>Дряпучий котик</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Дряпучий котик</b></gradient>"
+      - "<gray>Код: </gray><aqua>:angry_cat_4:</aqua> <dark_gray>|</dark_gray> <gray>Категорія: </gray><yellow>Котики</yellow>"
+      - "<yellow>⭐ Veba Наліпка</yellow> <gray>(Натисніть для відправки)</gray>"
+  crying_cat_1:
+    name: "<gradient:#FF9966:#FF5E62>Плакуче кошеня</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Плакуче кошеня</b></gradient>"
+      - "<gray>Код: </gray><aqua>:crying_cat_1:</aqua> <dark_gray>|</dark_gray> <gray>Категорія: </gray><yellow>Котики</yellow>"
+      - "<yellow>⭐ Veba Наліпка</yellow> <gray>(Натисніть для відправки)</gray>"
+  crying_cat_2:
+    name: "<gradient:#FF9966:#FF5E62>Схлипуючий котик</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Схлипуючий котик</b></gradient>"
+      - "<gray>Код: </gray><aqua>:crying_cat_2:</aqua> <dark_gray>|</dark_gray> <gray>Категорія: </gray><yellow>Котики</yellow>"
+      - "<yellow>⭐ Veba Наліпка</yellow> <gray>(Натисніть для відправки)</gray>"
+  crying_cat_3:
+    name: "<gradient:#FF9966:#FF5E62>Сльозливий котик</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Сльозливий котик</b></gradient>"
+      - "<gray>Код: </gray><aqua>:crying_cat_3:</aqua> <dark_gray>|</dark_gray> <gray>Категорія: </gray><yellow>Котики</yellow>"
+      - "<yellow>⭐ Veba Наліпка</yellow> <gray>(Натисніть для відправки)</gray>"
+  love_cat_1:
+    name: "<gradient:#FF9966:#FF5E62>Котик із серденьками</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Котик із серденьками</b></gradient>"
+      - "<gray>Код: </gray><aqua>:love_cat_1:</aqua> <dark_gray>|</dark_gray> <gray>Категорія: </gray><yellow>Котики</yellow>"
+      - "<yellow>⭐ Veba Наліпка</yellow> <gray>(Натисніть для відправки)</gray>"
+  love_cat_2:
+    name: "<gradient:#FF9966:#FF5E62>Закоханий котик</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Закоханий котик</b></gradient>"
+      - "<gray>Код: </gray><aqua>:love_cat_2:</aqua> <dark_gray>|</dark_gray> <gray>Категорія: </gray><yellow>Котики</yellow>"
+      - "<yellow>⭐ Veba Наліпка</yellow> <gray>(Натисніть для відправки)</gray>"
+  love_cat_3:
+    name: "<gradient:#FF9966:#FF5E62>Обіймаючий котик</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Обіймаючий котик</b></gradient>"
+      - "<gray>Код: </gray><aqua>:love_cat_3:</aqua> <dark_gray>|</dark_gray> <gray>Категорія: </gray><yellow>Котики</yellow>"
+      - "<yellow>⭐ Veba Наліпка</yellow> <gray>(Натисніть для відправки)</gray>"
+  love_cat_4:
+    name: "<gradient:#FF9966:#FF5E62>Котик із цілунком</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Котик із цілунком</b></gradient>"
+      - "<gray>Код: </gray><aqua>:love_cat_4:</aqua> <dark_gray>|</dark_gray> <gray>Категорія: </gray><yellow>Котики</yellow>"
+      - "<yellow>⭐ Veba Наліпка</yellow> <gray>(Натисніть для відправки)</gray>"
+  love_cat_5:
+    name: "<gradient:#FF9966:#FF5E62>Романтичний котик</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Романтичний котик</b></gradient>"
+      - "<gray>Код: </gray><aqua>:love_cat_5:</aqua> <dark_gray>|</dark_gray> <gray>Категорія: </gray><yellow>Котики</yellow>"
+      - "<yellow>⭐ Veba Наліпка</yellow> <gray>(Натисніть для відправки)</gray>"
+  sad_cat_1:
+    name: "<gradient:#FF9966:#FF5E62>Спустошений котик</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Спустошений котик</b></gradient>"
+      - "<gray>Код: </gray><aqua>:sad_cat_1:</aqua> <dark_gray>|</dark_gray> <gray>Категорія: </gray><yellow>Котики</yellow>"
+      - "<yellow>⭐ Veba Наліпка</yellow> <gray>(Натисніть для відправки)</gray>"
+  sad_cat_2:
+    name: "<gradient:#FF9966:#FF5E62>Зажурений котик</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Зажурений котик</b></gradient>"
+      - "<gray>Код: </gray><aqua>:sad_cat_2:</aqua> <dark_gray>|</dark_gray> <gray>Категорія: </gray><yellow>Котики</yellow>"
+      - "<yellow>⭐ Veba Наліпка</yellow> <gray>(Натисніть для відправки)</gray>"
+  sad_cat_3:
+    name: "<gradient:#FF9966:#FF5E62>Самотній котик</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Самотній котик</b></gradient>"
+      - "<gray>Код: </gray><aqua>:sad_cat_3:</aqua> <dark_gray>|</dark_gray> <gray>Категорія: </gray><yellow>Котики</yellow>"
+      - "<yellow>⭐ Veba Наліпка</yellow> <gray>(Натисніть для відправки)</gray>"
+  sad_cat_4:
+    name: "<gradient:#FF9966:#FF5E62>Меланхолійний котик</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Меланхолійний котик</b></gradient>"
+      - "<gray>Код: </gray><aqua>:sad_cat_4:</aqua> <dark_gray>|</dark_gray> <gray>Категорія: </gray><yellow>Котики</yellow>"
+      - "<yellow>⭐ Veba Наліпка</yellow> <gray>(Натисніть для відправки)</gray>"
+  sad_cat_5:
+    name: "<gradient:#FF9966:#FF5E62>Похмурий котик</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Похмурий котик</b></gradient>"
+      - "<gray>Код: </gray><aqua>:sad_cat_5:</aqua> <dark_gray>|</dark_gray> <gray>Категорія: </gray><yellow>Котики</yellow>"
+      - "<yellow>⭐ Veba Наліпка</yellow> <gray>(Натисніть для відправки)</gray>"
+  sad_cat_6:
+    name: "<gradient:#FF9966:#FF5E62>Котик з вологими очима</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Котик з вологими очима</b></gradient>"
+      - "<gray>Код: </gray><aqua>:sad_cat_6:</aqua> <dark_gray>|</dark_gray> <gray>Категорія: </gray><yellow>Котики</yellow>"
+      - "<yellow>⭐ Veba Наліпка</yellow> <gray>(Натисніть для відправки)</gray>"
+  surprised_cat_1:
+    name: "<gradient:#FF9966:#FF5E62>Шокований котик</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Шокований котик</b></gradient>"
+      - "<gray>Код: </gray><aqua>:surprised_cat_1:</aqua> <dark_gray>|</dark_gray> <gray>Категорія: </gray><yellow>Котики</yellow>"
+      - "<yellow>⭐ Veba Наліпка</yellow> <gray>(Натисніть для відправки)</gray>"
+  surprised_cat_2:
+    name: "<gradient:#FF9966:#FF5E62>Вирячкуватий котик</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Вирячкуватий котик</b></gradient>"
+      - "<gray>Код: </gray><aqua>:surprised_cat_2:</aqua> <dark_gray>|</dark_gray> <gray>Категорія: </gray><yellow>Котики</yellow>"
+      - "<yellow>⭐ Veba Наліпка</yellow> <gray>(Натисніть для відправки)</gray>"
+  surprised_cat_3:
+    name: "<gradient:#FF9966:#FF5E62>Онімілий котик</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Онімілий котик</b></gradient>"
+      - "<gray>Код: </gray><aqua>:surprised_cat_3:</aqua> <dark_gray>|</dark_gray> <gray>Категорія: </gray><yellow>Котики</yellow>"
+      - "<yellow>⭐ Veba Наліпка</yellow> <gray>(Натисніть для відправки)</gray>"
+  surprised_cat_4:
+    name: "<gradient:#FF9966:#FF5E62>Приголомшений котик</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Приголомшений котик</b></gradient>"
+      - "<gray>Код: </gray><aqua>:surprised_cat_4:</aqua> <dark_gray>|</dark_gray> <gray>Категорія: </gray><yellow>Котики</yellow>"
+      - "<yellow>⭐ Veba Наліпка</yellow> <gray>(Натисніть для відправки)</gray>"
+  blushing_cat_1:
+    name: "<gradient:#FF9966:#FF5E62>Сором’язливе кошеня</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Сором’язливе кошеня</b></gradient>"
+      - "<gray>Код: </gray><aqua>:blushing_cat_1:</aqua> <dark_gray>|</dark_gray> <gray>Категорія: </gray><yellow>Котики</yellow>"
+      - "<yellow>⭐ Veba Наліпка</yellow> <gray>(Натисніть для відправки)</gray>"
+  blushing_cat_2:
+    name: "<gradient:#FF9966:#FF5E62>Збентежений котик</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Збентежений котик</b></gradient>"
+      - "<gray>Код: </gray><aqua>:blushing_cat_2:</aqua> <dark_gray>|</dark_gray> <gray>Категорія: </gray><yellow>Котики</yellow>"
+      - "<yellow>⭐ Veba Наліпка</yellow> <gray>(Натисніть для відправки)</gray>"
+  bouquet_cat:
+    name: "<gradient:#FF9966:#FF5E62>Котик із букетом</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Котик із букетом</b></gradient>"
+      - "<gray>Код: </gray><aqua>:bouquet_cat:</aqua> <dark_gray>|</dark_gray> <gray>Категорія: </gray><yellow>Котики</yellow>"
+      - "<yellow>⭐ Veba Наліпка</yellow> <gray>(Натисніть для відправки)</gray>"
+  peeking_cat:
+    name: "<gradient:#FF9966:#FF5E62>Котик, що визирає</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Котик, що визирає</b></gradient>"
+      - "<gray>Код: </gray><aqua>:peeking_cat:</aqua> <dark_gray>|</dark_gray> <gray>Категорія: </gray><yellow>Котики</yellow>"
+      - "<yellow>⭐ Veba Наліпка</yellow> <gray>(Натисніть для відправки)</gray>"
+  diplomat_cat:
+    name: "<gradient:#FF9966:#FF5E62>Кіт-дипломат</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Кіт-дипломат</b></gradient>"
+      - "<gray>Код: </gray><aqua>:diplomat_cat:</aqua> <dark_gray>|</dark_gray> <gray>Категорія: </gray><yellow>Котики</yellow>"
+      - "<yellow>⭐ Veba Наліпка</yellow> <gray>(Натисніть для відправки)</gray>"
+  thinking_cat:
+    name: "<gradient:#FF9966:#FF5E62>Кіт-філософ</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Кіт-філософ</b></gradient>"
+      - "<gray>Код: </gray><aqua>:thinking_cat:</aqua> <dark_gray>|</dark_gray> <gray>Категорія: </gray><yellow>Котики</yellow>"
+      - "<yellow>⭐ Veba Наліпка</yellow> <gray>(Натисніть для відправки)</gray>"
+  red_cat:
+    name: "<gradient:#FF9966:#FF5E62>Вогняно-рудий кіт</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Вогняно-рудий кіт</b></gradient>"
+      - "<gray>Код: </gray><aqua>:red_cat:</aqua> <dark_gray>|</dark_gray> <gray>Категорія: </gray><yellow>Котики</yellow>"
+      - "<yellow>⭐ Veba Наліпка</yellow> <gray>(Натисніть для відправки)</gray>"
+  glance_cat:
+    name: "<gradient:#FF9966:#FF5E62>Котик з косим поглядом</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Котик з косим поглядом</b></gradient>"
+      - "<gray>Код: </gray><aqua>:glance_cat:</aqua> <dark_gray>|</dark_gray> <gray>Категорія: </gray><yellow>Котики</yellow>"
+      - "<yellow>⭐ Veba Наліпка</yellow> <gray>(Натисніть для відправки)</gray>"
+  waking_cat:
+    name: "<gradient:#FF9966:#FF5E62>Заспаний котик</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Заспаний котик</b></gradient>"
+      - "<gray>Код: </gray><aqua>:waking_cat:</aqua> <dark_gray>|</dark_gray> <gray>Категорія: </gray><yellow>Котики</yellow>"
+      - "<yellow>⭐ Veba Наліпка</yellow> <gray>(Натисніть для відправки)</gray>"
+  xs_cat:
+    name: "<gradient:#FF9966:#FF5E62>Кишенькове кошеня</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Кишенькове кошеня</b></gradient>"
+      - "<gray>Код: </gray><aqua>:xs_cat:</aqua> <dark_gray>|</dark_gray> <gray>Категорія: </gray><yellow>Котики</yellow>"
+      - "<yellow>⭐ Veba Наліпка</yellow> <gray>(Натисніть для відправки)</gray>"
+  screaming_cat:
+    name: "<gradient:#FF9966:#FF5E62>Кричущий у паніці котик</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Кричущий у паніці котик</b></gradient>"
+      - "<gray>Код: </gray><aqua>:screaming_cat:</aqua> <dark_gray>|</dark_gray> <gray>Категорія: </gray><yellow>Котики</yellow>"
+      - "<yellow>⭐ Veba Наліпка</yellow> <gray>(Натисніть для відправки)</gray>"
+  staring_dog:
+    name: "<gradient:#4E65FF:#92EFFD>Пильний пес</gradient>"
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>Пильний пес</b></gradient>"
+      - "<gray>Код: </gray><aqua>:staring_dog:</aqua> <dark_gray>|</dark_gray> <gray>Категорія: </gray><yellow>Собачки</yellow>"
+      - "<yellow>⭐ Veba Наліпка</yellow> <gray>(Натисніть для відправки)</gray>"
+  biting_dog:
+    name: "<gradient:#4E65FF:#92EFFD>Кусючий щеня</gradient>"
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>Кусючий щеня</b></gradient>"
+      - "<gray>Код: </gray><aqua>:biting_dog:</aqua> <dark_gray>|</dark_gray> <gray>Категорія: </gray><yellow>Собачки</yellow>"
+      - "<yellow>⭐ Veba Наліпка</yellow> <gray>(Натисніть для відправки)</gray>"
+  calling_dog:
+    name: "<gradient:#4E65FF:#92EFFD>Пес біля телефону</gradient>"
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>Пес біля телефону</b></gradient>"
+      - "<gray>Код: </gray><aqua>:calling_dog:</aqua> <dark_gray>|</dark_gray> <gray>Категорія: </gray><yellow>Собачки</yellow>"
+      - "<yellow>⭐ Veba Наліпка</yellow> <gray>(Натисніть для відправки)</gray>"
+  halay_dog:
+    name: "<gradient:#4E65FF:#92EFFD>Танцюючий пес</gradient>"
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>Танцюючий пес</b></gradient>"
+      - "<gray>Код: </gray><aqua>:halay_dog:</aqua> <dark_gray>|</dark_gray> <gray>Категорія: </gray><yellow>Собачки</yellow>"
+      - "<yellow>⭐ Veba Наліпка</yellow> <gray>(Натисніть для відправки)</gray>"
+  scared_dog:
+    name: "<gradient:#4E65FF:#92EFFD>Налякане щеня</gradient>"
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>Налякане щеня</b></gradient>"
+      - "<gray>Код: </gray><aqua>:scared_dog:</aqua> <dark_gray>|</dark_gray> <gray>Категорія: </gray><yellow>Собачки</yellow>"
+      - "<yellow>⭐ Veba Наліпка</yellow> <gray>(Натисніть для відправки)</gray>"
+  maddening_dog:
+    name: "<gradient:#4E65FF:#92EFFD>Пес-троль</gradient>"
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>Пес-троль</b></gradient>"
+      - "<gray>Код: </gray><aqua>:maddening_dog:</aqua> <dark_gray>|</dark_gray> <gray>Категорія: </gray><yellow>Собачки</yellow>"
+      - "<yellow>⭐ Veba Наліпка</yellow> <gray>(Натисніть для відправки)</gray>"
+  angry_dog_1:
+    name: "<gradient:#4E65FF:#92EFFD>Ринчащий пес</gradient>"
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>Ринчащий пес</b></gradient>"
+      - "<gray>Код: </gray><aqua>:angry_dog_1:</aqua> <dark_gray>|</dark_gray> <gray>Категорія: </gray><yellow>Собачки</yellow>"
+      - "<yellow>⭐ Veba Наліпка</yellow> <gray>(Натисніть для відправки)</gray>"
+  angry_dog_2:
+    name: "<gradient:#4E65FF:#92EFFD>Оскалений пес</gradient>"
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>Оскалений пес</b></gradient>"
+      - "<gray>Код: </gray><aqua>:angry_dog_2:</aqua> <dark_gray>|</dark_gray> <gray>Категорія: </gray><yellow>Собачки</yellow>"
+      - "<yellow>⭐ Veba Наліпка</yellow> <gray>(Натисніть для відправки)</gray>"
+  blushing_dog:
+    name: "<gradient:#4E65FF:#92EFFD>Збентежене щеня</gradient>"
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>Збентежене щеня</b></gradient>"
+      - "<gray>Код: </gray><aqua>:blushing_dog:</aqua> <dark_gray>|</dark_gray> <gray>Категорія: </gray><yellow>Собачки</yellow>"
+      - "<yellow>⭐ Veba Наліпка</yellow> <gray>(Натисніть для відправки)</gray>"
+  sad_dog_1:
+    name: "<gradient:#4E65FF:#92EFFD>Сумне щеня</gradient>"
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>Сумне щеня</b></gradient>"
+      - "<gray>Код: </gray><aqua>:sad_dog_1:</aqua> <dark_gray>|</dark_gray> <gray>Категорія: </gray><yellow>Собачки</yellow>"
+      - "<yellow>⭐ Veba Наліпка</yellow> <gray>(Натисніть для відправки)</gray>"
+  sad_dog_2:
+    name: "<gradient:#4E65FF:#92EFFD>Пес із розбитим серцем</gradient>"
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>Пес із розбитим серцем</b></gradient>"
+      - "<gray>Код: </gray><aqua>:sad_dog_2:</aqua> <dark_gray>|</dark_gray> <gray>Категорія: </gray><yellow>Собачки</yellow>"
+      - "<yellow>⭐ Veba Наліпка</yellow> <gray>(Натисніть для відправки)</gray>"
+  surprised_dog_1:
+    name: "<gradient:#4E65FF:#92EFFD>Спасителений пес</gradient>"
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>Спасителений пес</b></gradient>"
+      - "<gray>Код: </gray><aqua>:surprised_dog_1:</aqua> <dark_gray>|</dark_gray> <gray>Категорія: </gray><yellow>Собачки</yellow>"
+      - "<yellow>⭐ Veba Наліпка</yellow> <gray>(Натисніть для відправки)</gray>"
+  surprised_dog_2:
+    name: "<gradient:#4E65FF:#92EFFD>Заціпенілий пес</gradient>"
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>Заціпенілий пес</b></gradient>"
+      - "<gray>Код: </gray><aqua>:surprised_dog_2:</aqua> <dark_gray>|</dark_gray> <gray>Категорія: </gray><yellow>Собачки</yellow>"
+      - "<yellow>⭐ Veba Наліпка</yellow> <gray>(Натисніть для відправки)</gray>"
+  surprised_dog_3:
+    name: "<gradient:#4E65FF:#92EFFD>Широкооке щеня</gradient>"
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>Широкооке щеня</b></gradient>"
+      - "<gray>Код: </gray><aqua>:surprised_dog_3:</aqua> <dark_gray>|</dark_gray> <gray>Категорія: </gray><yellow>Собачки</yellow>"
+      - "<yellow>⭐ Veba Наліпка</yellow> <gray>(Натисніть для відправки)</gray>"
+  surprised_dog_4:
+    name: "<gradient:#4E65FF:#92EFFD>Зляканий пес</gradient>"
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>Зляканий пес</b></gradient>"
+      - "<gray>Код: </gray><aqua>:surprised_dog_4:</aqua> <dark_gray>|</dark_gray> <gray>Категорія: </gray><yellow>Собачки</yellow>"
+      - "<yellow>⭐ Veba Наліпка</yellow> <gray>(Натисніть для відправки)</gray>"
+  surprised_dog_5:
+    name: "<gradient:#4E65FF:#92EFFD>Здивований пес</gradient>"
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>Здивований пес</b></gradient>"
+      - "<gray>Код: </gray><aqua>:surprised_dog_5:</aqua> <dark_gray>|</dark_gray> <gray>Категорія: </gray><yellow>Собачки</yellow>"
+      - "<yellow>⭐ Veba Наліпка</yellow> <gray>(Натисніть для відправки)</gray>"
+  surprised_dog_6:
+    name: "<gradient:#4E65FF:#92EFFD>Очманілий пес</gradient>"
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>Очманілий пес</b></gradient>"
+      - "<gray>Код: </gray><aqua>:surprised_dog_6:</aqua> <dark_gray>|</dark_gray> <gray>Категорія: </gray><yellow>Собачки</yellow>"
+      - "<yellow>⭐ Veba Наліпка</yellow> <gray>(Натисніть для відправки)</gray>"
+  enik:
+    name: "<gradient:#FF758C:#FF7EB3>Милий Енік</gradient>"
+    hover-text:
+      - "<gradient:#FF758C:#FF7EB3><b>Милий Енік</b></gradient>"
+      - "<gray>Код: </gray><aqua>:enik:</aqua> <dark_gray>|</dark_gray> <gray>Категорія: </gray><yellow>Енік та Еніке</yellow>"
+      - "<yellow>⭐ Veba Наліпка</yellow> <gray>(Натисніть для відправки)</gray>"
+  enike:
+    name: "<gradient:#FF758C:#FF7EB3>Чудова Еніке</gradient>"
+    hover-text:
+      - "<gradient:#FF758C:#FF7EB3><b>Чудова Еніке</b></gradient>"
+      - "<gray>Код: </gray><aqua>:enike:</aqua> <dark_gray>|</dark_gray> <gray>Категорія: </gray><yellow>Енік та Еніке</yellow>"
+      - "<yellow>⭐ Veba Наліпка</yellow> <gray>(Натисніть для відправки)</gray>"
+  enik_ve_enike:
+    name: "<gradient:#FF758C:#FF7EB3>Енік та Еніке Справжнє кохання</gradient>"
+    hover-text:
+      - "<gradient:#FF758C:#FF7EB3><b>Енік та Еніке Справжнє кохання</b></gradient>"
+      - "<gray>Код: </gray><aqua>:enik_ve_enike:</aqua> <dark_gray>|</dark_gray> <gray>Категорія: </gray><yellow>Енік та Еніке</yellow>"
+      - "<yellow>⭐ Veba Наліпка</yellow> <gray>(Натисніть для відправки)</gray>"
+  enik_ve_enike_nisan:
+    name: "<gradient:#FF758C:#FF7EB3>Енік та Еніке Заручини</gradient>"
+    hover-text:
+      - "<gradient:#FF758C:#FF7EB3><b>Енік та Еніке Заручини</b></gradient>"
+      - "<gray>Код: </gray><aqua>:enik_ve_enike_nisan:</aqua> <dark_gray>|</dark_gray> <gray>Категорія: </gray><yellow>Енік та Еніке</yellow>"
+      - "<yellow>⭐ Veba Наліпка</yellow> <gray>(Натисніть для відправки)</gray>"
+  enik_ve_enike_cocuk:
+    name: "<gradient:#FF758C:#FF7EB3>Енік та Еніке Малюк</gradient>"
+    hover-text:
+      - "<gradient:#FF758C:#FF7EB3><b>Енік та Еніке Малюк</b></gradient>"
+      - "<gray>Код: </gray><aqua>:enik_ve_enike_cocuk:</aqua> <dark_gray>|</dark_gray> <gray>Категорія: </gray><yellow>Енік та Еніке</yellow>"
+      - "<yellow>⭐ Veba Наліпка</yellow> <gray>(Натисніть для відправки)</gray>"
+  enik_ve_enike_cocuklar:
+    name: "<gradient:#FF758C:#FF7EB3>Енік та Еніке Щаслива родина</gradient>"
+    hover-text:
+      - "<gradient:#FF758C:#FF7EB3><b>Енік та Еніке Щаслива родина</b></gradient>"
+      - "<gray>Код: </gray><aqua>:enik_ve_enike_cocuklar:</aqua> <dark_gray>|</dark_gray> <gray>Категорія: </gray><yellow>Енік та Еніке</yellow>"
+      - "<yellow>⭐ Veba Наліпка</yellow> <gray>(Натисніть для відправки)</gray>"
+  patrick:
+    name: "<gradient:#FAD961:#F76B1C>Патрік Зірка</gradient>"
+    hover-text:
+      - "<gradient:#FAD961:#F76B1C><b>Патрік Зірка</b></gradient>"
+      - "<gray>Код: </gray><aqua>:patrick:</aqua> <dark_gray>|</dark_gray> <gray>Категорія: </gray><yellow>Особливе та Меми</yellow>"
+      - "<yellow>⭐ Veba Наліпка</yellow> <gray>(Натисніть для відправки)</gray>"
+  flirty_bee:
+    name: "<gradient:#FAD961:#F76B1C>Кокетлива бджілка</gradient>"
+    hover-text:
+      - "<gradient:#FAD961:#F76B1C><b>Кокетлива бджілка</b></gradient>"
+      - "<gray>Код: </gray><aqua>:flirty_bee:</aqua> <dark_gray>|</dark_gray> <gray>Категорія: </gray><yellow>Особливе та Меми</yellow>"
+      - "<yellow>⭐ Veba Наліпка</yellow> <gray>(Натисніть для відправки)</gray>"
+  lashed_bee:
+    name: "<gradient:#FAD961:#F76B1C>Гламурна бджілка з віями</gradient>"
+    hover-text:
+      - "<gradient:#FAD961:#F76B1C><b>Гламурна бджілка з віями</b></gradient>"
+      - "<gray>Код: </gray><aqua>:lashed_bee:</aqua> <dark_gray>|</dark_gray> <gray>Категорія: </gray><yellow>Особливе та Меми</yellow>"
+      - "<yellow>⭐ Veba Наліпка</yellow> <gray>(Натисніть для відправки)</gray>"
+  aykut_fan:
+    name: "<gradient:#FAD961:#F76B1C>Айкут Любов до вентилятора</gradient>"
+    hover-text:
+      - "<gradient:#FAD961:#F76B1C><b>Айкут Любов до вентилятора</b></gradient>"
+      - "<gray>Код: </gray><aqua>:aykut_fan:</aqua> <dark_gray>|</dark_gray> <gray>Категорія: </gray><yellow>Особливе та Меми</yellow>"
+      - "<yellow>⭐ Veba Наліпка</yellow> <gray>(Натисніть для відправки)</gray>"
+  hamster_myshyla:
+    name: "<gradient:#FAD961:#F76B1C>Пухнастий хом’як Мишила</gradient>"
+    hover-text:
+      - "<gradient:#FAD961:#F76B1C><b>Пухнастий хом’як Мишила</b></gradient>"
+      - "<gray>Код: </gray><aqua>:hamster_myshyla:</aqua> <dark_gray>|</dark_gray> <gray>Категорія: </gray><yellow>Особливе та Меми</yellow>"
+      - "<yellow>⭐ Veba Наліпка</yellow> <gray>(Натисніть для відправки)</gray>"
+  theodore:
+    name: "<gradient:#FAD961:#F76B1C>Мудрий Теодор</gradient>"
+    hover-text:
+      - "<gradient:#FAD961:#F76B1C><b>Мудрий Теодор</b></gradient>"
+      - "<gray>Код: </gray><aqua>:theodore:</aqua> <dark_gray>|</dark_gray> <gray>Категорія: </gray><yellow>Особливе та Меми</yellow>"
+      - "<yellow>⭐ Veba Наліпка</yellow> <gray>(Натисніть для відправки)</gray>"
+  off_mood:
+    name: "<gradient:#FAD961:#F76B1C>Втомлений зітхання</gradient>"
+    hover-text:
+      - "<gradient:#FAD961:#F76B1C><b>Втомлений зітхання</b></gradient>"
+      - "<gray>Код: </gray><aqua>:off_mood:</aqua> <dark_gray>|</dark_gray> <gray>Категорія: </gray><yellow>Особливе та Меми</yellow>"
+      - "<yellow>⭐ Veba Наліпка</yellow> <gray>(Натисніть для відправки)</gray>"
+  angry_rage:
+    name: "<gradient:#FAD961:#F76B1C>Режим люті</gradient>"
+    hover-text:
+      - "<gradient:#FAD961:#F76B1C><b>Режим люті</b></gradient>"
+      - "<gray>Код: </gray><aqua>:angry_rage:</aqua> <dark_gray>|</dark_gray> <gray>Категорія: </gray><yellow>Особливе та Меми</yellow>"
+      - "<yellow>⭐ Veba Наліпка</yellow> <gray>(Натисніть для відправки)</gray>"
+  blushing_1:
+    name: "<gradient:#FAD961:#F76B1C>Сором’язливий рум’янець</gradient>"
+    hover-text:
+      - "<gradient:#FAD961:#F76B1C><b>Сором’язливий рум’янець</b></gradient>"
+      - "<gray>Код: </gray><aqua>:blushing_1:</aqua> <dark_gray>|</dark_gray> <gray>Категорія: </gray><yellow>Особливе та Меми</yellow>"
+      - "<yellow>⭐ Veba Наліпка</yellow> <gray>(Натисніть для відправки)</gray>"
+  blushing_2:
+    name: "<gradient:#FAD961:#F76B1C>Кокетливий рум’янець</gradient>"
+    hover-text:
+      - "<gradient:#FAD961:#F76B1C><b>Кокетливий рум’янець</b></gradient>"
+      - "<gray>Код: </gray><aqua>:blushing_2:</aqua> <dark_gray>|</dark_gray> <gray>Категорія: </gray><yellow>Особливе та Меми</yellow>"
+      - "<yellow>⭐ Veba Наліпка</yellow> <gray>(Натисніть для відправки)</gray>"
+  inci_osurdu:
+    name: "<gradient:#FAD961:#F76B1C>Inci Класичний мем</gradient>"
+    hover-text:
+      - "<gradient:#FAD961:#F76B1C><b>Inci Класичний мем</b></gradient>"
+      - "<gray>Код: </gray><aqua>:inci_osurdu:</aqua> <dark_gray>|</dark_gray> <gray>Категорія: </gray><yellow>Особливе та Меми</yellow>"
+      - "<yellow>⭐ Veba Наліпка</yellow> <gray>(Натисніть для відправки)</gray>"
+
+# Emoji Picker GUI Components
+emoji-gui:
+  title: "<gradient:#FFE000:#799F0C><b>✦ Каталог Емодзі ✦</b></gradient>"
+  tab-all: "<gold><b>✦ Всі Емодзі</b></gold>"
+  cat-lore:
+    - "<dark_gray>Категорія: <white>{category}</white></dark_gray>"
+    - "<yellow>Торкніться для фільтрації за категорією.</yellow>"
+  switch-stickers: "<gradient:#FF5555:#FFAA00><b>Перейти до Наліпок ➔</b></gradient>"
+  switch-lore:
+    - "<gray>Перегляд повнорозмірних HD наліпок</gray>"
+    - "<gray>у режимі вітрини галереї.</gray>"
+    - "<yellow>Торкніться для переходу!</yellow>"
+  available: "<green>✔ Доступно</green>"
+  locked: "<red>✖ Заблоковано (Потрібні права)</red>"
+  click-suggest: "<yellow>Лівий клік: <gray>Вставити в чат</gray></yellow>"
+  click-send: "<green>▶ Лівий клік: Надіслати в чат</green>"
+  shift-send: "<aqua>▶ Shift + Лівий клік: Надіслати (Залишити відкритим)</aqua>"
+  right-suggest: "<yellow>▶ Правий клік: Додати до чату</yellow>"
+  suggest-hint: "<gray>(Торкніться, щоб додати в чат): </gray>"
+  suggest-button: "<yellow><click:suggest_command:'{code} '>[✏ Додати]</click></yellow>"
+  previous-page: "<yellow>« Попередня сторінка</yellow>"
+  next-page: "<yellow>Наступна сторінка »</yellow>"
+  page-info: "<gold>Сторінка {current} / {total}</gold>"
+  total-emojis: "<gray>Всього {count} Емодзі</gray>"
+  close: "<red>Закрити меню</red>"
+
+# Emoji Command Messages
+emoji-cmd:
+  only-players: "<red>Ця команда доступна лише гравцям!</red>"
+  search-usage: "<red>Використання: </red><yellow>/emoji search <запит></yellow>"
+  send-usage: "<red>Використання: </red><yellow>/emoji send <код/id></yellow>"
+  search-no-match: "<red>Відповідних емодзі не знайдено: </red><yellow>{query}</yellow>"
+  search-header: "<gradient:#FFE000:#799F0C><b>✦ Знайдені Емодзі ({count}) ✦</b></gradient>"
+  search-click-hint: "<yellow>Торкніться, щоб вставити код у чат</yellow>"
+  list-header: "<gradient:#FFE000:#799F0C><b>✦ Всього доступно {count} Емодзі ✦</b></gradient>"
+  help-header: "<gradient:#FFE000:#799F0C><b>✦ VebaStickers та Емодзі ✦</b></gradient>"
+  help-gui: "<yellow>/emoji</yellow> <gray>- Відкрити меню вибору емодзі</gray>"
+  help-send: "<yellow>/emoji send <код/id></yellow> <gray>- Надіслати емодзі безпосередньо в чат</gray>"
+  help-search: "<yellow>/emoji search <запит></yellow> <gray>- Пошук емодзі за назвою чи кодом</gray>"
+  help-list: "<yellow>/emoji list</yellow> <gray>- Список усіх емодзі з можливістю копіювання</gray>"
+  help-cat: "<yellow>/emoji <категорія></yellow> <gray>- Відкрити певну категорію</gray>"

@@ -1,0 +1,1030 @@
+# ================================================================
+#               VebaStickers - Русский языковой пакет (ru.yml)
+# ================================================================
+# Поддерживаются теги MiniMessage и плейсхолдеры.
+
+prefix: "<gradient:#FF5555:#FFAA00><b>[✦ VebaStickers ✦]</b></gradient> "
+
+# Сообщения игрока и чата
+no-permission: "<red>У вас нет разрешения на выполнение этой команды или использование этой функции!</red>"
+sticker-no-permission: "<red><b>[!]</b> Вам требуется право <gold>{permission}</gold>, чтобы отправить <yellow>{sticker}</yellow>!</red>"
+cooldown-active: "<red><b>[!]</b> Пожалуйста, подождите <yellow>{time}</yellow> сек. перед отправкой следующего стикера.</red>"
+max-limit-reached: "<red><b>[!]</b> Вы можете отправить не более <yellow>{max}</yellow> стикеров в одном сообщении!</red>"
+sticker-sent: "<green>Стикер отправлен: <white>{sticker}</white></green>"
+sticker-not-found: "<red>Стикер не найден: <yellow>{name}</yellow></red>"
+category-not-found: "<red>Категория не найдена: <yellow>{category}</yellow></red>"
+toggle-enabled: "<green>Звуковые эффекты и анимации стикеров <b>ВКЛЮЧЕНЫ</b>.</green>"
+toggle-disabled: "<yellow>Звуковые эффекты и анимации стикеров <b>ВЫКЛЮЧЕНЫ</b>.</yellow>"
+language-changed: "<green>Ваш язык изменен на <white>{lang}</white>!</green>"
+player-lang-set: "<green>Языковые настройки успешно обновлены на <white>{lang}</white>!</green>"
+player-not-found: "<red>Игрок не найден!</red>"
+only-players: "<red>Эта команда доступна только для игроков в игре!</red>"
+banned-message: "<red>Ваш доступ к стикерам заблокирован!</red> <gray>(Причина: {reason} | Осталось: {time})</gray>"
+ban-time-minutes: "{minutes} мин."
+ban-time-permanent: "Навсегда"
+ban-time-expired: "Истекло"
+ban-default-reason: "Неподобающее поведение"
+
+# Загрузка ресурс-пака
+pack-download-sent: "<gold>⏳ Запрос на загрузку ресурс-пака стикеров отправлен.</gold>"
+pack-manual-info: " <gray>Если окно загрузки не появилось на экране:</gray>\n <gray>▶</gray> <aqua><click:open_url:'{url}'><b>[🌐 Скачать вручную (.zip)]</b></click></aqua> <gray>и поместите файл в папку <i>.minecraft/resourcepacks</i>.</gray>"
+pack-bedrock-synced: "<green>✔ Пак стикеров для Bedrock/телефонов активен через Geyser! Введите <gold><b>/sticker</b></gold>, чтобы открыть меню.</green>"
+pack-bedrock-declined: "<yellow>⚠ Текстур-пак пропущен. Стикеры будут отображаться как текст :код:. Используйте <gold>/sticker pack</gold> в любое время для включения HD-текстур.</yellow>"
+pack-loading-actionbar: "<gold>⏳ Загрузка ресурс-пака стикеров Veba...</gold>"
+pack-loaded-success: "<green>✔ Ресурс-пак стикеров успешно загружен! Введите <b>/sticker</b> для открытия каталога.</green>"
+pack-declined-warning: "<yellow>⚠ Вы отклонили установку ресурс-пака. Вы можете загрузить его в любой момент с помощью </yellow><gold><click:run_command:'/sticker pack'><b>[📥 /sticker pack]</b></click></gold><yellow>.</yellow>"
+pack-failed-error: "<red>❌ Не удалось автоматически загрузить ресурс-пак.</red>\n <gray>▶</gray> <gold><click:run_command:'/sticker pack'><b>[🔄 Повторить]</b></click></gold> <gray>|</gray> <aqua><click:open_url:'{url}'><b>[🌐 Скачать вручную (.zip)]</b></click></aqua>"
+pack-fallback-badge-hover: "<gold><b>{name}</b></gold><newline><gray>Чтобы видеть стикер в HD, скачайте ресурс-пак:</gray><newline><yellow>▶ <b>/sticker pack</b></yellow>"
+pack-choice-full-success: "<green>✔ Выбран режим <b>Full HD и современный интерфейс</b>! Загрузка ресурс-пака...</green>"
+pack-choice-stickers-success: "<green>✔ Выбран режим <b>Только стикеры</b>! Загрузка ресурс-пака...</green>"
+pack-prompt-gui-title: "<gradient:#FF5555:#FFAA00><b>✦ Настройка VebaStickers ✦</b></gradient>"
+pack-prompt-full-title: "<gradient:#00FF87:#60EFFF><b>✦ Full HD + Современный GUI ✦</b></gradient> <yellow>★</yellow>"
+pack-prompt-stickers-title: "<gradient:#FFD700:#FFA500><b>✦ Только стикеры (Обычный GUI) ✦</b></gradient>"
+pack-prompt-skip-title: "<gradient:#FF416C:#FF4B2B><b>✖ Пропустить загрузку (Текстовый режим)</b></gradient>"
+pack-prompt-remember-title: "<gold><b>Запомнить мой выбор</b></gold>"
+pack-prompt-full-lore:
+  - "<dark_gray>──────────────────────────────</dark_gray>"
+  - "<gray>Загрузите полный набор HD-качества:</gray>"
+  - "<white>• HD анимированные стикеры и эмодзи в чате</white>"
+  - "<white>• Современные неоновые меню и рамки окон</white>"
+  - "<white>• Четкие значки и уникальные знаки отличия</white>"
+  - ""
+  - "<green>✔ Размер: ~7 МБ | Скачивается один раз и кэшируется!</green>"
+  - "<dark_gray>──────────────────────────────</dark_gray>"
+  - "<gold><b>▶ Нажмите для загрузки полного пакета (Рекомендуется)</b></gold>"
+pack-prompt-stickers-lore:
+  - "<dark_gray>──────────────────────────────</dark_gray>"
+  - "<gray>Загрузите только стикеры:</gray>"
+  - "<white>• HD анимированные стикеры в чате</white>"
+  - "<white>• Сохраняет классические сундуки Minecraft</white>"
+  - ""
+  - "<green>✔ Размер: ~7 МБ | Скачивается один раз и кэшируется!</green>"
+  - "<dark_gray>──────────────────────────────</dark_gray>"
+  - "<yellow><b>▶ Нажмите для загрузки только стикеров</b></yellow>"
+pack-prompt-skip-lore:
+  - "<dark_gray>──────────────────────────────</dark_gray>"
+  - "<gray>Не загружать текстур-пак.</gray>"
+  - "<white>• Стикеры отображаются как текст :pepe: в чате</white>"
+  - "<white>• Без задержек и лишней нагрузки на сеть</white>"
+  - ""
+  - "<gray>Вы всегда можете загрузить пак командой </gray><yellow>/s pack</yellow>"
+  - "<dark_gray>──────────────────────────────</dark_gray>"
+  - "<red><b>▶ Нажмите, чтобы пропустить / Текстовый режим</b></red>"
+
+# Режимы меню и горячие клавиши
+menu-mode-set: "<green>Режим отображения меню установлен на: <yellow>{mode}</yellow></green>"
+menu-mode-mobile-notice: "<yellow>Сенсорная форма доступна только игрокам Bedrock. Открываем меню сундука...</yellow>"
+quick-access-item-name: "<gradient:#FF5555:#FFAA00><b>✦ Меню стикеров ✦</b></gradient>"
+quick-access-item-lore:
+  - "<gray>Нажмите ПКМ или коснитесь экрана с предметом в руке,</gray>"
+  - "<gray>чтобы моментально открыть каталог стикеров!</gray>"
+  - ""
+  - "<yellow>▶ Клик / Тап: Открыть меню</yellow>"
+
+# Интерактивный поиск
+search-header: "<dark_gray>========================================</dark_gray>"
+search-title: "       <gradient:#FF8C00:#FFD700><b>✦ ПОИСК СТИКЕРОВ ✦</b></gradient>"
+search-prompt: "<yellow>Введите название или код стикера в чат:</yellow>"
+search-examples: "<gray>Примеры: <white>pepe</white>, <white>cat</white>, <white>dog</white>, <white>heart</white></gray>"
+search-cancel-button: "<dark_gray>• </dark_gray><click:run_command:'/sticker cancelsearch'><hover:show_text:'<gray>Отменить поиск и вернуться в меню.</gray>'><red><b>[❌ Отмена поиска]</b></red></hover></click>"
+search-canceled: "<gray>Режим поиска стикеров отменен.</gray>"
+search-no-results: "<red>По запросу '<yellow>{query}</yellow>' стикеров не найдено.</red>"
+search-results-found: "<green>🔍 По запросу '<yellow>{query}</yellow>' найдено <white>{count}</white> стикеров!</green>"
+
+# Справка по командам
+help-header: "<gold><b>Команды стикеров:</b></gold>"
+help-cmd-main: "<yellow>/{label}</yellow> <gray>- Открыть меню стикеров (или дважды нажмите F с пустыми руками!).</gray>"
+help-cmd-book: "<yellow>/{label} book</yellow> <gray>- Открыть интерактивную книгу-каталог.</gray>"
+help-cmd-mode: "<yellow>/{label} mode</yellow> <gray>- Переключить режим меню (Сундук / Витрина).</gray>"
+help-cmd-lang: "<yellow>/{label} lang <код></yellow> <gray>- Изменить язык.</gray>"
+help-cmd-search: "<yellow>/{label} search <слово></yellow> <gray>- Поиск стикеров.</gray>"
+help-cmd-fav: "<yellow>/{label} fav</yellow> <gray>- Открыть избранные стикеры.</gray>"
+help-cmd-recent: "<yellow>/{label} recent</yellow> <gray>- Недавно отправленные стикеры.</gray>"
+help-cmd-send: "<yellow>/{label} send <id></yellow> <gray>- Отправить стикер в чат напрямую.</gray>"
+help-cmd-pack: "<yellow>/{label} pack</yellow> <gray>- Скачать ресурс-пак со стикерами.</gray>"
+help-cmd-toggle: "<yellow>/{label} toggle</yellow> <gray>- Включить/выключить звуки стикеров.</gray>"
+
+# Команды администратора и панель
+admin-help-header: "<gold><b>Команды администратора:</b></gold>"
+admin-only-players-gui: "<red>Панель управления доступна только игрокам в игре!</red>"
+admin-reload-success: "<green>Конфигурации, стикеры и языковые пакеты VebaStickers перезагружены!</green>"
+admin-give-success: "<green>Игроку <yellow>{player}</yellow> выданы права на стикер <gold>{sticker}</gold>!</green>"
+admin-take-success: "<yellow>У игрока <yellow>{player}</yellow> отозваны права на стикер <gold>{sticker}</gold>!</yellow>"
+admin-lang-set: "<green>Основной язык сервера установлен на <white>{lang}</white>!</green>"
+admin-lang-invalid: "<red>Неверный код языка! Доступны: <yellow>{langs}</yellow></red>"
+admin-import-started: "<aqua>Начата асинхронная загрузка и распаковка из <white>{source}</white>...</aqua>"
+admin-import-success: "<green>Успешно импортировано <white>{count}</white> стикеров в категорию <gold>{category}</gold> за {time}мс! Ресурс-пак обновлен.</green>"
+admin-import-failed: "<red>Не удалось импортировать пак: <white>{error}</white></red>"
+admin-import-dryrun-success: "<aqua>[Предпросмотр]</aqua> <green>Анализ <yellow>{source}</yellow> завершён: <white>{stickers}</white> стикеров, <white>{emojis}</white> эмодзи, <gray>{skipped}</gray> пропущено, <red>{missing}</red> без текстур ({time}ms).</green>"
+admin-import-migration-success: "<green>Импортировано <white>{count}</white> элементов (<gold>{stickers}</gold> стикеров, <aqua>{emojis}</aqua> эмодзи) из <yellow>{source}</yellow> в <gold>{category}</gold> за {time}ms! Бэкап: <white>{backup}</white></green>"
+admin-import-rollback-started: "<yellow>Откат снимка импорта <white>{backup}</white>...</yellow>"
+admin-import-rollback-success: "<green>Импорт <white>{backup}</white> успешно откачен и паки синхронизированы за {time}ms!</green>"
+admin-import-rollback-failed: "<red>Ошибка отката импорта: <white>{error}</white></red>"
+admin-import-no-sources: "<yellow>Не обнаружены паки ItemsAdder, Oraxen, Nexo или локальные архивы.</yellow>"
+admin-ban-success: "<green>Игрок <yellow>{player}</yellow> заблокирован в стикерах на <gold>{duration}</gold> минут.</green>"
+admin-unban-success: "<green>Игрок <yellow>{player}</yellow> разблокирован в стикерах.</green>"
+admin-sync-success: "<green>Динамический ресурс-пак пересобран, SHA-1 обновлен!</green>"
+admin-pack-granted: "<green>Игроку <yellow>{player}</yellow> выданы права на пак <gold>{pack}</gold>!</green>"
+admin-pack-unlocked-notify: "<gold>Поздравляем! Пак стикеров <b>{pack}</b> разблокирован! ⭐</gold>"
+admin-pack-revoked: "<yellow>У игрока <white>{player}</white> отозваны права на пак <gold>{pack}</gold>.</yellow>"
+admin-add-processing: "<yellow>Обработка HD изображения ({res}x{res}) и сборка ресурс-пака...</yellow>"
+admin-add-success: "<green><b>Успешно!</b> Стикер <yellow>{id}</yellow> добавлен с HD профилем ({profile}), ресурс-пак обновлен!</green>"
+admin-remove-processing: "<yellow>Удаление стикера <white>{id}</white> и обновление ресурс-пака...</yellow>"
+admin-remove-success: "<green><b>Успешно!</b> Стикер <yellow>{id}</yellow> удален, пак пересобран.</green>"
+admin-remove-failed: "<red>Ошибка при удалении стикера или стикер не найден.</red>"
+admin-sendpack-target: "<green>Запрос на загрузку ресурс-пака отправлен игроку <yellow>{player}</yellow>.</green>"
+admin-sendpack-all: "<green>Запросы на загрузку ресурс-пака отправлены всем <yellow>{count}</yellow> игрокам онлайн.</green>"
+admin-test-preview: "<green>Тестовый предпросмотр: {name}</green>"
+admin-test-item-added: "<aqua>Предмет модели стикера добавлен в ваш инвентарь.</aqua>"
+admin-stats-header: "<gradient:#FF8C00:#FFD700><b>✦ Самые популярные стикеры ✦</b></gradient>"
+admin-stats-empty: "<gray>Статистика использования пока пуста.</gray>"
+admin-info-header: "<gradient:#9900EF:#4300FF><b>═════════ ИНФОРМАЦИЯ О СТИКЕРЕ ═════════</b></gradient>"
+admin-info-footer: "<gradient:#9900EF:#4300FF><b>═══════════════════════════════════════</b></gradient>"
+admin-list-header: "<gold><b>Установленные стикеры ({count}):</b></gold>"
+
+# GUI интерфейс и навигация
+gui:
+  title: "<gradient:#FF5555:#FFAA00><b>✦ Каталог стикеров Veba ✦</b></gradient>"
+  previous-page: "<yellow><b>◀ Предыдущая</b></yellow>"
+  next-page: "<yellow><b>Следующая ▶</b></yellow>"
+  page-info: "<gold><b>Страница {current} / {total}</b></gold>"
+  page-info-lore: "<gray>Всего {count} стикеров</gray>"
+  close: "<red><b>Закрыть</b></red>"
+  close-lore: "<gray>Нажмите, чтобы выйти из меню.</gray>"
+  view-gallery: "<gold><b>🖼️ Вид: Галерея (28)</b></gold>"
+  view-gallery-lore:
+    - "<gray>Текущий режим: <aqua>Компактная галерея</aqua></gray>"
+    - "<yellow>▶ Нажмите для перехода в 3x3 Мега-Витрину!</yellow>"
+  view-mega: "<gold><b>✨ Вид: 3x3 Мега-Витрина</b></gold>"
+  view-mega-lore:
+    - "<gray>Текущий режим: <yellow>Огромная витрина</yellow></gray>"
+    - "<yellow>▶ Нажмите для перехода в Компактную галерею!</yellow>"
+  sound-enabled: "<green><b>🔊 Звуки стикеров: ВКЛ</b></green>"
+  sound-disabled: "<red><b>🔇 Звуки стикеров: ВЫКЛ</b></red>"
+  sound-lore: "<gray>Нажмите для переключения звуков.</gray>"
+  search-button: "<light_purple><b>🔍 Поиск стикеров</b></light_purple>"
+  search-lore:
+    - "<gray>Поиск по названию или коду.</gray>"
+    - "<yellow>▶ Нажмите и напишите в чат!</yellow>"
+  search-active: "<gradient:#FF8C00:#FFD700><b>🔍 Результат: \"{query}\"</b></gradient>"
+  search-active-lore:
+    - "<gray>Сбросить фильтр и</gray>"
+    - "<gray>показать все стикеры</gray>"
+    - "<yellow>▶ Нажмите для сброса</yellow>"
+
+  # Вкладки категорий
+  tab-all-title: "Каталог"
+  tab-favorites-title: "Избранное ⭐"
+  tab-recents-title: "Недавние ⏱"
+  category-unlocked-status: "<gray>Статус: <white>{unlocked}/{total} Разблокировано</white></gray>"
+  lang-current: "<gray>Текущий язык: <yellow>{name} [{code}]</yellow></gray>"
+  lang-change-prompt: "<yellow>▶ Нажмите для смены языка</yellow>"
+  switch-emojis: "<gradient:#FFE000:#799F0C><b>✦ Каталог эмодзи ➔</b></gradient>"
+  switch-emojis-lore:
+    - "<gray>Просмотр компактных эмодзи</gray>"
+    - "<gray>для чата и реакций.</gray>"
+    - "<yellow>▶ Перейти к эмодзи!</yellow>"
+  quick-guide: "<gold><b>📖 Быстрая справка</b></gold>"
+  quick-guide-lore:
+    - "<gray>Нажмите для руководства по чату.</gray>"
+    - "<yellow>▶ Интерактивная помощь</yellow>"
+
+  tab-all: "<gradient:#FF5555:#FFAA00><b>✦ Все стикеры ✦</b></gradient>"
+  tab-all-lore: "<gray>Просмотреть всю коллекцию стикеров.</gray>"
+  tab-favorites: "<yellow><b>⭐ Избранное</b></yellow>"
+  tab-favorites-lore: "<gray>Ваши отмеченные стикеры.</gray>"
+  tab-recents: "<aqua><b>🕒 Недавние</b></aqua>"
+  tab-recents-lore: "<gray>Недавно отправленные вами стикеры.</gray>"
+  tab-selected: "<green>✔ Выбранная вкладка</green>"
+  tab-select-action: "<yellow>▶ Нажмите, чтобы выбрать</yellow>"
+
+  # Элементы стикеров и права
+  locked-title: "<red>🔒 Заблокированный стикер</red>"
+  locked-status: "<red>🔒 Закрыто (Требуется {permission})</red>"
+  unlocked-status: "<green>✔ Разблокировано</green>"
+  left-click-send: "<green>▶ ЛКМ: Отправить в чат</green>"
+  shift-left-click-send: "<aqua>▶ Shift + ЛКМ: Отправить (Оставить открытым)</aqua>"
+  right-click-fav-add: "<gold>▶ ПКМ: Добавить в избранное</gold>"
+  right-click-fav-remove: "<gold>▶ ПКМ: Удалить из избранного</gold>"
+  favorited-badge: "<yellow>⭐ Сохранено в избранном</yellow>"
+  usage-count: "<gray>Использований: <white>{count}</white></gray>"
+  chat-code: "<gray>Код в чате: <aqua>{code}</aqua></gray>"
+  category-name: "<gray>Категория: <yellow>{category}</yellow></gray>"
+  shop-price: "<gold>🛒 Цена: <yellow>{price}</yellow></gold>"
+  shop-buy-prompt: "<green>▶ Нажмите, чтобы купить</green>"
+
+# Панель администратора GUI
+admin-gui:
+  title: "<gradient:#FF5555:#FFAA00><b>✦ Панель управления VebaStickers ✦</b></gradient>"
+  status-title: "<gradient:#4E65FF:#92EFFD><b>⚡ Состояние и диагностика системы</b></gradient>"
+  status-lore:
+    - "<dark_gray>────────────────────</dark_gray>"
+    - "<gray>Текущий язык: <white>{lang}</white></gray>"
+    - "<gray>Всего стикеров: <gold>{stickers}</gold></gray>"
+    - "<gray>Всего категорий: <gold>{categories}</gold></gray>"
+    - "<gray>HTTP Сервер: <white>{http}</white></gray>"
+    - "<gray>SHA-1 Хеш: <yellow>{sha1}</yellow></gray>"
+    - "<gray>Размер пака: <aqua>{size} КБ</aqua></gray>"
+    - "<dark_gray>────────────────────</dark_gray>"
+  rebuild-title: "<green><b>🔄 Пересобрать и синхронизировать пак</b></green>"
+  rebuild-lore:
+    - "<gray>Обновляет Java-текстуры, 3x3 модели,</gray>"
+    - "<gray>Bedrock .mcpack и SHA-1.</gray>"
+    - "<yellow>▶ Нажмите для запуска синхронизации</yellow>"
+  reload-title: "<gold><b>⚙ Перезагрузить конфигурацию</b></gold>"
+  reload-lore:
+    - "<gray>Перезагружает config.yml, stickers.yml и языки.</gray>"
+    - "<yellow>▶ Нажмите для перезагрузки</yellow>"
+  lang-title: "<light_purple><b>🌐 Выбор языка сервера</b></light_purple>"
+  lang-lore:
+    - "<gray>Текущий: <white>{current}</white></gray>"
+    - "<yellow>▶ Нажмите для смены языка сервера</yellow>"
+  stats-title: "<yellow><b>📊 Статистика популярности</b></yellow>"
+  stats-lore:
+    - "<gray>Посмотреть топ стикеров на сервере.</gray>"
+    - "<yellow>▶ Нажмите для просмотра топа</yellow>"
+  moderation-title: "<red><b>🔨 Модерация и список блокировок</b></red>"
+  moderation-lore:
+    - "<gray>Просмотр и снятие блокировок пользователей.</gray>"
+    - "<yellow>▶ Нажмите для списка заблокированных</yellow>"
+
+# Sticker Info Card & Favorites
+info-card-header: "<dark_gray>───────────────────────────────</dark_gray>"
+info-card-title: "<gold><b>✦ {name} ✦</b></gold>"
+info-card-line1: "<gray>Код: </gray><aqua>{code}</aqua> <dark_gray>|</dark_gray> <gray>Категория: </gray><yellow>{category}</yellow>"
+info-card-line2: "<gray>Использований: </gray><white>{usages}</white> <dark_gray>|</dark_gray> <gray>Статус: </gray>{status}"
+info-card-send: "<green><click:run_command:'{code}'><b>[▶ Нажмите для отправки в чат]</b></click></green>"
+fav-added: "<green>Стикер добавлен в избранное: <white>{name}</white></green>"
+fav-removed: "<yellow>Стикер удален из избранного: <white>{name}</white></yellow>"
+menu-mode-mega-label: "Режим Мега-витрины 3x3"
+menu-mode-grid-label: "Режим Компактной галереи (28 ячеек)"
+help-cmd-info: "<yellow>/{label} info <стикер></yellow> <gray>- Просмотр деталей и интерактивного превью.</gray>"
+lang-list-header: "<gold><b>Доступные языки (16):</b></gold> <yellow>{langs}</yellow>"
+lang-list-current: "<gray>Ваш текущий язык: <white>{current}</white>. Используйте <yellow>/{label} lang <code></yellow> для смены.</gray>"
+
+# Interactive Usage Guide
+guide:
+  header: "<dark_gray>========================================</dark_gray>"
+  title: "       <gradient:#FF8C00:#FFD700><b>✦ РУКОВОДСТВО ПО СТИКЕРАМ ✦</b></gradient>"
+  step1-title: "<gold>1. Как отправить?</gold>"
+  step1-line1: "   <gray>• Нажмите <green>ЛКМ</green> по стикеру в меню <yellow>/sticker</yellow>.</gray>"
+  step1-line2: "   <gray>• Или введите <white>:код:</white> прямо в чат (например, <white>:pepe_kek:</white>).</gray>"
+  step2-title: "<gold>2. Избранное ⭐</gold>"
+  step2-line1: "   <gray>• Нажмите <yellow>ПКМ</yellow> по стикеру в меню, чтобы добавить в избранное.</gray>"
+  step3-title: "<gold>3. Заблокированные стикеры 🔒</gold>"
+  step3-line1: "   <gray>• Некоторые стикеры требуют VIP-статус или особые права.</gray>"
+  step4-title: "<gold>4. Звуки и настройки 🔊</gold>"
+  step4-line1: "   <gray>• Используйте <yellow>/sticker toggle</yellow> для вкл/выкл звука уведомлений.</gray>"
+
+# WhatsApp Flippable Book Catalog
+book:
+  title: " Стикеры WhatsApp\n"
+  catalog: "<dark_gray>Мобильный каталог стикеров</dark_gray>"
+  packs: "<gold><b>Наборы:</b></gold>"
+  open-pack: "» Открыть набор: "
+  recents: "Недавние"
+  view-recents: "» Недавно отправленные стикеры"
+  nav-hint: "<dark_gray>Нажимайте на вкладки для навигации!</dark_gray>"
+  main-index: "Главный каталог"
+  chat-code: "Код чата: "
+  pack: "Набор: "
+  send-hint: "👉 Нажмите: Отправить в чат"
+  locked-hint: "У вас нет прав на этот стикер!"
+  empty-recents: "<dark_gray>Вы еще не использовали стикеры.</dark_gray>"
+  empty-recents-sub: "<gray>Выберите стикер в каталоге, чтобы поделиться им!</gray>"
+
+# Bedrock / Mobile Touch UI
+bedrock:
+  pack-prompt:
+    title: "§6✦ Veba Stickers - Набор ✦"
+    content: "§7Обнаружено мобильное устройство или Bedrock!\n\n§fХотите включить HD ресурс-пак со стикерами и эмодзи для чёткого отображения в чате?\n\n{status}"
+    status-remembered: "§a✔ Выбор: Запомнен (больше не спрашивать)"
+    status-ask-everytime: "§e⚠ Выбор: Спрашивать при каждом входе"
+    btn-download: "§a✦ Скачать / Включить Набор (Рекомендуется)\n§8Активировать HD стикеры и эмодзи в чате"
+    btn-skip: "§c✖ Пропустить Набор (Текстовый режим)\n§8Оставить текстовый режим :код:, экономить трафик"
+    btn-remember-active: "§e⚙ Запомнить выбор: [АКТИВНО]\n§8Нажмите, чтобы спрашивать при каждом входе"
+    btn-remember-inactive: "§7⚙ Запомнить выбор: [НЕАКТИВНО]\n§8Нажмите, чтобы сохранить выбор навсегда"
+    btn-close: "§8✖ Закрыть / Позже"
+  welcome:
+    title: "§6✦ Veba Stickers ✦"
+    content: "§7Набор стикеров Bedrock успешно загружен!\n\n§7Теперь вы видите HD стикеры, эмодзи и анимации в чате.\n§eХотите открыть коллекцию стикеров прямо сейчас?"
+    open: "§a✦ Открыть Меню Стикеров\n§8Исследовать стикеры сейчас"
+    close: "§c✖ Закрыть / Продолжить Игру\n§8Введите /sticker в любое время"
+  main:
+    title: "§6✦ Veba Stickers ✦"
+    content: "§7Сенсорное меню стикеров для мобильных устройств.\n§eВыберите действие:"
+    all-stickers: "§6✦ Все Стикеры\n§8Полная коллекция"
+    favorites: "§e★ Избранное\n§8[{count} Стикеров]"
+    recents: "§b⏱ Недавние\n§8Быстрый доступ"
+    search: "§d🔍 Поиск Стикеров\n§8По имени или коду"
+    sound-on: "§a[ВКЛ] Звуки Стикеров\n§8Нажмите для отключения"
+    sound-off: "§c[ВЫКЛ] Звуки Стикеров\n§8Нажмите для включения"
+    unlocked-format: "[{unlocked}/{total} Разблокировано]"
+  list:
+    content: "§7Нажмите на стикер для просмотра деталей или отправки в чат:"
+    empty: "§cВ этом разделе стикеры не найдены."
+    back: "§c<< Назад в Главное Меню\n§8Назад"
+  detail:
+    header: "§8---------------------------------"
+    sticker: "  §7Стикер: §f{name}"
+    code: "  §7Чат-код: §e{code}"
+    pack: "  §7Набор: §f{category}"
+    status: "  §7Статус: {status}"
+    favorite: "  §7Избранное: {fav}"
+    usages: "  §7Использований: §a{usages}"
+    unlocked: "§aРазблокировано"
+    locked: "§cЗаблокировано (Нужен VIP)"
+    in-fav: "§e★ В Избранном"
+    not-fav: "§7Не в Избранном"
+    prompt: "§eВыберите действие:"
+    send: "§a▶ Отправить в Чат\n§8{code}"
+    send-touch: "§a✦ Отправить в Чат\n§8Нажмите для быстрой отправки"
+    locked-touch: "§c🔒 Заблокировано (Нет прав)\n§8Вы не можете использовать этот стикер"
+    fav-add: "§e★ В Избранное\n§8Сохранить для быстрого доступа"
+    fav-remove: "§c✖ Удалить из Избранного\n§8Убрать из списка"
+    back: "§c<< Назад к Списку\n§8Назад"
+    close: "§7◀ Назад / Закрыть\n§8Закрыть меню"
+    modal-title: "§6✦ {name} ✦"
+  search:
+    title: "§6✦ Поиск Стикеров ✦"
+    label: "§7Введите имя стикера или код:"
+    placeholder: "напр. pepe, cat, dog"
+
+# Discord Integration & Webhooks
+discord-join-message: "🟢 **{player}** присоединился к серверу!"
+discord-quit-message: "🔴 **{player}** покинул сервер."
+discord-death-message: "☠️ {message}"
+discord-advancement-message: "🏆 **{player}** получил достижение: **[{title}]**"
+discord-bot-name: "Оповещение Сервера"
+discord-sticker-embed-title: "✦ Стикер: {name} ✦"
+discord-test-success: "<green>✔ Тест вебхука Discord успешен! (HTTP {code}, {time}ms)</green>"
+discord-test-failed: "<red>✖ Ошибка теста вебхука Discord! (HTTP {code}, {time}ms) - Проверьте URL.</red>"
+discord-settings-title: "<gradient:#5865F2:#57F287><b>✦ Настройки Вебхука Discord ✦</b></gradient>"
+discord-toggle-updated: "<green><b>✔ Настройка Discord обновлена:</b> <yellow>{feature}</yellow> теперь {status}!</green>"
+discord-url-updated: "<green><b>✔ URL вебхука Discord успешно обновлён!</b></green>"
+discord-events-url-updated: "<green><b>✔ URL вебхука событий Discord успешно обновлён!</b></green>"
+discord-mode-updated: "<green><b>✔ Режим пересылки в Discord установлен на: <yellow>{mode}</yellow></b></green>"
+discord-avatar-updated: "<green><b>✔ Провайдер аватаров Discord установлен на: <yellow>{provider}</yellow></b></green>"
+discord-status-header: "<gradient:#5865F2:#57F287><b>═════════ СТАТУС ВЕБХУКА DISCORD ═════════</b></gradient>"
+discord-status-footer: "<gradient:#5865F2:#57F287><b>═══════════════════════════════════════════</b></gradient>"
+discord-role-ping-blocked: "<red><b>[!]</b> Упоминания ролей в Discord заблокированы для безопасности.</red>"
+discord-user-ping-blocked: "<red><b>[!]</b> Упоминания пользователей в Discord заблокированы для безопасности.</red>"
+discord-rate-limited: "<yellow><b>[!]</b> Вы слишком быстро отправляете сообщения в Discord. Отправлено только в игре.</yellow>"
+
+# Admin Setup & Maintenance
+admin-only-players-command: "<red>Эту команду могут выполнять только игроки!</red>"
+admin-welcome-prompt: "<gradient:#FF5555:#FFAA00><b>✦ Мастер Настройки VebaStickers ✦</b></gradient> <gray>Добро пожаловать! Нажмите </gray><gold><click:run_command:'/vsa setup'><b>[⚙ Панель Настройки]</b></click></gold> <gray>или </gray><yellow><click:run_command:'/vsa welcome'><b>[📖 Книга Настройки]</b></click></yellow> <gray>для проверки параметров.</gray>"
+admin-setup-completed: "<green><b>✔ Мастер настройки успешно завершён!</b> Добро пожаловать в VebaStickers.</green>"
+admin-purge-defaults-success: "<green><b>✔ Стандартные стикеры и эмодзи очищены!</b> Резервные копии сохранены.</green>"
+admin-restore-defaults-success: "<green><b>✔ Стандартные стикеры и 60+ эмодзи успешно восстановлены!</b></green>"
+
+# Categories
+categories:
+  smileys:
+    name: "<gradient:#FFE000:#799F0C><b>Смайлики и Лица</b></gradient>"
+    description: "<gray>Классические эмоции и мимика лица</gray>"
+  essentials:
+    name: "<gradient:#FF416C:#FF4B2B><b>Основное и Реакции</b></gradient>"
+    description: "<gray>Огонь, сердца, черепа и иконки реакций</gray>"
+  minecraft:
+    name: "<gradient:#56CCF2:#2F80ED><b>Minecraft и RPG</b></gradient>"
+    description: "<gray>Алмазы, мечи, щиты и игровые значки</gray>"
+  memes:
+    name: "<gradient:#11998E:#38EF7D><b>Мемы и Игры</b></gradient>"
+    description: "<gray>Pepe, GigaChad, CatVibe и вирусные мемы</gray>"
+  ranks:
+    name: "<gradient:#F7971E:#FFD200><b>Ранги и Значки</b></gradient>"
+    description: "<gray>VIP, Админ, Корона и статусы игроков</gray>"
+  symbols:
+    name: "<gradient:#A18CD1:#FBC2EB><b>Символы и Стрелки</b></gradient>"
+    description: "<gray>Стрелки, звёзды, ноты и декоративные символы</gray>"
+  cats:
+    name: "<gradient:#FF9966:#FF5E62><b>✦ Котики ✦</b></gradient>"
+    description: "<gray>Милые и смешные стикеры с котиками</gray>"
+  dogs:
+    name: "<gradient:#4E65FF:#92EFFD><b>✦ Собачки ✦</b></gradient>"
+    description: "<gray>Весёлые и игривые стикеры с собачками</gray>"
+  enik_enike:
+    name: "<gradient:#FF758C:#FF7EB3><b>✦ Эник и Энике ✦</b></gradient>"
+    description: "<gray>Очаровательные приключения Эника и Энике</gray>"
+  special_characters:
+    name: "<gradient:#FAD961:#F76B1C><b>✦ Особенное и Персонажи ✦</b></gradient>"
+    description: "<gray>Анимированные и культовые персонажи</gray>"
+
+# Chat Emojis (72 items)
+emojis:
+  smile:
+    name: "<yellow>Улыбка</yellow>"
+  grin:
+    name: "<yellow>Ухмылка</yellow>"
+  laugh:
+    name: "<yellow>Смех</yellow>"
+  joy:
+    name: "<yellow>Слёзы радости</yellow>"
+  sob:
+    name: "<aqua>Рыдания</aqua>"
+  thinking:
+    name: "<yellow>Размышление</yellow>"
+  clown:
+    name: "<red>Клоун</red>"
+  cool:
+    name: "<gold>Крутые очки</gold>"
+  sunglasses:
+    name: "<gold>Солнечные очки</gold>"
+  angry:
+    name: "<red>Злое лицо</red>"
+  wink:
+    name: "<yellow>Подмигивание</yellow>"
+  pleading:
+    name: "<yellow>Умоляющие глаза</yellow>"
+  flushed:
+    name: "<gold>Смущённое лицо</gold>"
+  sleepy:
+    name: "<blue>Сонное лицо</blue>"
+  screaming:
+    name: "<aqua>Крик</aqua>"
+  partying:
+    name: "<gradient:#FF416C:#8A2387>Праздничное лицо</gradient>"
+  fire:
+    name: "<gold>Огонь</gold>"
+  heart:
+    name: "<red>Красное сердце</red>"
+  broken_heart:
+    name: "<dark_red>Разбитое сердце</dark_red>"
+  sparkles:
+    name: "<yellow>Искры</yellow>"
+  "100":
+    name: "<red>Сто очков</red>"
+  skull:
+    name: "<gray>Череп</gray>"
+  check:
+    name: "<green>Галочка</green>"
+  cross:
+    name: "<red>Крестик</red>"
+  star:
+    name: "<yellow>Золотая звезда</yellow>"
+  warning:
+    name: "<gold>Знак предупреждения</gold>"
+  eyes:
+    name: "<white>Глаза</white>"
+  thumbsup:
+    name: "<yellow>Большой палец вверх</yellow>"
+  thumbsdown:
+    name: "<yellow>Большой палец вниз</yellow>"
+  clap:
+    name: "<yellow>Аплодисменты</yellow>"
+  pray:
+    name: "<gold>Молитва</gold>"
+  rocket:
+    name: "<red>Ракета</red>"
+  diamond:
+    name: "<aqua>Алмаз</aqua>"
+  emerald:
+    name: "<green>Изумруд</green>"
+  netherite:
+    name: "<dark_gray>Незеритовый слиток</dark_gray>"
+  gold:
+    name: "<gold>Золотой слиток</gold>"
+  sword:
+    name: "<white>Алмазный меч</white>"
+  pickaxe:
+    name: "<aqua>Алмазная кирка</aqua>"
+  bow:
+    name: "<gold>Лук и стрелы</gold>"
+  shield:
+    name: "<yellow>Боевой щит</yellow>"
+  totem:
+    name: "<yellow>Тотем бессмертия</yellow>"
+  golden_apple:
+    name: "<gold>Золотое яблоко</gold>"
+  creeper:
+    name: "<green>Лицо крипера</green>"
+  heart_pixel:
+    name: "<red>Пиксельное сердце</red>"
+  half_heart:
+    name: "<dark_red>Половина сердца</dark_red>"
+  xp_bottle:
+    name: "<green>Пузырёк опыта</green>"
+  ender_pearl:
+    name: "<dark_aqua>Эндер-жемчуг</dark_aqua>"
+  pepe_kek:
+    name: "<green>Пепе Кек</green>"
+  pepe_sad:
+    name: "<blue>Грустный Пепе</blue>"
+  pepe_clap:
+    name: "<green>Аплодирующий Пепе</green>"
+  gigachad:
+    name: "<gray>Гигачад</gray>"
+  cat_vibe:
+    name: "<yellow>Вайбовый кот</yellow>"
+  doge:
+    name: "<gold>Доге Вау</gold>"
+  popcat:
+    name: "<white>Поп-Кот</white>"
+  rip:
+    name: "<dark_gray>Покойся с миром</dark_gray>"
+  gg:
+    name: "<gold>Хорошая игра (GG)</gold>"
+  f:
+    name: "<red>Нажать F</red>"
+  ez:
+    name: "<green>Легко (EZ)</green>"
+  sus:
+    name: "<red>Подозрительно (SUS)</red>"
+  crown:
+    name: "<gold>Королевская корона</gold>"
+  vip:
+    name: "<green>Значок VIP</green>"
+  mod:
+    name: "<blue>Щит модератора</blue>"
+  admin:
+    name: "<red>Администратор</red>"
+  coin:
+    name: "<gold>Золотая монета</gold>"
+  trophy:
+    name: "<yellow>Кубок чемпиона</yellow>"
+  verified:
+    name: "<aqua>Знак верификации</aqua>"
+  arrow_right:
+    name: "<yellow>Стрелка вправо</yellow>"
+  arrow_left:
+    name: "<yellow>Стрелка влево</yellow>"
+  arrow_up:
+    name: "<yellow>Стрелка вверх</yellow>"
+  lightning:
+    name: "<gold>Молния</gold>"
+  music:
+    name: "<light_purple>Музыкальная нота</light_purple>"
+  bell:
+    name: "<yellow>Колокольчик уведомлений</yellow>"
+
+# Sticker Display Names (71 items)
+stickers:
+  happy_cat:
+    name: "<gradient:#FF9966:#FF5E62>Счастливый котик</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Счастливый котик</b></gradient>"
+      - "<gray>Код: </gray><aqua>:happy_cat:</aqua> <dark_gray>|</dark_gray> <gray>Категория: </gray><yellow>Котики</yellow>"
+      - "<yellow>⭐ Veba Стикер</yellow> <gray>(Нажмите для отправки)</gray>"
+  happy_cat_2:
+    name: "<gradient:#FF9966:#FF5E62>Улыбчивый котик</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Улыбчивый котик</b></gradient>"
+      - "<gray>Код: </gray><aqua>:happy_cat_2:</aqua> <dark_gray>|</dark_gray> <gray>Категория: </gray><yellow>Котики</yellow>"
+      - "<yellow>⭐ Veba Стикер</yellow> <gray>(Нажмите для отправки)</gray>"
+  happy_cat_3:
+    name: "<gradient:#FF9966:#FF5E62>Радостный котик</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Радостный котик</b></gradient>"
+      - "<gray>Код: </gray><aqua>:happy_cat_3:</aqua> <dark_gray>|</dark_gray> <gray>Категория: </gray><yellow>Котики</yellow>"
+      - "<yellow>⭐ Veba Стикер</yellow> <gray>(Нажмите для отправки)</gray>"
+  happy_cat_4:
+    name: "<gradient:#FF9966:#FF5E62>Чиллящий котик</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Чиллящий котик</b></gradient>"
+      - "<gray>Код: </gray><aqua>:happy_cat_4:</aqua> <dark_gray>|</dark_gray> <gray>Категория: </gray><yellow>Котики</yellow>"
+      - "<yellow>⭐ Veba Стикер</yellow> <gray>(Нажмите для отправки)</gray>"
+  angry_cat:
+    name: "<gradient:#FF9966:#FF5E62>Злой котик</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Злой котик</b></gradient>"
+      - "<gray>Код: </gray><aqua>:angry_cat:</aqua> <dark_gray>|</dark_gray> <gray>Категория: </gray><yellow>Котики</yellow>"
+      - "<yellow>⭐ Veba Стикер</yellow> <gray>(Нажмите для отправки)</gray>"
+  angry_cat_2:
+    name: "<gradient:#FF9966:#FF5E62>Шипящий котик</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Шипящий котик</b></gradient>"
+      - "<gray>Код: </gray><aqua>:angry_cat_2:</aqua> <dark_gray>|</dark_gray> <gray>Категория: </gray><yellow>Котики</yellow>"
+      - "<yellow>⭐ Veba Стикер</yellow> <gray>(Нажмите для отправки)</gray>"
+  angry_cat_3:
+    name: "<gradient:#FF9966:#FF5E62>Разъярённый котик</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Разъярённый котик</b></gradient>"
+      - "<gray>Код: </gray><aqua>:angry_cat_3:</aqua> <dark_gray>|</dark_gray> <gray>Категория: </gray><yellow>Котики</yellow>"
+      - "<yellow>⭐ Veba Стикер</yellow> <gray>(Нажмите для отправки)</gray>"
+  angry_cat_4:
+    name: "<gradient:#FF9966:#FF5E62>Царапающий котик</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Царапающий котик</b></gradient>"
+      - "<gray>Код: </gray><aqua>:angry_cat_4:</aqua> <dark_gray>|</dark_gray> <gray>Категория: </gray><yellow>Котики</yellow>"
+      - "<yellow>⭐ Veba Стикер</yellow> <gray>(Нажмите для отправки)</gray>"
+  crying_cat_1:
+    name: "<gradient:#FF9966:#FF5E62>Плачущий котёнок</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Плачущий котёнок</b></gradient>"
+      - "<gray>Код: </gray><aqua>:crying_cat_1:</aqua> <dark_gray>|</dark_gray> <gray>Категория: </gray><yellow>Котики</yellow>"
+      - "<yellow>⭐ Veba Стикер</yellow> <gray>(Нажмите для отправки)</gray>"
+  crying_cat_2:
+    name: "<gradient:#FF9966:#FF5E62>Всхлипывающий котик</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Всхлипывающий котик</b></gradient>"
+      - "<gray>Код: </gray><aqua>:crying_cat_2:</aqua> <dark_gray>|</dark_gray> <gray>Категория: </gray><yellow>Котики</yellow>"
+      - "<yellow>⭐ Veba Стикер</yellow> <gray>(Нажмите для отправки)</gray>"
+  crying_cat_3:
+    name: "<gradient:#FF9966:#FF5E62>Слезливый котик</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Слезливый котик</b></gradient>"
+      - "<gray>Код: </gray><aqua>:crying_cat_3:</aqua> <dark_gray>|</dark_gray> <gray>Категория: </gray><yellow>Котики</yellow>"
+      - "<yellow>⭐ Veba Стикер</yellow> <gray>(Нажмите для отправки)</gray>"
+  love_cat_1:
+    name: "<gradient:#FF9966:#FF5E62>Котик с сердечками</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Котик с сердечками</b></gradient>"
+      - "<gray>Код: </gray><aqua>:love_cat_1:</aqua> <dark_gray>|</dark_gray> <gray>Категория: </gray><yellow>Котики</yellow>"
+      - "<yellow>⭐ Veba Стикер</yellow> <gray>(Нажмите для отправки)</gray>"
+  love_cat_2:
+    name: "<gradient:#FF9966:#FF5E62>Влюблённый котик</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Влюблённый котик</b></gradient>"
+      - "<gray>Код: </gray><aqua>:love_cat_2:</aqua> <dark_gray>|</dark_gray> <gray>Категория: </gray><yellow>Котики</yellow>"
+      - "<yellow>⭐ Veba Стикер</yellow> <gray>(Нажмите для отправки)</gray>"
+  love_cat_3:
+    name: "<gradient:#FF9966:#FF5E62>Обнимающий котик</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Обнимающий котик</b></gradient>"
+      - "<gray>Код: </gray><aqua>:love_cat_3:</aqua> <dark_gray>|</dark_gray> <gray>Категория: </gray><yellow>Котики</yellow>"
+      - "<yellow>⭐ Veba Стикер</yellow> <gray>(Нажмите для отправки)</gray>"
+  love_cat_4:
+    name: "<gradient:#FF9966:#FF5E62>Котик с поцелуем</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Котик с поцелуем</b></gradient>"
+      - "<gray>Код: </gray><aqua>:love_cat_4:</aqua> <dark_gray>|</dark_gray> <gray>Категория: </gray><yellow>Котики</yellow>"
+      - "<yellow>⭐ Veba Стикер</yellow> <gray>(Нажмите для отправки)</gray>"
+  love_cat_5:
+    name: "<gradient:#FF9966:#FF5E62>Романтичный котик</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Романтичный котик</b></gradient>"
+      - "<gray>Код: </gray><aqua>:love_cat_5:</aqua> <dark_gray>|</dark_gray> <gray>Категория: </gray><yellow>Котики</yellow>"
+      - "<yellow>⭐ Veba Стикер</yellow> <gray>(Нажмите для отправки)</gray>"
+  sad_cat_1:
+    name: "<gradient:#FF9966:#FF5E62>Опустошённый котик</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Опустошённый котик</b></gradient>"
+      - "<gray>Код: </gray><aqua>:sad_cat_1:</aqua> <dark_gray>|</dark_gray> <gray>Категория: </gray><yellow>Котики</yellow>"
+      - "<yellow>⭐ Veba Стикер</yellow> <gray>(Нажмите для отправки)</gray>"
+  sad_cat_2:
+    name: "<gradient:#FF9966:#FF5E62>Тоскующий котик</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Тоскующий котик</b></gradient>"
+      - "<gray>Код: </gray><aqua>:sad_cat_2:</aqua> <dark_gray>|</dark_gray> <gray>Категория: </gray><yellow>Котики</yellow>"
+      - "<yellow>⭐ Veba Стикер</yellow> <gray>(Нажмите для отправки)</gray>"
+  sad_cat_3:
+    name: "<gradient:#FF9966:#FF5E62>Одинокий котик</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Одинокий котик</b></gradient>"
+      - "<gray>Код: </gray><aqua>:sad_cat_3:</aqua> <dark_gray>|</dark_gray> <gray>Категория: </gray><yellow>Котики</yellow>"
+      - "<yellow>⭐ Veba Стикер</yellow> <gray>(Нажмите для отправки)</gray>"
+  sad_cat_4:
+    name: "<gradient:#FF9966:#FF5E62>Меланхоличный котик</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Меланхоличный котик</b></gradient>"
+      - "<gray>Код: </gray><aqua>:sad_cat_4:</aqua> <dark_gray>|</dark_gray> <gray>Категория: </gray><yellow>Котики</yellow>"
+      - "<yellow>⭐ Veba Стикер</yellow> <gray>(Нажмите для отправки)</gray>"
+  sad_cat_5:
+    name: "<gradient:#FF9966:#FF5E62>Задумчиво-грустный котик</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Задумчиво-грустный котик</b></gradient>"
+      - "<gray>Код: </gray><aqua>:sad_cat_5:</aqua> <dark_gray>|</dark_gray> <gray>Категория: </gray><yellow>Котики</yellow>"
+      - "<yellow>⭐ Veba Стикер</yellow> <gray>(Нажмите для отправки)</gray>"
+  sad_cat_6:
+    name: "<gradient:#FF9966:#FF5E62>Котик с влажными глазками</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Котик с влажными глазками</b></gradient>"
+      - "<gray>Код: </gray><aqua>:sad_cat_6:</aqua> <dark_gray>|</dark_gray> <gray>Категория: </gray><yellow>Котики</yellow>"
+      - "<yellow>⭐ Veba Стикер</yellow> <gray>(Нажмите для отправки)</gray>"
+  surprised_cat_1:
+    name: "<gradient:#FF9966:#FF5E62>Шокированный котик</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Шокированный котик</b></gradient>"
+      - "<gray>Код: </gray><aqua>:surprised_cat_1:</aqua> <dark_gray>|</dark_gray> <gray>Категория: </gray><yellow>Котики</yellow>"
+      - "<yellow>⭐ Veba Стикер</yellow> <gray>(Нажмите для отправки)</gray>"
+  surprised_cat_2:
+    name: "<gradient:#FF9966:#FF5E62>Глазастый котик</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Глазастый котик</b></gradient>"
+      - "<gray>Код: </gray><aqua>:surprised_cat_2:</aqua> <dark_gray>|</dark_gray> <gray>Категория: </gray><yellow>Котики</yellow>"
+      - "<yellow>⭐ Veba Стикер</yellow> <gray>(Нажмите для отправки)</gray>"
+  surprised_cat_3:
+    name: "<gradient:#FF9966:#FF5E62>Онемевший котик</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Онемевший котик</b></gradient>"
+      - "<gray>Код: </gray><aqua>:surprised_cat_3:</aqua> <dark_gray>|</dark_gray> <gray>Категория: </gray><yellow>Котики</yellow>"
+      - "<yellow>⭐ Veba Стикер</yellow> <gray>(Нажмите для отправки)</gray>"
+  surprised_cat_4:
+    name: "<gradient:#FF9966:#FF5E62>Ошеломлённый котик</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Ошеломлённый котик</b></gradient>"
+      - "<gray>Код: </gray><aqua>:surprised_cat_4:</aqua> <dark_gray>|</dark_gray> <gray>Категория: </gray><yellow>Котики</yellow>"
+      - "<yellow>⭐ Veba Стикер</yellow> <gray>(Нажмите для отправки)</gray>"
+  blushing_cat_1:
+    name: "<gradient:#FF9966:#FF5E62>Застенчивый котёнок</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Застенчивый котёнок</b></gradient>"
+      - "<gray>Код: </gray><aqua>:blushing_cat_1:</aqua> <dark_gray>|</dark_gray> <gray>Категория: </gray><yellow>Котики</yellow>"
+      - "<yellow>⭐ Veba Стикер</yellow> <gray>(Нажмите для отправки)</gray>"
+  blushing_cat_2:
+    name: "<gradient:#FF9966:#FF5E62>Смущённый котик</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Смущённый котик</b></gradient>"
+      - "<gray>Код: </gray><aqua>:blushing_cat_2:</aqua> <dark_gray>|</dark_gray> <gray>Категория: </gray><yellow>Котики</yellow>"
+      - "<yellow>⭐ Veba Стикер</yellow> <gray>(Нажмите для отправки)</gray>"
+  bouquet_cat:
+    name: "<gradient:#FF9966:#FF5E62>Котик с букетом</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Котик с букетом</b></gradient>"
+      - "<gray>Код: </gray><aqua>:bouquet_cat:</aqua> <dark_gray>|</dark_gray> <gray>Категория: </gray><yellow>Котики</yellow>"
+      - "<yellow>⭐ Veba Стикер</yellow> <gray>(Нажмите для отправки)</gray>"
+  peeking_cat:
+    name: "<gradient:#FF9966:#FF5E62>Выглядывающий котик</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Выглядывающий котик</b></gradient>"
+      - "<gray>Код: </gray><aqua>:peeking_cat:</aqua> <dark_gray>|</dark_gray> <gray>Категория: </gray><yellow>Котики</yellow>"
+      - "<yellow>⭐ Veba Стикер</yellow> <gray>(Нажмите для отправки)</gray>"
+  diplomat_cat:
+    name: "<gradient:#FF9966:#FF5E62>Кот-дипломат</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Кот-дипломат</b></gradient>"
+      - "<gray>Код: </gray><aqua>:diplomat_cat:</aqua> <dark_gray>|</dark_gray> <gray>Категория: </gray><yellow>Котики</yellow>"
+      - "<yellow>⭐ Veba Стикер</yellow> <gray>(Нажмите для отправки)</gray>"
+  thinking_cat:
+    name: "<gradient:#FF9966:#FF5E62>Кот-философ</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Кот-философ</b></gradient>"
+      - "<gray>Код: </gray><aqua>:thinking_cat:</aqua> <dark_gray>|</dark_gray> <gray>Категория: </gray><yellow>Котики</yellow>"
+      - "<yellow>⭐ Veba Стикер</yellow> <gray>(Нажмите для отправки)</gray>"
+  red_cat:
+    name: "<gradient:#FF9966:#FF5E62>Огненно-рыжий кот</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Огненно-рыжий кот</b></gradient>"
+      - "<gray>Код: </gray><aqua>:red_cat:</aqua> <dark_gray>|</dark_gray> <gray>Категория: </gray><yellow>Котики</yellow>"
+      - "<yellow>⭐ Veba Стикер</yellow> <gray>(Нажмите для отправки)</gray>"
+  glance_cat:
+    name: "<gradient:#FF9966:#FF5E62>Котик с косым взглядом</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Котик с косым взглядом</b></gradient>"
+      - "<gray>Код: </gray><aqua>:glance_cat:</aqua> <dark_gray>|</dark_gray> <gray>Категория: </gray><yellow>Котики</yellow>"
+      - "<yellow>⭐ Veba Стикер</yellow> <gray>(Нажмите для отправки)</gray>"
+  waking_cat:
+    name: "<gradient:#FF9966:#FF5E62>Заспанный котик</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Заспанный котик</b></gradient>"
+      - "<gray>Код: </gray><aqua>:waking_cat:</aqua> <dark_gray>|</dark_gray> <gray>Категория: </gray><yellow>Котики</yellow>"
+      - "<yellow>⭐ Veba Стикер</yellow> <gray>(Нажмите для отправки)</gray>"
+  xs_cat:
+    name: "<gradient:#FF9966:#FF5E62>Карманный котёнок</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Карманный котёнок</b></gradient>"
+      - "<gray>Код: </gray><aqua>:xs_cat:</aqua> <dark_gray>|</dark_gray> <gray>Категория: </gray><yellow>Котики</yellow>"
+      - "<yellow>⭐ Veba Стикер</yellow> <gray>(Нажмите для отправки)</gray>"
+  screaming_cat:
+    name: "<gradient:#FF9966:#FF5E62>Кричащий в панике котик</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Кричащий в панике котик</b></gradient>"
+      - "<gray>Код: </gray><aqua>:screaming_cat:</aqua> <dark_gray>|</dark_gray> <gray>Категория: </gray><yellow>Котики</yellow>"
+      - "<yellow>⭐ Veba Стикер</yellow> <gray>(Нажмите для отправки)</gray>"
+  staring_dog:
+    name: "<gradient:#4E65FF:#92EFFD>Пристальный пёс</gradient>"
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>Пристальный пёс</b></gradient>"
+      - "<gray>Код: </gray><aqua>:staring_dog:</aqua> <dark_gray>|</dark_gray> <gray>Категория: </gray><yellow>Собачки</yellow>"
+      - "<yellow>⭐ Veba Стикер</yellow> <gray>(Нажмите для отправки)</gray>"
+  biting_dog:
+    name: "<gradient:#4E65FF:#92EFFD>Кусачий щенок</gradient>"
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>Кусачий щенок</b></gradient>"
+      - "<gray>Код: </gray><aqua>:biting_dog:</aqua> <dark_gray>|</dark_gray> <gray>Категория: </gray><yellow>Собачки</yellow>"
+      - "<yellow>⭐ Veba Стикер</yellow> <gray>(Нажмите для отправки)</gray>"
+  calling_dog:
+    name: "<gradient:#4E65FF:#92EFFD>Пёс у телефона</gradient>"
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>Пёс у телефона</b></gradient>"
+      - "<gray>Код: </gray><aqua>:calling_dog:</aqua> <dark_gray>|</dark_gray> <gray>Категория: </gray><yellow>Собачки</yellow>"
+      - "<yellow>⭐ Veba Стикер</yellow> <gray>(Нажмите для отправки)</gray>"
+  halay_dog:
+    name: "<gradient:#4E65FF:#92EFFD>Танцующий пёс</gradient>"
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>Танцующий пёс</b></gradient>"
+      - "<gray>Код: </gray><aqua>:halay_dog:</aqua> <dark_gray>|</dark_gray> <gray>Категория: </gray><yellow>Собачки</yellow>"
+      - "<yellow>⭐ Veba Стикер</yellow> <gray>(Нажмите для отправки)</gray>"
+  scared_dog:
+    name: "<gradient:#4E65FF:#92EFFD>Испуганный щенок</gradient>"
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>Испуганный щенок</b></gradient>"
+      - "<gray>Код: </gray><aqua>:scared_dog:</aqua> <dark_gray>|</dark_gray> <gray>Категория: </gray><yellow>Собачки</yellow>"
+      - "<yellow>⭐ Veba Стикер</yellow> <gray>(Нажмите для отправки)</gray>"
+  maddening_dog:
+    name: "<gradient:#4E65FF:#92EFFD>Пёс-тролль</gradient>"
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>Пёс-тролль</b></gradient>"
+      - "<gray>Код: </gray><aqua>:maddening_dog:</aqua> <dark_gray>|</dark_gray> <gray>Категория: </gray><yellow>Собачки</yellow>"
+      - "<yellow>⭐ Veba Стикер</yellow> <gray>(Нажмите для отправки)</gray>"
+  angry_dog_1:
+    name: "<gradient:#4E65FF:#92EFFD>Рычащий пёс</gradient>"
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>Рычащий пёс</b></gradient>"
+      - "<gray>Код: </gray><aqua>:angry_dog_1:</aqua> <dark_gray>|</dark_gray> <gray>Категория: </gray><yellow>Собачки</yellow>"
+      - "<yellow>⭐ Veba Стикер</yellow> <gray>(Нажмите для отправки)</gray>"
+  angry_dog_2:
+    name: "<gradient:#4E65FF:#92EFFD>Оскалившийся пёс</gradient>"
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>Оскалившийся пёс</b></gradient>"
+      - "<gray>Код: </gray><aqua>:angry_dog_2:</aqua> <dark_gray>|</dark_gray> <gray>Категория: </gray><yellow>Собачки</yellow>"
+      - "<yellow>⭐ Veba Стикер</yellow> <gray>(Нажмите для отправки)</gray>"
+  blushing_dog:
+    name: "<gradient:#4E65FF:#92EFFD>Смущённый щенок</gradient>"
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>Смущённый щенок</b></gradient>"
+      - "<gray>Код: </gray><aqua>:blushing_dog:</aqua> <dark_gray>|</dark_gray> <gray>Категория: </gray><yellow>Собачки</yellow>"
+      - "<yellow>⭐ Veba Стикер</yellow> <gray>(Нажмите для отправки)</gray>"
+  sad_dog_1:
+    name: "<gradient:#4E65FF:#92EFFD>Грустный щенок</gradient>"
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>Грустный щенок</b></gradient>"
+      - "<gray>Код: </gray><aqua>:sad_dog_1:</aqua> <dark_gray>|</dark_gray> <gray>Категория: </gray><yellow>Собачки</yellow>"
+      - "<yellow>⭐ Veba Стикер</yellow> <gray>(Нажмите для отправки)</gray>"
+  sad_dog_2:
+    name: "<gradient:#4E65FF:#92EFFD>Пёс с разбитым сердцем</gradient>"
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>Пёс с разбитым сердцем</b></gradient>"
+      - "<gray>Код: </gray><aqua>:sad_dog_2:</aqua> <dark_gray>|</dark_gray> <gray>Категория: </gray><yellow>Собачки</yellow>"
+      - "<yellow>⭐ Veba Стикер</yellow> <gray>(Нажмите для отправки)</gray>"
+  surprised_dog_1:
+    name: "<gradient:#4E65FF:#92EFFD>Озадаченный пёс</gradient>"
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>Озадаченный пёс</b></gradient>"
+      - "<gray>Код: </gray><aqua>:surprised_dog_1:</aqua> <dark_gray>|</dark_gray> <gray>Категория: </gray><yellow>Собачки</yellow>"
+      - "<yellow>⭐ Veba Стикер</yellow> <gray>(Нажмите для отправки)</gray>"
+  surprised_dog_2:
+    name: "<gradient:#4E65FF:#92EFFD>Оцепенелый пёс</gradient>"
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>Оцепенелый пёс</b></gradient>"
+      - "<gray>Код: </gray><aqua>:surprised_dog_2:</aqua> <dark_gray>|</dark_gray> <gray>Категория: </gray><yellow>Собачки</yellow>"
+      - "<yellow>⭐ Veba Стикер</yellow> <gray>(Нажмите для отправки)</gray>"
+  surprised_dog_3:
+    name: "<gradient:#4E65FF:#92EFFD>Широкоглазый щенок</gradient>"
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>Широкоглазый щенок</b></gradient>"
+      - "<gray>Код: </gray><aqua>:surprised_dog_3:</aqua> <dark_gray>|</dark_gray> <gray>Категория: </gray><yellow>Собачки</yellow>"
+      - "<yellow>⭐ Veba Стикер</yellow> <gray>(Нажмите для отправки)</gray>"
+  surprised_dog_4:
+    name: "<gradient:#4E65FF:#92EFFD>Вздрогнувший пёс</gradient>"
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>Вздрогнувший пёс</b></gradient>"
+      - "<gray>Код: </gray><aqua>:surprised_dog_4:</aqua> <dark_gray>|</dark_gray> <gray>Категория: </gray><yellow>Собачки</yellow>"
+      - "<yellow>⭐ Veba Стикер</yellow> <gray>(Нажмите для отправки)</gray>"
+  surprised_dog_5:
+    name: "<gradient:#4E65FF:#92EFFD>Изумлённый пёс</gradient>"
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>Изумлённый пёс</b></gradient>"
+      - "<gray>Код: </gray><aqua>:surprised_dog_5:</aqua> <dark_gray>|</dark_gray> <gray>Категория: </gray><yellow>Собачки</yellow>"
+      - "<yellow>⭐ Veba Стикер</yellow> <gray>(Нажмите для отправки)</gray>"
+  surprised_dog_6:
+    name: "<gradient:#4E65FF:#92EFFD>Ошеломлённый пёс</gradient>"
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>Ошеломлённый пёс</b></gradient>"
+      - "<gray>Код: </gray><aqua>:surprised_dog_6:</aqua> <dark_gray>|</dark_gray> <gray>Категория: </gray><yellow>Собачки</yellow>"
+      - "<yellow>⭐ Veba Стикер</yellow> <gray>(Нажмите для отправки)</gray>"
+  enik:
+    name: "<gradient:#FF758C:#FF7EB3>Милый Эник</gradient>"
+    hover-text:
+      - "<gradient:#FF758C:#FF7EB3><b>Милый Эник</b></gradient>"
+      - "<gray>Код: </gray><aqua>:enik:</aqua> <dark_gray>|</dark_gray> <gray>Категория: </gray><yellow>Эник и Энике</yellow>"
+      - "<yellow>⭐ Veba Стикер</yellow> <gray>(Нажмите для отправки)</gray>"
+  enike:
+    name: "<gradient:#FF758C:#FF7EB3>Прелестная Энике</gradient>"
+    hover-text:
+      - "<gradient:#FF758C:#FF7EB3><b>Прелестная Энике</b></gradient>"
+      - "<gray>Код: </gray><aqua>:enike:</aqua> <dark_gray>|</dark_gray> <gray>Категория: </gray><yellow>Эник и Энике</yellow>"
+      - "<yellow>⭐ Veba Стикер</yellow> <gray>(Нажмите для отправки)</gray>"
+  enik_ve_enike:
+    name: "<gradient:#FF758C:#FF7EB3>Эник и Энике Истинная любовь</gradient>"
+    hover-text:
+      - "<gradient:#FF758C:#FF7EB3><b>Эник и Энике Истинная любовь</b></gradient>"
+      - "<gray>Код: </gray><aqua>:enik_ve_enike:</aqua> <dark_gray>|</dark_gray> <gray>Категория: </gray><yellow>Эник и Энике</yellow>"
+      - "<yellow>⭐ Veba Стикер</yellow> <gray>(Нажмите для отправки)</gray>"
+  enik_ve_enike_nisan:
+    name: "<gradient:#FF758C:#FF7EB3>Эник и Энике Помолвка</gradient>"
+    hover-text:
+      - "<gradient:#FF758C:#FF7EB3><b>Эник и Энике Помолвка</b></gradient>"
+      - "<gray>Код: </gray><aqua>:enik_ve_enike_nisan:</aqua> <dark_gray>|</dark_gray> <gray>Категория: </gray><yellow>Эник и Энике</yellow>"
+      - "<yellow>⭐ Veba Стикер</yellow> <gray>(Нажмите для отправки)</gray>"
+  enik_ve_enike_cocuk:
+    name: "<gradient:#FF758C:#FF7EB3>Эник и Энике Малыш</gradient>"
+    hover-text:
+      - "<gradient:#FF758C:#FF7EB3><b>Эник и Энике Малыш</b></gradient>"
+      - "<gray>Код: </gray><aqua>:enik_ve_enike_cocuk:</aqua> <dark_gray>|</dark_gray> <gray>Категория: </gray><yellow>Эник и Энике</yellow>"
+      - "<yellow>⭐ Veba Стикер</yellow> <gray>(Нажмите для отправки)</gray>"
+  enik_ve_enike_cocuklar:
+    name: "<gradient:#FF758C:#FF7EB3>Эник и Энике Счастливая семья</gradient>"
+    hover-text:
+      - "<gradient:#FF758C:#FF7EB3><b>Эник и Энике Счастливая семья</b></gradient>"
+      - "<gray>Код: </gray><aqua>:enik_ve_enike_cocuklar:</aqua> <dark_gray>|</dark_gray> <gray>Категория: </gray><yellow>Эник и Энике</yellow>"
+      - "<yellow>⭐ Veba Стикер</yellow> <gray>(Нажмите для отправки)</gray>"
+  patrick:
+    name: "<gradient:#FAD961:#F76B1C>Патрик Стар</gradient>"
+    hover-text:
+      - "<gradient:#FAD961:#F76B1C><b>Патрик Стар</b></gradient>"
+      - "<gray>Код: </gray><aqua>:patrick:</aqua> <dark_gray>|</dark_gray> <gray>Категория: </gray><yellow>Особенное и Мемы</yellow>"
+      - "<yellow>⭐ Veba Стикер</yellow> <gray>(Нажмите для отправки)</gray>"
+  flirty_bee:
+    name: "<gradient:#FAD961:#F76B1C>Кокетливая пчёлка</gradient>"
+    hover-text:
+      - "<gradient:#FAD961:#F76B1C><b>Кокетливая пчёлка</b></gradient>"
+      - "<gray>Код: </gray><aqua>:flirty_bee:</aqua> <dark_gray>|</dark_gray> <gray>Категория: </gray><yellow>Особенное и Мемы</yellow>"
+      - "<yellow>⭐ Veba Стикер</yellow> <gray>(Нажмите для отправки)</gray>"
+  lashed_bee:
+    name: "<gradient:#FAD961:#F76B1C>Гламурная пчёлка с ресницами</gradient>"
+    hover-text:
+      - "<gradient:#FAD961:#F76B1C><b>Гламурная пчёлка с ресницами</b></gradient>"
+      - "<gray>Код: </gray><aqua>:lashed_bee:</aqua> <dark_gray>|</dark_gray> <gray>Категория: </gray><yellow>Особенное и Мемы</yellow>"
+      - "<yellow>⭐ Veba Стикер</yellow> <gray>(Нажмите для отправки)</gray>"
+  aykut_fan:
+    name: "<gradient:#FAD961:#F76B1C>Айкут Любовь к вентилятору</gradient>"
+    hover-text:
+      - "<gradient:#FAD961:#F76B1C><b>Айкут Любовь к вентилятору</b></gradient>"
+      - "<gray>Код: </gray><aqua>:aykut_fan:</aqua> <dark_gray>|</dark_gray> <gray>Категория: </gray><yellow>Особенное и Мемы</yellow>"
+      - "<yellow>⭐ Veba Стикер</yellow> <gray>(Нажмите для отправки)</gray>"
+  hamster_myshyla:
+    name: "<gradient:#FAD961:#F76B1C>Пухлый хомяк Мышила</gradient>"
+    hover-text:
+      - "<gradient:#FAD961:#F76B1C><b>Пухлый хомяк Мышила</b></gradient>"
+      - "<gray>Код: </gray><aqua>:hamster_myshyla:</aqua> <dark_gray>|</dark_gray> <gray>Категория: </gray><yellow>Особенное и Мемы</yellow>"
+      - "<yellow>⭐ Veba Стикер</yellow> <gray>(Нажмите для отправки)</gray>"
+  theodore:
+    name: "<gradient:#FAD961:#F76B1C>Мудрый Теодор</gradient>"
+    hover-text:
+      - "<gradient:#FAD961:#F76B1C><b>Мудрый Теодор</b></gradient>"
+      - "<gray>Код: </gray><aqua>:theodore:</aqua> <dark_gray>|</dark_gray> <gray>Категория: </gray><yellow>Особенное и Мемы</yellow>"
+      - "<yellow>⭐ Veba Стикер</yellow> <gray>(Нажмите для отправки)</gray>"
+  off_mood:
+    name: "<gradient:#FAD961:#F76B1C>Усталый вздох</gradient>"
+    hover-text:
+      - "<gradient:#FAD961:#F76B1C><b>Усталый вздох</b></gradient>"
+      - "<gray>Код: </gray><aqua>:off_mood:</aqua> <dark_gray>|</dark_gray> <gray>Категория: </gray><yellow>Особенное и Мемы</yellow>"
+      - "<yellow>⭐ Veba Стикер</yellow> <gray>(Нажмите для отправки)</gray>"
+  angry_rage:
+    name: "<gradient:#FAD961:#F76B1C>Режим ярости</gradient>"
+    hover-text:
+      - "<gradient:#FAD961:#F76B1C><b>Режим ярости</b></gradient>"
+      - "<gray>Код: </gray><aqua>:angry_rage:</aqua> <dark_gray>|</dark_gray> <gray>Категория: </gray><yellow>Особенное и Мемы</yellow>"
+      - "<yellow>⭐ Veba Стикер</yellow> <gray>(Нажмите для отправки)</gray>"
+  blushing_1:
+    name: "<gradient:#FAD961:#F76B1C>Застенчивый румянец</gradient>"
+    hover-text:
+      - "<gradient:#FAD961:#F76B1C><b>Застенчивый румянец</b></gradient>"
+      - "<gray>Код: </gray><aqua>:blushing_1:</aqua> <dark_gray>|</dark_gray> <gray>Категория: </gray><yellow>Особенное и Мемы</yellow>"
+      - "<yellow>⭐ Veba Стикер</yellow> <gray>(Нажмите для отправки)</gray>"
+  blushing_2:
+    name: "<gradient:#FAD961:#F76B1C>Кокетливый румянец</gradient>"
+    hover-text:
+      - "<gradient:#FAD961:#F76B1C><b>Кокетливый румянец</b></gradient>"
+      - "<gray>Код: </gray><aqua>:blushing_2:</aqua> <dark_gray>|</dark_gray> <gray>Категория: </gray><yellow>Особенное и Мемы</yellow>"
+      - "<yellow>⭐ Veba Стикер</yellow> <gray>(Нажмите для отправки)</gray>"
+  inci_osurdu:
+    name: "<gradient:#FAD961:#F76B1C>Inci Классический мем</gradient>"
+    hover-text:
+      - "<gradient:#FAD961:#F76B1C><b>Inci Классический мем</b></gradient>"
+      - "<gray>Код: </gray><aqua>:inci_osurdu:</aqua> <dark_gray>|</dark_gray> <gray>Категория: </gray><yellow>Особенное и Мемы</yellow>"
+      - "<yellow>⭐ Veba Стикер</yellow> <gray>(Нажмите для отправки)</gray>"
+
+# Emoji Picker GUI Components
+emoji-gui:
+  title: "<gradient:#FFE000:#799F0C><b>✦ Каталог Эмодзи ✦</b></gradient>"
+  tab-all: "<gold><b>✦ Все Эмодзи</b></gold>"
+  cat-lore:
+    - "<dark_gray>Категория: <white>{category}</white></dark_gray>"
+    - "<yellow>Нажмите для фильтрации по категории.</yellow>"
+  switch-stickers: "<gradient:#FF5555:#FFAA00><b>Перейти к Стикерам ➔</b></gradient>"
+  switch-lore:
+    - "<gray>Просмотр полноразмерных HD-стикеров</gray>"
+    - "<gray>в режиме галереи витрины.</gray>"
+    - "<yellow>Нажмите для перехода!</yellow>"
+  available: "<green>✔ Доступно</green>"
+  locked: "<red>✖ Заблокировано (Нужны права)</red>"
+  click-suggest: "<yellow>Левый клик: <gray>Вставить в чат</gray></yellow>"
+  click-send: "<green>▶ Левый клик: Отправить в чат</green>"
+  shift-send: "<aqua>▶ Shift + Левый клик: Отправить (Оставить открытым)</aqua>"
+  right-suggest: "<yellow>▶ Правый клик: Добавить в строку чата</yellow>"
+  suggest-hint: "<gray>(Нажмите, чтобы добавить в чат): </gray>"
+  suggest-button: "<yellow><click:suggest_command:'{code} '>[✏ Добавить]</click></yellow>"
+  previous-page: "<yellow>« Предыдущая страница</yellow>"
+  next-page: "<yellow>Следующая страница »</yellow>"
+  page-info: "<gold>Страница {current} / {total}</gold>"
+  total-emojis: "<gray>Всего {count} Эмодзи</gray>"
+  close: "<red>Закрыть меню</red>"
+
+# Emoji Command Messages
+emoji-cmd:
+  only-players: "<red>Эта команда доступна только игрокам!</red>"
+  search-usage: "<red>Использование: </red><yellow>/emoji search <запрос></yellow>"
+  send-usage: "<red>Использование: </red><yellow>/emoji send <код/id></yellow>"
+  search-no-match: "<red>Подходящие эмодзи не найдены: </red><yellow>{query}</yellow>"
+  search-header: "<gradient:#FFE000:#799F0C><b>✦ Найденные Эмодзи ({count}) ✦</b></gradient>"
+  search-click-hint: "<yellow>Нажмите, чтобы вставить код в чат</yellow>"
+  list-header: "<gradient:#FFE000:#799F0C><b>✦ Всего доступно {count} Эмодзи ✦</b></gradient>"
+  help-header: "<gradient:#FFE000:#799F0C><b>✦ VebaStickers и Эмодзи ✦</b></gradient>"
+  help-gui: "<yellow>/emoji</yellow> <gray>- Открыть меню выбора эмодзи</gray>"
+  help-send: "<yellow>/emoji send <код/id></yellow> <gray>- Отправить эмодзи прямо в чат</gray>"
+  help-search: "<yellow>/emoji search <запрос></yellow> <gray>- Поиск эмодзи по названию или коду</gray>"
+  help-list: "<yellow>/emoji list</yellow> <gray>- Список всех эмодзи с кликабельным выбором</gray>"
+  help-cat: "<yellow>/emoji <категория></yellow> <gray>- Открыть определённую категорию</gray>"

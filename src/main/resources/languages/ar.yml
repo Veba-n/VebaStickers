@@ -1,0 +1,1030 @@
+# ================================================================
+#               VebaStickers - حزمة اللغة العربية (ar.yml)
+# ================================================================
+# تدعم وسوم MiniMessage (<gradient>, <color>, <bold>, إلخ) والمتغيرات.
+
+prefix: "<gradient:#FF5555:#FFAA00><b>[✦ VebaStickers ✦]</b></gradient> "
+
+# رسائل اللاعب والدردشة
+no-permission: "<red>ليس لديك الإذن لتنفيذ هذا الأمر أو استخدام هذه الميزة!</red>"
+sticker-no-permission: "<red><b>[!]</b> تحتاج إلى إذن <gold>{permission}</gold> لإرسال <yellow>{sticker}</yellow>!</red>"
+cooldown-active: "<red><b>[!]</b> يرجى الانتظار <yellow>{time}</yellow> ثانية قبل إرسال ملصق آخر.</red>"
+max-limit-reached: "<red><b>[!]</b> يمكنك إرسال <yellow>{max}</yellow> ملصقات كحد أقصى في رسالة واحدة!</red>"
+sticker-sent: "<green>تم إرسال الملصق: <white>{sticker}</white></green>"
+sticker-not-found: "<red>الملصق غير موجود: <yellow>{name}</yellow></red>"
+category-not-found: "<red>الفئة غير موجودة: <yellow>{category}</yellow></red>"
+toggle-enabled: "<green>تم <b>تفعيل</b> المؤثرات الصوتية والبصرية للملصقات.</green>"
+toggle-disabled: "<yellow>تم <b>تعطيل</b> المؤثرات الصوتية والبصرية للملصقات.</yellow>"
+language-changed: "<green>تم تغيير لغتك إلى <white>{lang}</white>!</green>"
+player-lang-set: "<green>تم تحديث تفضيل اللغة الخاص بك إلى <white>{lang}</white>!</green>"
+player-not-found: "<red>اللاعب غير موجود!</red>"
+only-players: "<red>اللاعبون داخل اللعبة فقط يمكنهم استخدام هذا الأمر!</red>"
+banned-message: "<red>تم تعليق استخدامك للملصقات!</red> <gray>(السبب: {reason} | المتبقي: {time})</gray>"
+ban-time-minutes: "{minutes} دقيقة"
+ban-time-permanent: "دائم"
+ban-time-expired: "منتهي"
+ban-default-reason: "استخدام غير لائق"
+
+# حزمة الموارد (Resource Pack)
+pack-download-sent: "<gold>⏳ تم إرسال طلب تنزيل حزمة موارد الملصقات.</gold>"
+pack-manual-info: " <gray>إذا لم تظهر نافذة التنزيل على شاشتك:</gray>\n <gray>▶</gray> <aqua><click:open_url:'{url}'><b>[🌐 تنزيل يدوي (.zip)]</b></click></aqua> <gray>وضع الملف داخل مجلد <i>.minecraft/resourcepacks</i>.</gray>"
+pack-bedrock-synced: "<green>✔ حزمة ملصقات بيدروك/الجوال مفعلة عبر Geyser! اكتب <gold><b>/sticker</b></gold> لفتح الدليل.</green>"
+pack-bedrock-declined: "<yellow>⚠ تم تخطي حزمة الموارد. ستظهر الملصقات كنص :رمز:. استخدم <gold>/sticker pack</gold> في أي وقت لتفعيل أشكال HD عالية الدقة.</yellow>"
+pack-loading-actionbar: "<gold>⏳ جاري تنزيل حزمة ملصقات Veba...</gold>"
+pack-loaded-success: "<green>✔ تم تحميل حزمة الموارد بنجاح! اكتب <b>/sticker</b> لفتح القائمة.</green>"
+pack-declined-warning: "<yellow>⚠ لقد رفضت حزمة الموارد. يمكنك تنزيلها في أي وقت عبر </yellow><gold><click:run_command:'/sticker pack'><b>[📥 /sticker pack]</b></click></gold><yellow>.</yellow>"
+pack-failed-error: "<red>❌ فشل تنزيل حزمة الموارد تلقائيًا.</red>\n <gray>▶</gray> <gold><click:run_command:'/sticker pack'><b>[🔄 إعادة المحاولة]</b></click></gold> <gray>|</gray> <aqua><click:open_url:'{url}'><b>[🌐 تنزيل يدوي (.zip)]</b></click></aqua>"
+pack-fallback-badge-hover: "<gold><b>{name}</b></gold><newline><gray>لعرض هذا الملصق بدقة عالية، حمل الحزمة:</gray><newline><yellow>▶ <b>/sticker pack</b></yellow>"
+pack-choice-full-success: "<green>✔ تم اختيار تجربة <b>Full HD والواجهة الحديثة</b>! جاري تحميل حزمة الموارد...</green>"
+pack-choice-stickers-success: "<green>✔ تم اختيار وضع <b>الملصقات فقط</b>! جاري تحميل حزمة الموارد...</green>"
+pack-prompt-gui-title: "<gradient:#FF5555:#FFAA00><b>✦ إعداد VebaStickers ✦</b></gradient>"
+pack-prompt-full-title: "<gradient:#00FF87:#60EFFF><b>✦ Full HD + واجهة حديثة ✦</b></gradient> <yellow>★</yellow>"
+pack-prompt-stickers-title: "<gradient:#FFD700:#FFA500><b>✦ الملصقات فقط (واجهة كلاسيكية) ✦</b></gradient>"
+pack-prompt-skip-title: "<gradient:#FF416C:#FF4B2B><b>✖ تخطي التحميل (وضع النص)</b></gradient>"
+pack-prompt-remember-title: "<gold><b>تذكر خياري</b></gold>"
+pack-prompt-full-lore:
+  - "<dark_gray>──────────────────────────────</dark_gray>"
+  - "<gray>قم بتحميل تجربة HD الكاملة:</gray>"
+  - "<white>• ملصقات وإيموجيات دردشة متحركة عالية الدقة</white>"
+  - "<white>• واجهات وقوائم حديثة بإطارات مضيئة</white>"
+  - "<white>• أيقونات وشارات مخصصة فائقة الوضوح</white>"
+  - ""
+  - "<green>✔ الحجم: ~7 ميجابايت | يتم التحميل مرة واحدة فقط!</green>"
+  - "<dark_gray>──────────────────────────────</dark_gray>"
+  - "<gold><b>▶ انقر لتحميل الحزمة الكاملة (موصى به)</b></gold>"
+pack-prompt-stickers-lore:
+  - "<dark_gray>──────────────────────────────</dark_gray>"
+  - "<gray>تحميل الملصقات فقط:</gray>"
+  - "<white>• ملصقات دردشة متحركة عالية الدقة</white>"
+  - "<white>• الحفاظ على صناديق ماينكرافت الأصلية</white>"
+  - ""
+  - "<green>✔ الحجم: ~7 ميجابايت | يتم التحميل مرة واحدة فقط!</green>"
+  - "<dark_gray>──────────────────────────────</dark_gray>"
+  - "<yellow><b>▶ انقر لتحميل الملصقات فقط</b></yellow>"
+pack-prompt-skip-lore:
+  - "<dark_gray>──────────────────────────────</dark_gray>"
+  - "<gray>عدم تحميل أي حزمة موارد.</gray>"
+  - "<white>• تظهر الملصقات كنص :pepe: في الدردشة</white>"
+  - "<white>• بدون أي وقت انتظار أو استهلاك للبيانات</white>"
+  - ""
+  - "<gray>يمكنك التحميل في أي وقت عبر </gray><yellow>/s pack</yellow>"
+  - "<dark_gray>──────────────────────────────</dark_gray>"
+  - "<red><b>▶ انقر للتخطي (الوضع النصي الكلاسيكي)</b></red>"
+
+# أوضاع القائمة والاختصارات
+menu-mode-set: "<green>تم ضبط وضع عرض القائمة على: <yellow>{mode}</yellow></green>"
+menu-mode-mobile-notice: "<yellow>نموذج اللمس متاح فقط للاعبي بيدروك. جاري فتح قائمة الصندوق...</yellow>"
+quick-access-item-name: "<gradient:#FF5555:#FFAA00><b>✦ قائمة الملصقات ✦</b></gradient>"
+quick-access-item-lore:
+  - "<gray>انقر بزر الفأرة الأيمن أو المس الشاشة</gray>"
+  - "<gray>لفتح قائمة الملصقات فورًا!</gray>"
+  - ""
+  - "<yellow>▶ انقر / المس: فتح القائمة</yellow>"
+
+# وضع البحث التفاعلي
+search-header: "<dark_gray>========================================</dark_gray>"
+search-title: "       <gradient:#FF8C00:#FFD700><b>✦ وضع البحث عن الملصقات ✦</b></gradient>"
+search-prompt: "<yellow>يرجى كتابة اسم أو رمز الملصق في الدردشة:</yellow>"
+search-examples: "<gray>أمثلة: <white>pepe</white>، <white>cat</white>، <white>dog</white>، <white>heart</white></gray>"
+search-cancel-button: "<dark_gray>• </dark_gray><click:run_command:'/sticker cancelsearch'><hover:show_text:'<gray>إلغاء البحث والعودة للقائمة.</gray>'><red><b>[❌ إلغاء البحث]</b></red></hover></click>"
+search-canceled: "<gray>تم إلغاء وضع البحث عن الملصقات.</gray>"
+search-no-results: "<red>لم يتم العثور على ملصقات تطابق '<yellow>{query}</yellow>'.</red>"
+search-results-found: "<green>🔍 تم العثور على <white>{count}</white> ملصق يطابق '<yellow>{query}</yellow>'!</green>"
+
+# تعليمات الأوامر
+help-header: "<gold><b>أوامر الملصقات:</b></gold>"
+help-cmd-main: "<yellow>/{label}</yellow> <gray>- فتح قائمة الملصقات (أو اضغط F مرتين بيدين فارغتين!).</gray>"
+help-cmd-book: "<yellow>/{label} book</yellow> <gray>- فتح دليل الكتاب التفاعلي.</gray>"
+help-cmd-mode: "<yellow>/{label} mode</yellow> <gray>- تبديل وضع القائمة (صندوق / معرض).</gray>"
+help-cmd-lang: "<yellow>/{label} lang <الرمز></yellow> <gray>- تغيير تفضيل لغتك.</gray>"
+help-cmd-search: "<yellow>/{label} search <الكلمة></yellow> <gray>- البحث عن ملصقات.</gray>"
+help-cmd-fav: "<yellow>/{label} fav</yellow> <gray>- فتح ملصقاتك المفضلة.</gray>"
+help-cmd-recent: "<yellow>/{label} recent</yellow> <gray>- عرض الملصقات المرسلة مؤخرًا.</gray>"
+help-cmd-send: "<yellow>/{label} send <المعرف></yellow> <gray>- إرسال ملصق مباشرة إلى الدردشة.</gray>"
+help-cmd-pack: "<yellow>/{label} pack</yellow> <gray>- تنزيل حزمة موارد الملصقات.</gray>"
+help-cmd-toggle: "<yellow>/{label} toggle</yellow> <gray>- تفعيل/تعطيل أصوات الملصقات.</gray>"
+
+# أوامر الإدارة ولوحة التحكم
+admin-help-header: "<gold><b>أوامر إدارة الملصقات:</b></gold>"
+admin-only-players-gui: "<red>يمكن فتح لوحة الإدارة فقط من قبل لاعبين داخل اللعبة!</red>"
+admin-reload-success: "<green>تمت إعادة تحميل إعدادات وملصقات ولغات VebaStickers بنجاح!</green>"
+admin-give-success: "<green>تم منح إذن <gold>{sticker}</gold> للاعب <yellow>{player}</yellow>!</green>"
+admin-take-success: "<yellow>تم سحب إذن <gold>{sticker}</gold> من اللاعب <yellow>{player}</yellow>!</yellow>"
+admin-lang-set: "<green>تم ضبط لغة الخادم الافتراضية على <white>{lang}</white>!</green>"
+admin-lang-invalid: "<red>رمز لغة غير صالح! المتاح: <yellow>{langs}</yellow></red>"
+admin-import-started: "<aqua>بدء التنزيل والاستخراج غير المتزامن من <white>{source}</white>...</aqua>"
+admin-import-success: "<green>تم استيراد <white>{count}</white> ملصق في الحزمة <gold>{category}</gold> في {time} مللي ثانية! تم تحديث الحزمة.</green>"
+admin-import-failed: "<red>فشل استيراد الحزمة: <white>{error}</white></red>"
+admin-import-dryrun-success: "<aqua>[معاينة]</aqua> <green>اكتملت معاينة <yellow>{source}</yellow>: <white>{stickers}</white> ملصق، <white>{emojis}</white> إيموجي، <gray>{skipped}</gray> متخطى، <red>{missing}</red> خامات مفقودة ({time}ms).</green>"
+admin-import-migration-success: "<green>تم استيراد <white>{count}</white> عنصر (<gold>{stickers}</gold> ملصق، <aqua>{emojis}</aqua> إيموجي) من <yellow>{source}</yellow> إلى <gold>{category}</gold> خلال {time}ms! النسخة الاحتياطية: <white>{backup}</white></green>"
+admin-import-rollback-started: "<yellow>جاري التراجع عن نسخة الاستيراد <white>{backup}</white>...</yellow>"
+admin-import-rollback-success: "<green>تم التراجع عن الاستيراد <white>{backup}</white> وإعادة مزامنة الحزم خلال {time}ms!</green>"
+admin-import-rollback-failed: "<red>فشل التراجع عن الاستيراد: <white>{error}</white></red>"
+admin-import-no-sources: "<yellow>لم يتم اكتشاف حزم ItemsAdder أو Oraxen أو Nexo أو حزم استيراد محلية.</yellow>"
+admin-ban-success: "<green>تم حظر اللاعب <yellow>{player}</yellow> من الملصقات لمدة <gold>{duration}</gold> دقيقة.</green>"
+admin-unban-success: "<green>تم إلغاء حظر الملصقات للاعب <yellow>{player}</yellow>.</green>"
+admin-sync-success: "<green>تمت إعادة إنشاء حزمة الموارد الديناميكية وتحديث SHA-1!</green>"
+admin-pack-granted: "<green>تم منح إذن الحزمة <gold>{pack}</gold> للاعب <yellow>{player}</yellow>!</green>"
+admin-pack-unlocked-notify: "<gold>تهانينا! تم فتح حزمة الملصقات <b>{pack}</b>! ⭐</gold>"
+admin-pack-revoked: "<yellow>تم سحب إذن الحزمة <gold>{pack}</gold> من اللاعب <white>{player}</white>.</yellow>"
+admin-add-processing: "<yellow>جاري معالجة الصورة عالية الدقة ({res}x{res}) وتجميع الحزمة...</yellow>"
+admin-add-success: "<green><b>نجاح!</b> تمت إضافة الملصق <yellow>{id}</yellow> بملف HD ({profile}) وتحديث الحزمة!</green>"
+admin-remove-processing: "<yellow>جاري حذف الملصق <white>{id}</white> وتحديث الحزمة...</yellow>"
+admin-remove-success: "<green><b>نجاح!</b> تم حذف الملصق <yellow>{id}</yellow> بنجاح وإعادة تجميع الحزمة.</green>"
+admin-remove-failed: "<red>خطأ أثناء إزالة الملصق أو الملصق غير موجود.</red>"
+admin-sendpack-target: "<green>تم إرسال طلب تنزيل الحزمة إلى <yellow>{player}</yellow>.</green>"
+admin-sendpack-all: "<green>تم إرسال طلب التنزيل إلى جميع اللاعبين المتصلين (<yellow>{count}</yellow>).</green>"
+admin-test-preview: "<green>إرسال معاينة اختبارية: {name}</green>"
+admin-test-item-added: "<aqua>تمت إضافة عنصر نموذج الملصق إلى مخزونك.</aqua>"
+admin-stats-header: "<gradient:#FF8C00:#FFD700><b>✦ الملصقات الأكثر شعبية ✦</b></gradient>"
+admin-stats-empty: "<gray>لا توجد إحصائيات استخدام مسجلة حتى الآن.</gray>"
+admin-info-header: "<gradient:#9900EF:#4300FF><b>═════════ تفاصيل الملصق ═════════</b></gradient>"
+admin-info-footer: "<gradient:#9900EF:#4300FF><b>═════════════════════════════════</b></gradient>"
+admin-list-header: "<gold><b>الملصقات المثبتة ({count}):</b></gold>"
+
+# واجهة المستخدم والتنقل GUI
+gui:
+  title: "<gradient:#FF5555:#FFAA00><b>✦ دليل ملصقات Veba ✦</b></gradient>"
+  previous-page: "<yellow><b>◀ الصفحة السابقة</b></yellow>"
+  next-page: "<yellow><b>الصفحة التالية ▶</b></yellow>"
+  page-info: "<gold><b>الصفحة {current} / {total}</b></gold>"
+  page-info-lore: "<gray>إجمالي {count} ملصق</gray>"
+  close: "<red><b>إغلاق</b></red>"
+  close-lore: "<gray>انقر للخروج من القائمة.</gray>"
+  view-gallery: "<gold><b>🖼️ العرض: معرض (28 خانة)</b></gold>"
+  view-gallery-lore:
+    - "<gray>الوضع الحالي: <aqua>معرض مضغوط</aqua></gray>"
+    - "<yellow>▶ انقر للتبديل إلى المعرض الضخم 3x3!</yellow>"
+  view-mega: "<gold><b>✨ العرض: معرض ضخم 3x3</b></gold>"
+  view-mega-lore:
+    - "<gray>الوضع الحالي: <yellow>معرض عملاق</yellow></gray>"
+    - "<yellow>▶ انقر للتبديل إلى المعرض المضغوط!</yellow>"
+  sound-enabled: "<green><b>🔊 أصوات الملصقات: مفعلة</b></green>"
+  sound-disabled: "<red><b>🔇 أصوات الملصقات: معطلة</b></red>"
+  sound-lore: "<gray>انقر للتبديل بين تشغيل وإيقاف الأصوات.</gray>"
+  search-button: "<light_purple><b>🔍 البحث عن ملصق</b></light_purple>"
+  search-lore:
+    - "<gray>البحث بالاسم أو الرمز.</gray>"
+    - "<yellow>▶ انقر واكتب في الدردشة!</yellow>"
+  search-active: "<gradient:#FF8C00:#FFD700><b>🔍 النتيجة: \"{query}\"</b></gradient>"
+  search-active-lore:
+    - "<gray>إعادة ضبط البحث</gray>"
+    - "<gray>وعرض جميع الملصقات</gray>"
+    - "<yellow>▶ انقر لإلغاء التصفية</yellow>"
+
+  # تبويبات الفئات
+  tab-all-title: "الفهرس"
+  tab-favorites-title: "المفضلة ⭐"
+  tab-recents-title: "المستخدم مؤخراً ⏱"
+  category-unlocked-status: "<gray>الحالة: <white>{unlocked}/{total} مفتوح</white></gray>"
+  lang-current: "<gray>اللغة الحالية: <yellow>{name} [{code}]</yellow></gray>"
+  lang-change-prompt: "<yellow>▶ انقر لتغيير اللغة</yellow>"
+  switch-emojis: "<gradient:#FFE000:#799F0C><b>✦ قائمة الإيموجيات ➔</b></gradient>"
+  switch-emojis-lore:
+    - "<gray>تصفح الإيموجيات المدمجة</gray>"
+    - "<gray>والتعبيرات في الدردشة.</gray>"
+    - "<yellow>▶ التبديل إلى الإيموجيات!</yellow>"
+  quick-guide: "<gold><b>📖 دليل سريع</b></gold>"
+  quick-guide-lore:
+    - "<gray>انقر لعرض دليل الدردشة.</gray>"
+    - "<yellow>▶ مساعدة تفاعلية</yellow>"
+
+  tab-all: "<gradient:#FF5555:#FFAA00><b>✦ جميع الملصقات ✦</b></gradient>"
+  tab-all-lore: "<gray>تصفح مجموعة الملصقات بأكملها.</gray>"
+  tab-favorites: "<yellow><b>⭐ المفضلة</b></yellow>"
+  tab-favorites-lore: "<gray>ملصقاتك المميزة بنجمة.</gray>"
+  tab-recents: "<aqua><b>🕒 المستخدمة مؤخرًا</b></aqua>"
+  tab-recents-lore: "<gray>الملصقات التي أرسلتها مؤخرًا.</gray>"
+  tab-selected: "<green>✔ التبويب المحدد</green>"
+  tab-select-action: "<yellow>▶ انقر للاختيار</yellow>"
+
+  # عناصر الملصق والأقفال
+  locked-title: "<red>🔒 ملصق مقفل</red>"
+  locked-status: "<red>🔒 مقفل (يتطلب {permission})</red>"
+  unlocked-status: "<green>✔ مفتوح</green>"
+  left-click-send: "<green>▶ نقرة يسار: إرسال إلى الدردشة</green>"
+  shift-left-click-send: "<aqua>▶ Shift + نقرة يسار: إرسال (إبقاء القائمة مفتوحة)</aqua>"
+  right-click-fav-add: "<gold>▶ نقرة يمين: إضافة إلى المفضلة</gold>"
+  right-click-fav-remove: "<gold>▶ نقرة يمين: إزالة من المفضلة</gold>"
+  favorited-badge: "<yellow>⭐ محفوظ في المفضلة</yellow>"
+  usage-count: "<gray>مرات الاستخدام: <white>{count}</white></gray>"
+  chat-code: "<gray>رمز الدردشة: <aqua>{code}</aqua></gray>"
+  category-name: "<gray>الفئة: <yellow>{category}</yellow></gray>"
+  shop-price: "<gold>🛒 السعر: <yellow>{price}</yellow></gold>"
+  shop-buy-prompt: "<green>▶ انقر للشراء</green>"
+
+# لوحة الإدارة GUI
+admin-gui:
+  title: "<gradient:#FF5555:#FFAA00><b>✦ لوحة تحكم VebaStickers ✦</b></gradient>"
+  status-title: "<gradient:#4E65FF:#92EFFD><b>⚡ حالة وتشخيص النظام</b></gradient>"
+  status-lore:
+    - "<dark_gray>────────────────────</dark_gray>"
+    - "<gray>اللغة الحالية: <white>{lang}</white></gray>"
+    - "<gray>إجمالي الملصقات: <gold>{stickers}</gold></gray>"
+    - "<gray>إجمالي الفئات: <gold>{categories}</gold></gray>"
+    - "<gray>خادم HTTP: <white>{http}</white></gray>"
+    - "<gray>تجزئة SHA-1: <yellow>{sha1}</yellow></gray>"
+    - "<gray>حجم الحزمة: <aqua>{size} ك.ب</aqua></gray>"
+    - "<dark_gray>────────────────────</dark_gray>"
+  rebuild-title: "<green><b>🔄 إعادة بناء ومزامنة الحزمة</b></green>"
+  rebuild-lore:
+    - "<gray>إعادة توليد مواد جافا ونماذج 3x3</gray>"
+    - "<gray>وحزمة .mcpack وتحديث SHA-1.</gray>"
+    - "<yellow>▶ انقر لبدء المزامنة</yellow>"
+  reload-title: "<gold><b>⚙ إعادة تحميل الإعدادات</b></gold>"
+  reload-lore:
+    - "<gray>إعادة تحميل config.yml وstickers.yml واللغات.</gray>"
+    - "<yellow>▶ انقر لإعادة التحميل</yellow>"
+  lang-title: "<light_purple><b>🌐 محدد لغة الخادم</b></light_purple>"
+  lang-lore:
+    - "<gray>الحالية: <white>{current}</white></gray>"
+    - "<yellow>▶ انقر لتغيير لغة الخادم</yellow>"
+  stats-title: "<yellow><b>📊 إحصائيات الاستخدام الحية</b></yellow>"
+  stats-lore:
+    - "<gray>عرض الملصقات الأكثر استخدامًا.</gray>"
+    - "<yellow>▶ انقر لعرض لوحة الصدارة</yellow>"
+  moderation-title: "<red><b>🔨 الإشراف وقائمة المحظورين</b></red>"
+  moderation-lore:
+    - "<gray>عرض وإلغاء حظر اللاعبين المقيدين.</gray>"
+    - "<yellow>▶ انقر لعرض قائمة المحظورين</yellow>"
+
+# Sticker Info Card & Favorites
+info-card-header: "<dark_gray>───────────────────────────────</dark_gray>"
+info-card-title: "<gold><b>✦ {name} ✦</b></gold>"
+info-card-line1: "<gray>الرمز: </gray><aqua>{code}</aqua> <dark_gray>|</dark_gray> <gray>الفئة: </gray><yellow>{category}</yellow>"
+info-card-line2: "<gray>الاستخدامات: </gray><white>{usages}</white> <dark_gray>|</dark_gray> <gray>الحالة: </gray>{status}"
+info-card-send: "<green><click:run_command:'{code}'><b>[▶ انقر للإرسال في الدردشة]</b></click></green>"
+fav-added: "<green>تمت إضافة الملصق إلى المفضلة: <white>{name}</white></green>"
+fav-removed: "<yellow>تمت إزالة الملصق من المفضلة: <white>{name}</white></yellow>"
+menu-mode-mega-label: "وضع العرض الميجاوات 3x3"
+menu-mode-grid-label: "وضع المعرض المدمج 28 خانة"
+help-cmd-info: "<yellow>/{label} info <الملصق></yellow> <gray>- عرض تفاصيل الملصق ومعاينة تفاعلية.</gray>"
+lang-list-header: "<gold><b>اللغات المتاحة (16):</b></gold> <yellow>{langs}</yellow>"
+lang-list-current: "<gray>لغتك الحالية: <white>{current}</white>. استخدم <yellow>/{label} lang <code></yellow> للتغيير.</gray>"
+
+# Interactive Usage Guide
+guide:
+  header: "<dark_gray>========================================</dark_gray>"
+  title: "       <gradient:#FF8C00:#FFD700><b>✦ دليل استخدام الملصقات ✦</b></gradient>"
+  step1-title: "<gold>1. كيفية الإرسال؟</gold>"
+  step1-line1: "   <gray>• <green>انقر يساراً</green> على أي ملصق في قائمة <yellow>/sticker</yellow>.</gray>"
+  step1-line2: "   <gray>• أو اكتب <white>:الرمز:</white> مباشرة في الدردشة (مثال: <white>:pepe_kek:</white>).</gray>"
+  step2-title: "<gold>2. نظام المفضلة ⭐</gold>"
+  step2-line1: "   <gray>• <yellow>انقر يميناً</yellow> على الملصق لإضافته أو إزالته من المفضلة.</gray>"
+  step3-title: "<gold>3. الملصقات المغلقة 🔒</gold>"
+  step3-line1: "   <gray>• تتطلب بعض الملصقات رتبة VIP أو أذونات خاصة.</gray>"
+  step4-title: "<gold>4. الأصوات والإعدادات 🔊</gold>"
+  step4-line1: "   <gray>• استخدم <yellow>/sticker toggle</yellow> لتبديل تشغيل الأصوات.</gray>"
+
+# WhatsApp Flippable Book Catalog
+book:
+  title: " ملصقات واتساب\n"
+  catalog: "<dark_gray>كتالوج ملصقات الهاتف</dark_gray>"
+  packs: "<gold><b>الحزم:</b></gold>"
+  open-pack: "» فتح الحزمة: "
+  recents: "المستخدم مؤخراً"
+  view-recents: "» عرض الملصقات المستخدمة مؤخراً"
+  nav-hint: "<dark_gray>انقر على التبويبات للتنقل!</dark_gray>"
+  main-index: "الفهرس الرئيسي"
+  chat-code: "رمز الدردشة: "
+  pack: "الحزمة: "
+  send-hint: "👉 انقر / المس: إرسال إلى الدردشة"
+  locked-hint: "ليس لديك إذن لهذا الملصق!"
+  empty-recents: "<dark_gray>لم تستخدم أي ملصقات بعد.</dark_gray>"
+  empty-recents-sub: "<gray>اختر ملصقاً من الكتالوج لمشاركته في الدردشة!</gray>"
+
+# Bedrock / Mobile Touch UI
+bedrock:
+  pack-prompt:
+    title: "§6✦ Veba Stickers - حزمة ✦"
+    content: "§7تم اكتشاف جهاز محمول أو Bedrock!\n\n§fهل ترغب في تفعيل حزمة موارد الملصقات والإيموجي بتقنية HD لرؤيتها بدقة عالية؟\n\n{status}"
+    status-remembered: "§a✔ التفضيل: تم الحفظ (لن يُسأل مجدداً)"
+    status-ask-everytime: "§e⚠ التفضيل: السؤال عند كل تسجيل دخول"
+    btn-download: "§a✦ تحميل / تفعيل الحزمة (موصى به)\n§8تفعيل ملصقات وإيموجي HD في الدردشة"
+    btn-skip: "§c✖ تخطي الحزمة (وضع النص)\n§8الإبقاء على نص :الرمز: وتوفير البيانات"
+    btn-remember-active: "§e⚙ تذكر الاختيار: [مفعل]\n§8انقر للسؤال عند كل دخول"
+    btn-remember-inactive: "§7⚙ تذكر الاختيار: [معطل]\n§8انقر لحفظ الاختيار نهائياً"
+    btn-close: "§8✖ إغلاق / لاحقاً"
+  welcome:
+    title: "§6✦ Veba Stickers ✦"
+    content: "§7تم تحميل حزمة ملصقات Bedrock بنجاح!\n\n§7يمكنك رؤية الملصقات والإيموجي والرسوم المتحركة في الدردشة.\n§eهل تود فتح قائمة الملصقات الآن؟"
+    open: "§a✦ فتح قائمة الملصقات\n§8استكشف الملصقات الآن"
+    close: "§c✖ إغلاق / متابعة اللعب\n§8اكتب /sticker في أي وقت"
+  main:
+    title: "§6✦ Veba Stickers ✦"
+    content: "§7قائمة الملصقات اللمسية للهواتف.\n§eيرجى اختيار إجراء:"
+    all-stickers: "§6✦ جميع الملصقات\n§8المجموعة الكاملة"
+    favorites: "§e★ المفضلة\n§8[{count} ملصق]"
+    recents: "§b⏱ المستخدمة مؤخراً\n§8وصول سريع"
+    search: "§d🔍 بحث عن ملصق\n§8بالاسم أو الرمز"
+    sound-on: "§a[مفعل] أصوات الملصقات\n§8انقر للكتم"
+    sound-off: "§c[معطل] أصوات الملصقات\n§8انقر للتفعيل"
+    unlocked-format: "[{unlocked}/{total} مفتوح]"
+  list:
+    content: "§7انقر على أي ملصق لعرض التفاصيل أو الإرسال:"
+    empty: "§cلم يتم العثور على ملصقات في هذا القسم."
+    back: "§c<< العودة للقائمة الرئيسية\n§8رجوع"
+  detail:
+    header: "§8---------------------------------"
+    sticker: "  §7الملصق: §f{name}"
+    code: "  §7رمز الدردشة: §e{code}"
+    pack: "  §7الفئة: §f{category}"
+    status: "  §7الحالة: {status}"
+    favorite: "  §7المفضلة: {fav}"
+    usages: "  §7الاستخدامات: §a{usages}"
+    unlocked: "§aمفتوح"
+    locked: "§cمغلق (يتطلب VIP)"
+    in-fav: "§e★ في المفضلة"
+    not-fav: "§7ليس في المفضلة"
+    prompt: "§eيرجى اختيار إجراء:"
+    send: "§a▶ إرسال إلى الدردشة\n§8{code}"
+    send-touch: "§a✦ إرسال إلى الدردشة\n§8انقر للإرسال السريع"
+    locked-touch: "§c🔒 مغلق (يتطلب إذن)\n§8لا يمكنك استخدام هذا الملصق"
+    fav-add: "§e★ إضافة للمفضلة\n§8حفظ للوصول السريع"
+    fav-remove: "§c✖ إزالة من المفضلة\n§8حذف من القائمة"
+    back: "§c<< العودة للقائمة\n§8رجوع"
+    close: "§7◀ رجوع / إغلاق\n§8إغلاق القائمة"
+    modal-title: "§6✦ {name} ✦"
+  search:
+    title: "§6✦ بحث عن ملصق ✦"
+    label: "§7أدخل اسم الملصق أو الرمز:"
+    placeholder: "مثال: pepe, cat, dog"
+
+# Discord Integration & Webhooks
+discord-join-message: "🟢 انضم **{player}** إلى الخادم!"
+discord-quit-message: "🔴 غادر **{player}** الخادم."
+discord-death-message: "☠️ {message}"
+discord-advancement-message: "🏆 حقق **{player}** إنجازاً: **[{title}]**"
+discord-bot-name: "إشعار الخادم"
+discord-sticker-embed-title: "✦ الملصق: {name} ✦"
+discord-test-success: "<green>✔ نجح اختبار ويب هوك ديسكورد! (HTTP {code}, {time}ms)</green>"
+discord-test-failed: "<red>✖ فشل اختبار ويب هوك ديسكورد! (HTTP {code}, {time}ms) - يرجى التحقق من الرابط.</red>"
+discord-settings-title: "<gradient:#5865F2:#57F287><b>✦ إعدادات ويب هوك ديسكورد ✦</b></gradient>"
+discord-toggle-updated: "<green><b>✔ تم تحديث إعداد ديسكورد:</b> <yellow>{feature}</yellow> أصبح الآن {status}!</green>"
+discord-url-updated: "<green><b>✔ تم تحديث رابط ويب هوك ديسكورد بنجاح!</b></green>"
+discord-events-url-updated: "<green><b>✔ تم تحديث رابط ويب هوك أحداث ديسكورد بنجاح!</b></green>"
+discord-mode-updated: "<green><b>✔ تم ضبط وضع إعادة توجيه ديسكورد على: <yellow>{mode}</yellow></b></green>"
+discord-avatar-updated: "<green><b>✔ تم تعيين مزود صور ديسكورد على: <yellow>{provider}</yellow></b></green>"
+discord-status-header: "<gradient:#5865F2:#57F287><b>═════════ حالة ويب هوك ديسكورد ═════════</b></gradient>"
+discord-status-footer: "<gradient:#5865F2:#57F287><b>═════════════════════════════════════════</b></gradient>"
+discord-role-ping-blocked: "<red><b>[!]</b> تم حظر الإشارة إلى الأدوار في ديسكورد لأسباب أمنية.</red>"
+discord-user-ping-blocked: "<red><b>[!]</b> تم حظر الإشارة إلى المستخدمين في ديسكورد لأسباب أمنية.</red>"
+discord-rate-limited: "<yellow><b>[!]</b> أنت ترسل الرسائل بسرعة كبيرة إلى ديسكورد. تم الإرسال داخل اللعبة فقط.</yellow>"
+
+# Admin Setup & Maintenance
+admin-only-players-command: "<red>لا يمكن تنفيذ هذا الأمر إلا من قبل اللاعبين!</red>"
+admin-welcome-prompt: "<gradient:#FF5555:#FFAA00><b>✦ معالج إعداد VebaStickers ✦</b></gradient> <gray>أهلاً بك! انقر فوق </gray><gold><click:run_command:'/vsa setup'><b>[⚙ لوحة الإعداد]</b></click></gold> <gray>أو </gray><yellow><click:run_command:'/vsa welcome'><b>[📖 كتاب الإعداد]</b></click></yellow> <gray>لمراجعة الخيارات.</gray>"
+admin-setup-completed: "<green><b>✔ اكتمل معالج الإعداد بنجاح!</b> أهلاً بك في VebaStickers.</green>"
+admin-purge-defaults-success: "<green><b>✔ تم تنظيف الملصقات والإيموجي الافتراضية!</b> تم حفظ النسخ الاحتياطية.</green>"
+admin-restore-defaults-success: "<green><b>✔ تم استعادة الملصقات الافتراضية وأكثر من 60 إيموجي بنجاح!</b></green>"
+
+# Categories
+categories:
+  smileys:
+    name: "<gradient:#FFE000:#799F0C><b>الابتسامات والوجوه</b></gradient>"
+    description: "<gray>المشاعر الكلاسيكية وتعابير الوجه</gray>"
+  essentials:
+    name: "<gradient:#FF416C:#FF4B2B><b>الأساسيات والتفاعلات</b></gradient>"
+    description: "<gray>النار، القلوب، الجماجم وأيقونات التفاعل</gray>"
+  minecraft:
+    name: "<gradient:#56CCF2:#2F80ED><b>ماين كرافت و RPG</b></gradient>"
+    description: "<gray>الألماس، السيوف، الدروع وشارات اللعبة</gray>"
+  memes:
+    name: "<gradient:#11998E:#38EF7D><b>الميمز والألعاب</b></gradient>"
+    description: "<gray>بيبي، جيجا تشاد، وأشهر الميمز</gray>"
+  ranks:
+    name: "<gradient:#F7971E:#FFD200><b>الرتب والشارات</b></gradient>"
+    description: "<gray>VIP، الإدارة، التاج وشارات اللاعبين</gray>"
+  symbols:
+    name: "<gradient:#A18CD1:#FBC2EB><b>الرموز والأسهم</b></gradient>"
+    description: "<gray>الأسهم، النجوم، الموسيقى والرموز الزخرفية</gray>"
+  cats:
+    name: "<gradient:#FF9966:#FF5E62><b>✦ القطط ✦</b></gradient>"
+    description: "<gray>ملصقات قطط لطيفة ومضحكة</gray>"
+  dogs:
+    name: "<gradient:#4E65FF:#92EFFD><b>✦ الكلاب ✦</b></gradient>"
+    description: "<gray>ملصقات كلاب مرحة ومسلية</gray>"
+  enik_enike:
+    name: "<gradient:#FF758C:#FF7EB3><b>✦ إنيك وإنيكي ✦</b></gradient>"
+    description: "<gray>مغامرات إنيك وإنيكي المحبوبة</gray>"
+  special_characters:
+    name: "<gradient:#FAD961:#F76B1C><b>✦ شخصيات خاصة ✦</b></gradient>"
+    description: "<gray>ملصقات شخصيات متحركة وأيقونية خاصة</gray>"
+
+# Chat Emojis (72 items)
+emojis:
+  smile:
+    name: "<yellow>ابتسامة</yellow>"
+  grin:
+    name: "<yellow>ابتسامة عريضة</yellow>"
+  laugh:
+    name: "<yellow>ضحك</yellow>"
+  joy:
+    name: "<yellow>دموع الفرح</yellow>"
+  sob:
+    name: "<aqua>بكاء شديد</aqua>"
+  thinking:
+    name: "<yellow>تفكير</yellow>"
+  clown:
+    name: "<red>مهرج</red>"
+  cool:
+    name: "<gold>نظارات رائعة</gold>"
+  sunglasses:
+    name: "<gold>نظارات شمسية</gold>"
+  angry:
+    name: "<red>وجه غاضب</red>"
+  wink:
+    name: "<yellow>غمزة</yellow>"
+  pleading:
+    name: "<yellow>عيون متوسلة</yellow>"
+  flushed:
+    name: "<gold>وجه محمر خجلاً</gold>"
+  sleepy:
+    name: "<blue>وجه نعسان</blue>"
+  screaming:
+    name: "<aqua>صراخ</aqua>"
+  partying:
+    name: "<gradient:#FF416C:#8A2387>وجه الحفلة</gradient>"
+  fire:
+    name: "<gold>نار</gold>"
+  heart:
+    name: "<red>قلب أحمر</red>"
+  broken_heart:
+    name: "<dark_red>قلب مكسور</dark_red>"
+  sparkles:
+    name: "<yellow>بريق</yellow>"
+  "100":
+    name: "<red>مئة نقطة</red>"
+  skull:
+    name: "<gray>جمجمة</gray>"
+  check:
+    name: "<green>علامة صح</green>"
+  cross:
+    name: "<red>علامة خطأ</red>"
+  star:
+    name: "<yellow>نجمة ذهبية</yellow>"
+  warning:
+    name: "<gold>علامة تحذير</gold>"
+  eyes:
+    name: "<white>عيون</white>"
+  thumbsup:
+    name: "<yellow>إعجاب</yellow>"
+  thumbsdown:
+    name: "<yellow>عدم إعجاب</yellow>"
+  clap:
+    name: "<yellow>تصفيق</yellow>"
+  pray:
+    name: "<gold>دعاء / شكر</gold>"
+  rocket:
+    name: "<red>صاروخ</red>"
+  diamond:
+    name: "<aqua>ألماس</aqua>"
+  emerald:
+    name: "<green>زمرد</green>"
+  netherite:
+    name: "<dark_gray>سبيكة نيثرايت</dark_gray>"
+  gold:
+    name: "<gold>سبيكة ذهب</gold>"
+  sword:
+    name: "<white>سيف ألماسي</white>"
+  pickaxe:
+    name: "<aqua>معول ألماسي</aqua>"
+  bow:
+    name: "<gold>قوس وسهم</gold>"
+  shield:
+    name: "<yellow>درع قتالي</yellow>"
+  totem:
+    name: "<yellow>طوطم الخلود</yellow>"
+  golden_apple:
+    name: "<gold>تفاحة ذهبية</gold>"
+  creeper:
+    name: "<green>وجه كريبر</green>"
+  heart_pixel:
+    name: "<red>قلب بكسل</red>"
+  half_heart:
+    name: "<dark_red>نصف قلب</dark_red>"
+  xp_bottle:
+    name: "<green>زجاجة خبرة</green>"
+  ender_pearl:
+    name: "<dark_aqua>لؤلؤة الإندر</dark_aqua>"
+  pepe_kek:
+    name: "<green>بيبي كيك</green>"
+  pepe_sad:
+    name: "<blue>بيبي حزين</blue>"
+  pepe_clap:
+    name: "<green>بيبي يصفق</green>"
+  gigachad:
+    name: "<gray>جيجا تشاد</gray>"
+  cat_vibe:
+    name: "<yellow>قطة متفاعلة</yellow>"
+  doge:
+    name: "<gold>دوج واو</gold>"
+  popcat:
+    name: "<white>بوب كات</white>"
+  rip:
+    name: "<dark_gray>ارقد بسلام</dark_gray>"
+  gg:
+    name: "<gold>لعبة جيدة (GG)</gold>"
+  f:
+    name: "<red>اضغط F</red>"
+  ez:
+    name: "<green>سهل (EZ)</green>"
+  sus:
+    name: "<red>مريب (SUS)</red>"
+  crown:
+    name: "<gold>تاج ملكي</gold>"
+  vip:
+    name: "<green>شارة VIP</green>"
+  mod:
+    name: "<blue>درع المشرف</blue>"
+  admin:
+    name: "<red>مدير الخادم</red>"
+  coin:
+    name: "<gold>عملة ذهبية</gold>"
+  trophy:
+    name: "<yellow>كأس البطولة</yellow>"
+  verified:
+    name: "<aqua>شارة موثقة</aqua>"
+  arrow_right:
+    name: "<yellow>سهم لليمين</yellow>"
+  arrow_left:
+    name: "<yellow>سهم لليسار</yellow>"
+  arrow_up:
+    name: "<yellow>سهم للأعلى</yellow>"
+  lightning:
+    name: "<gold>برق</gold>"
+  music:
+    name: "<light_purple>نوتة موسيقية</light_purple>"
+  bell:
+    name: "<yellow>جرس التنبيه</yellow>"
+
+# Sticker Display Names (71 items)
+stickers:
+  happy_cat:
+    name: "<gradient:#FF9966:#FF5E62>قط سعيد</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>قط سعيد</b></gradient>"
+      - "<gray>الرمز: </gray><aqua>:happy_cat:</aqua> <dark_gray>|</dark_gray> <gray>الفئة: </gray><yellow>القطط</yellow>"
+      - "<yellow>⭐ ملصق Veba</yellow> <gray>(انقر للإرسال)</gray>"
+  happy_cat_2:
+    name: "<gradient:#FF9966:#FF5E62>قط مبتسم</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>قط مبتسم</b></gradient>"
+      - "<gray>الرمز: </gray><aqua>:happy_cat_2:</aqua> <dark_gray>|</dark_gray> <gray>الفئة: </gray><yellow>القطط</yellow>"
+      - "<yellow>⭐ ملصق Veba</yellow> <gray>(انقر للإرسال)</gray>"
+  happy_cat_3:
+    name: "<gradient:#FF9966:#FF5E62>قط مسرور جداً</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>قط مسرور جداً</b></gradient>"
+      - "<gray>الرمز: </gray><aqua>:happy_cat_3:</aqua> <dark_gray>|</dark_gray> <gray>الفئة: </gray><yellow>القطط</yellow>"
+      - "<yellow>⭐ ملصق Veba</yellow> <gray>(انقر للإرسال)</gray>"
+  happy_cat_4:
+    name: "<gradient:#FF9966:#FF5E62>قط مسترخي</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>قط مسترخي</b></gradient>"
+      - "<gray>الرمز: </gray><aqua>:happy_cat_4:</aqua> <dark_gray>|</dark_gray> <gray>الفئة: </gray><yellow>القطط</yellow>"
+      - "<yellow>⭐ ملصق Veba</yellow> <gray>(انقر للإرسال)</gray>"
+  angry_cat:
+    name: "<gradient:#FF9966:#FF5E62>قط غاضب</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>قط غاضب</b></gradient>"
+      - "<gray>الرمز: </gray><aqua>:angry_cat:</aqua> <dark_gray>|</dark_gray> <gray>الفئة: </gray><yellow>القطط</yellow>"
+      - "<yellow>⭐ ملصق Veba</yellow> <gray>(انقر للإرسال)</gray>"
+  angry_cat_2:
+    name: "<gradient:#FF9966:#FF5E62>قط يزمجر</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>قط يزمجر</b></gradient>"
+      - "<gray>الرمز: </gray><aqua>:angry_cat_2:</aqua> <dark_gray>|</dark_gray> <gray>الفئة: </gray><yellow>القطط</yellow>"
+      - "<yellow>⭐ ملصق Veba</yellow> <gray>(انقر للإرسال)</gray>"
+  angry_cat_3:
+    name: "<gradient:#FF9966:#FF5E62>قط هائج</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>قط هائج</b></gradient>"
+      - "<gray>الرمز: </gray><aqua>:angry_cat_3:</aqua> <dark_gray>|</dark_gray> <gray>الفئة: </gray><yellow>القطط</yellow>"
+      - "<yellow>⭐ ملصق Veba</yellow> <gray>(انقر للإرسال)</gray>"
+  angry_cat_4:
+    name: "<gradient:#FF9966:#FF5E62>قط يخدش</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>قط يخدش</b></gradient>"
+      - "<gray>الرمز: </gray><aqua>:angry_cat_4:</aqua> <dark_gray>|</dark_gray> <gray>الفئة: </gray><yellow>القطط</yellow>"
+      - "<yellow>⭐ ملصق Veba</yellow> <gray>(انقر للإرسال)</gray>"
+  crying_cat_1:
+    name: "<gradient:#FF9966:#FF5E62>هريرة باكية</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>هريرة باكية</b></gradient>"
+      - "<gray>الرمز: </gray><aqua>:crying_cat_1:</aqua> <dark_gray>|</dark_gray> <gray>الفئة: </gray><yellow>القطط</yellow>"
+      - "<yellow>⭐ ملصق Veba</yellow> <gray>(انقر للإرسال)</gray>"
+  crying_cat_2:
+    name: "<gradient:#FF9966:#FF5E62>قط ينتحب</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>قط ينتحب</b></gradient>"
+      - "<gray>الرمز: </gray><aqua>:crying_cat_2:</aqua> <dark_gray>|</dark_gray> <gray>الفئة: </gray><yellow>القطط</yellow>"
+      - "<yellow>⭐ ملصق Veba</yellow> <gray>(انقر للإرسال)</gray>"
+  crying_cat_3:
+    name: "<gradient:#FF9966:#FF5E62>قط مدمع</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>قط مدمع</b></gradient>"
+      - "<gray>الرمز: </gray><aqua>:crying_cat_3:</aqua> <dark_gray>|</dark_gray> <gray>الفئة: </gray><yellow>القطط</yellow>"
+      - "<yellow>⭐ ملصق Veba</yellow> <gray>(انقر للإرسال)</gray>"
+  love_cat_1:
+    name: "<gradient:#FF9966:#FF5E62>قط بعيون قلوب</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>قط بعيون قلوب</b></gradient>"
+      - "<gray>الرمز: </gray><aqua>:love_cat_1:</aqua> <dark_gray>|</dark_gray> <gray>الفئة: </gray><yellow>القطط</yellow>"
+      - "<yellow>⭐ ملصق Veba</yellow> <gray>(انقر للإرسال)</gray>"
+  love_cat_2:
+    name: "<gradient:#FF9966:#FF5E62>قط واقع في الحب</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>قط واقع في الحب</b></gradient>"
+      - "<gray>الرمز: </gray><aqua>:love_cat_2:</aqua> <dark_gray>|</dark_gray> <gray>الفئة: </gray><yellow>القطط</yellow>"
+      - "<yellow>⭐ ملصق Veba</yellow> <gray>(انقر للإرسال)</gray>"
+  love_cat_3:
+    name: "<gradient:#FF9966:#FF5E62>قط حنون</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>قط حنون</b></gradient>"
+      - "<gray>الرمز: </gray><aqua>:love_cat_3:</aqua> <dark_gray>|</dark_gray> <gray>الفئة: </gray><yellow>القطط</yellow>"
+      - "<yellow>⭐ ملصق Veba</yellow> <gray>(انقر للإرسال)</gray>"
+  love_cat_4:
+    name: "<gradient:#FF9966:#FF5E62>قط يرسل قبلة</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>قط يرسل قبلة</b></gradient>"
+      - "<gray>الرمز: </gray><aqua>:love_cat_4:</aqua> <dark_gray>|</dark_gray> <gray>الفئة: </gray><yellow>القطط</yellow>"
+      - "<yellow>⭐ ملصق Veba</yellow> <gray>(انقر للإرسال)</gray>"
+  love_cat_5:
+    name: "<gradient:#FF9966:#FF5E62>قط رومانسي</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>قط رومانسي</b></gradient>"
+      - "<gray>الرمز: </gray><aqua>:love_cat_5:</aqua> <dark_gray>|</dark_gray> <gray>الفئة: </gray><yellow>القطط</yellow>"
+      - "<yellow>⭐ ملصق Veba</yellow> <gray>(انقر للإرسال)</gray>"
+  sad_cat_1:
+    name: "<gradient:#FF9966:#FF5E62>قط منهار</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>قط منهار</b></gradient>"
+      - "<gray>الرمز: </gray><aqua>:sad_cat_1:</aqua> <dark_gray>|</dark_gray> <gray>الفئة: </gray><yellow>القطط</yellow>"
+      - "<yellow>⭐ ملصق Veba</yellow> <gray>(انقر للإرسال)</gray>"
+  sad_cat_2:
+    name: "<gradient:#FF9966:#FF5E62>قط حزين وكئيب</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>قط حزين وكئيب</b></gradient>"
+      - "<gray>الرمز: </gray><aqua>:sad_cat_2:</aqua> <dark_gray>|</dark_gray> <gray>الفئة: </gray><yellow>القطط</yellow>"
+      - "<yellow>⭐ ملصق Veba</yellow> <gray>(انقر للإرسال)</gray>"
+  sad_cat_3:
+    name: "<gradient:#FF9966:#FF5E62>قط وحيد</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>قط وحيد</b></gradient>"
+      - "<gray>الرمز: </gray><aqua>:sad_cat_3:</aqua> <dark_gray>|</dark_gray> <gray>الفئة: </gray><yellow>القطط</yellow>"
+      - "<yellow>⭐ ملصق Veba</yellow> <gray>(انقر للإرسال)</gray>"
+  sad_cat_4:
+    name: "<gradient:#FF9966:#FF5E62>قط كئيب</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>قط كئيب</b></gradient>"
+      - "<gray>الرمز: </gray><aqua>:sad_cat_4:</aqua> <dark_gray>|</dark_gray> <gray>الفئة: </gray><yellow>القطط</yellow>"
+      - "<yellow>⭐ ملصق Veba</yellow> <gray>(انقر للإرسال)</gray>"
+  sad_cat_5:
+    name: "<gradient:#FF9966:#FF5E62>قط مهموم</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>قط مهموم</b></gradient>"
+      - "<gray>الرمز: </gray><aqua>:sad_cat_5:</aqua> <dark_gray>|</dark_gray> <gray>الفئة: </gray><yellow>القطط</yellow>"
+      - "<yellow>⭐ ملصق Veba</yellow> <gray>(انقر للإرسال)</gray>"
+  sad_cat_6:
+    name: "<gradient:#FF9966:#FF5E62>قط مغرورق العينين</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>قط مغرورق العينين</b></gradient>"
+      - "<gray>الرمز: </gray><aqua>:sad_cat_6:</aqua> <dark_gray>|</dark_gray> <gray>الفئة: </gray><yellow>القطط</yellow>"
+      - "<yellow>⭐ ملصق Veba</yellow> <gray>(انقر للإرسال)</gray>"
+  surprised_cat_1:
+    name: "<gradient:#FF9966:#FF5E62>قط مصدوم</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>قط مصدوم</b></gradient>"
+      - "<gray>الرمز: </gray><aqua>:surprised_cat_1:</aqua> <dark_gray>|</dark_gray> <gray>الفئة: </gray><yellow>القطط</yellow>"
+      - "<yellow>⭐ ملصق Veba</yellow> <gray>(انقر للإرسال)</gray>"
+  surprised_cat_2:
+    name: "<gradient:#FF9966:#FF5E62>قط جاحظ العينين</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>قط جاحظ العينين</b></gradient>"
+      - "<gray>الرمز: </gray><aqua>:surprised_cat_2:</aqua> <dark_gray>|</dark_gray> <gray>الفئة: </gray><yellow>القطط</yellow>"
+      - "<yellow>⭐ ملصق Veba</yellow> <gray>(انقر للإرسال)</gray>"
+  surprised_cat_3:
+    name: "<gradient:#FF9966:#FF5E62>قط عاجز عن الكلام</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>قط عاجز عن الكلام</b></gradient>"
+      - "<gray>الرمز: </gray><aqua>:surprised_cat_3:</aqua> <dark_gray>|</dark_gray> <gray>الفئة: </gray><yellow>القطط</yellow>"
+      - "<yellow>⭐ ملصق Veba</yellow> <gray>(انقر للإرسال)</gray>"
+  surprised_cat_4:
+    name: "<gradient:#FF9966:#FF5E62>قط مندهش للغاية</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>قط مندهش للغاية</b></gradient>"
+      - "<gray>الرمز: </gray><aqua>:surprised_cat_4:</aqua> <dark_gray>|</dark_gray> <gray>الفئة: </gray><yellow>القطط</yellow>"
+      - "<yellow>⭐ ملصق Veba</yellow> <gray>(انقر للإرسال)</gray>"
+  blushing_cat_1:
+    name: "<gradient:#FF9966:#FF5E62>هريرة خجولة</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>هريرة خجولة</b></gradient>"
+      - "<gray>الرمز: </gray><aqua>:blushing_cat_1:</aqua> <dark_gray>|</dark_gray> <gray>الفئة: </gray><yellow>القطط</yellow>"
+      - "<yellow>⭐ ملصق Veba</yellow> <gray>(انقر للإرسال)</gray>"
+  blushing_cat_2:
+    name: "<gradient:#FF9966:#FF5E62>قط خجول</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>قط خجول</b></gradient>"
+      - "<gray>الرمز: </gray><aqua>:blushing_cat_2:</aqua> <dark_gray>|</dark_gray> <gray>الفئة: </gray><yellow>القطط</yellow>"
+      - "<yellow>⭐ ملصق Veba</yellow> <gray>(انقر للإرسال)</gray>"
+  bouquet_cat:
+    name: "<gradient:#FF9966:#FF5E62>قط يحمل باقة ورد</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>قط يحمل باقة ورد</b></gradient>"
+      - "<gray>الرمز: </gray><aqua>:bouquet_cat:</aqua> <dark_gray>|</dark_gray> <gray>الفئة: </gray><yellow>القطط</yellow>"
+      - "<yellow>⭐ ملصق Veba</yellow> <gray>(انقر للإرسال)</gray>"
+  peeking_cat:
+    name: "<gradient:#FF9966:#FF5E62>قط يختلس النظر</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>قط يختلس النظر</b></gradient>"
+      - "<gray>الرمز: </gray><aqua>:peeking_cat:</aqua> <dark_gray>|</dark_gray> <gray>الفئة: </gray><yellow>القطط</yellow>"
+      - "<yellow>⭐ ملصق Veba</yellow> <gray>(انقر للإرسال)</gray>"
+  diplomat_cat:
+    name: "<gradient:#FF9966:#FF5E62>قط دبلوماسي</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>قط دبلوماسي</b></gradient>"
+      - "<gray>الرمز: </gray><aqua>:diplomat_cat:</aqua> <dark_gray>|</dark_gray> <gray>الفئة: </gray><yellow>القطط</yellow>"
+      - "<yellow>⭐ ملصق Veba</yellow> <gray>(انقر للإرسال)</gray>"
+  thinking_cat:
+    name: "<gradient:#FF9966:#FF5E62>قط فيلسوف</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>قط فيلسوف</b></gradient>"
+      - "<gray>الرمز: </gray><aqua>:thinking_cat:</aqua> <dark_gray>|</dark_gray> <gray>الفئة: </gray><yellow>القطط</yellow>"
+      - "<yellow>⭐ ملصق Veba</yellow> <gray>(انقر للإرسال)</gray>"
+  red_cat:
+    name: "<gradient:#FF9966:#FF5E62>قط ناري أحمر</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>قط ناري أحمر</b></gradient>"
+      - "<gray>الرمز: </gray><aqua>:red_cat:</aqua> <dark_gray>|</dark_gray> <gray>الفئة: </gray><yellow>القطط</yellow>"
+      - "<yellow>⭐ ملصق Veba</yellow> <gray>(انقر للإرسال)</gray>"
+  glance_cat:
+    name: "<gradient:#FF9966:#FF5E62>قط ينظر بطرف عينه</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>قط ينظر بطرف عينه</b></gradient>"
+      - "<gray>الرمز: </gray><aqua>:glance_cat:</aqua> <dark_gray>|</dark_gray> <gray>الفئة: </gray><yellow>القطط</yellow>"
+      - "<yellow>⭐ ملصق Veba</yellow> <gray>(انقر للإرسال)</gray>"
+  waking_cat:
+    name: "<gradient:#FF9966:#FF5E62>قط مستيقظ بمزاج عكر</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>قط مستيقظ بمزاج عكر</b></gradient>"
+      - "<gray>الرمز: </gray><aqua>:waking_cat:</aqua> <dark_gray>|</dark_gray> <gray>الفئة: </gray><yellow>القطط</yellow>"
+      - "<yellow>⭐ ملصق Veba</yellow> <gray>(انقر للإرسال)</gray>"
+  xs_cat:
+    name: "<gradient:#FF9966:#FF5E62>قط الجيب الصغير</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>قط الجيب الصغير</b></gradient>"
+      - "<gray>الرمز: </gray><aqua>:xs_cat:</aqua> <dark_gray>|</dark_gray> <gray>الفئة: </gray><yellow>القطط</yellow>"
+      - "<yellow>⭐ ملصق Veba</yellow> <gray>(انقر للإرسال)</gray>"
+  screaming_cat:
+    name: "<gradient:#FF9966:#FF5E62>قط يصرخ من الهلع</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>قط يصرخ من الهلع</b></gradient>"
+      - "<gray>الرمز: </gray><aqua>:screaming_cat:</aqua> <dark_gray>|</dark_gray> <gray>الفئة: </gray><yellow>القطط</yellow>"
+      - "<yellow>⭐ ملصق Veba</yellow> <gray>(انقر للإرسال)</gray>"
+  staring_dog:
+    name: "<gradient:#4E65FF:#92EFFD>كلب يحدق</gradient>"
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>كلب يحدق</b></gradient>"
+      - "<gray>الرمز: </gray><aqua>:staring_dog:</aqua> <dark_gray>|</dark_gray> <gray>الفئة: </gray><yellow>الكلاب</yellow>"
+      - "<yellow>⭐ ملصق Veba</yellow> <gray>(انقر للإرسال)</gray>"
+  biting_dog:
+    name: "<gradient:#4E65FF:#92EFFD>جرو عاض</gradient>"
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>جرو عاض</b></gradient>"
+      - "<gray>الرمز: </gray><aqua>:biting_dog:</aqua> <dark_gray>|</dark_gray> <gray>الفئة: </gray><yellow>الكلاب</yellow>"
+      - "<yellow>⭐ ملصق Veba</yellow> <gray>(انقر للإرسال)</gray>"
+  calling_dog:
+    name: "<gradient:#4E65FF:#92EFFD>كلب يتحدث بالهاتف</gradient>"
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>كلب يتحدث بالهاتف</b></gradient>"
+      - "<gray>الرمز: </gray><aqua>:calling_dog:</aqua> <dark_gray>|</dark_gray> <gray>الفئة: </gray><yellow>الكلاب</yellow>"
+      - "<yellow>⭐ ملصق Veba</yellow> <gray>(انقر للإرسال)</gray>"
+  halay_dog:
+    name: "<gradient:#4E65FF:#92EFFD>كلب راقص في الحفلة</gradient>"
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>كلب راقص في الحفلة</b></gradient>"
+      - "<gray>الرمز: </gray><aqua>:halay_dog:</aqua> <dark_gray>|</dark_gray> <gray>الفئة: </gray><yellow>الكلاب</yellow>"
+      - "<yellow>⭐ ملصق Veba</yellow> <gray>(انقر للإرسال)</gray>"
+  scared_dog:
+    name: "<gradient:#4E65FF:#92EFFD>جرو مرعوب</gradient>"
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>جرو مرعوب</b></gradient>"
+      - "<gray>الرمز: </gray><aqua>:scared_dog:</aqua> <dark_gray>|</dark_gray> <gray>الفئة: </gray><yellow>الكلاب</yellow>"
+      - "<yellow>⭐ ملصق Veba</yellow> <gray>(انقر للإرسال)</gray>"
+  maddening_dog:
+    name: "<gradient:#4E65FF:#92EFFD>كلب ماكر ساخر</gradient>"
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>كلب ماكر ساخر</b></gradient>"
+      - "<gray>الرمز: </gray><aqua>:maddening_dog:</aqua> <dark_gray>|</dark_gray> <gray>الفئة: </gray><yellow>الكلاب</yellow>"
+      - "<yellow>⭐ ملصق Veba</yellow> <gray>(انقر للإرسال)</gray>"
+  angry_dog_1:
+    name: "<gradient:#4E65FF:#92EFFD>كلب يزمجر</gradient>"
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>كلب يزمجر</b></gradient>"
+      - "<gray>الرمز: </gray><aqua>:angry_dog_1:</aqua> <dark_gray>|</dark_gray> <gray>الفئة: </gray><yellow>الكلاب</yellow>"
+      - "<yellow>⭐ ملصق Veba</yellow> <gray>(انقر للإرسال)</gray>"
+  angry_dog_2:
+    name: "<gradient:#4E65FF:#92EFFD>كلب يكشر عن أنيابه</gradient>"
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>كلب يكشر عن أنيابه</b></gradient>"
+      - "<gray>الرمز: </gray><aqua>:angry_dog_2:</aqua> <dark_gray>|</dark_gray> <gray>الفئة: </gray><yellow>الكلاب</yellow>"
+      - "<yellow>⭐ ملصق Veba</yellow> <gray>(انقر للإرسال)</gray>"
+  blushing_dog:
+    name: "<gradient:#4E65FF:#92EFFD>جرو خجول</gradient>"
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>جرو خجول</b></gradient>"
+      - "<gray>الرمز: </gray><aqua>:blushing_dog:</aqua> <dark_gray>|</dark_gray> <gray>الفئة: </gray><yellow>الكلاب</yellow>"
+      - "<yellow>⭐ ملصق Veba</yellow> <gray>(انقر للإرسال)</gray>"
+  sad_dog_1:
+    name: "<gradient:#4E65FF:#92EFFD>جرو حزين النظرات</gradient>"
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>جرو حزين النظرات</b></gradient>"
+      - "<gray>الرمز: </gray><aqua>:sad_dog_1:</aqua> <dark_gray>|</dark_gray> <gray>الفئة: </gray><yellow>الكلاب</yellow>"
+      - "<yellow>⭐ ملصق Veba</yellow> <gray>(انقر للإرسال)</gray>"
+  sad_dog_2:
+    name: "<gradient:#4E65FF:#92EFFD>كلب مكسور الخاطر</gradient>"
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>كلب مكسور الخاطر</b></gradient>"
+      - "<gray>الرمز: </gray><aqua>:sad_dog_2:</aqua> <dark_gray>|</dark_gray> <gray>الفئة: </gray><yellow>الكلاب</yellow>"
+      - "<yellow>⭐ ملصق Veba</yellow> <gray>(انقر للإرسال)</gray>"
+  surprised_dog_1:
+    name: "<gradient:#4E65FF:#92EFFD>كلب محتار</gradient>"
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>كلب محتار</b></gradient>"
+      - "<gray>الرمز: </gray><aqua>:surprised_dog_1:</aqua> <dark_gray>|</dark_gray> <gray>الفئة: </gray><yellow>الكلاب</yellow>"
+      - "<yellow>⭐ ملصق Veba</yellow> <gray>(انقر للإرسال)</gray>"
+  surprised_dog_2:
+    name: "<gradient:#4E65FF:#92EFFD>كلب متجمد من الصدمة</gradient>"
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>كلب متجمد من الصدمة</b></gradient>"
+      - "<gray>الرمز: </gray><aqua>:surprised_dog_2:</aqua> <dark_gray>|</dark_gray> <gray>الفئة: </gray><yellow>الكلاب</yellow>"
+      - "<yellow>⭐ ملصق Veba</yellow> <gray>(انقر للإرسال)</gray>"
+  surprised_dog_3:
+    name: "<gradient:#4E65FF:#92EFFD>جرو واسع العينين</gradient>"
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>جرو واسع العينين</b></gradient>"
+      - "<gray>الرمز: </gray><aqua>:surprised_dog_3:</aqua> <dark_gray>|</dark_gray> <gray>الفئة: </gray><yellow>الكلاب</yellow>"
+      - "<yellow>⭐ ملصق Veba</yellow> <gray>(انقر للإرسال)</gray>"
+  surprised_dog_4:
+    name: "<gradient:#4E65FF:#92EFFD>كلب فزع</gradient>"
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>كلب فزع</b></gradient>"
+      - "<gray>الرمز: </gray><aqua>:surprised_dog_4:</aqua> <dark_gray>|</dark_gray> <gray>الفئة: </gray><yellow>الكلاب</yellow>"
+      - "<yellow>⭐ ملصق Veba</yellow> <gray>(انقر للإرسال)</gray>"
+  surprised_dog_5:
+    name: "<gradient:#4E65FF:#92EFFD>كلب مذهول</gradient>"
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>كلب مذهول</b></gradient>"
+      - "<gray>الرمز: </gray><aqua>:surprised_dog_5:</aqua> <dark_gray>|</dark_gray> <gray>الفئة: </gray><yellow>الكلاب</yellow>"
+      - "<yellow>⭐ ملصق Veba</yellow> <gray>(انقر للإرسال)</gray>"
+  surprised_dog_6:
+    name: "<gradient:#4E65FF:#92EFFD>كلب مذهول وتائه</gradient>"
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>كلب مذهول وتائه</b></gradient>"
+      - "<gray>الرمز: </gray><aqua>:surprised_dog_6:</aqua> <dark_gray>|</dark_gray> <gray>الفئة: </gray><yellow>الكلاب</yellow>"
+      - "<yellow>⭐ ملصق Veba</yellow> <gray>(انقر للإرسال)</gray>"
+  enik:
+    name: "<gradient:#FF758C:#FF7EB3>إنيك اللطيف</gradient>"
+    hover-text:
+      - "<gradient:#FF758C:#FF7EB3><b>إنيك اللطيف</b></gradient>"
+      - "<gray>الرمز: </gray><aqua>:enik:</aqua> <dark_gray>|</dark_gray> <gray>الفئة: </gray><yellow>إنيك وإنيكي</yellow>"
+      - "<yellow>⭐ ملصق Veba</yellow> <gray>(انقر للإرسال)</gray>"
+  enike:
+    name: "<gradient:#FF758C:#FF7EB3>إنيكي الجميلة</gradient>"
+    hover-text:
+      - "<gradient:#FF758C:#FF7EB3><b>إنيكي الجميلة</b></gradient>"
+      - "<gray>الرمز: </gray><aqua>:enike:</aqua> <dark_gray>|</dark_gray> <gray>الفئة: </gray><yellow>إنيك وإنيكي</yellow>"
+      - "<yellow>⭐ ملصق Veba</yellow> <gray>(انقر للإرسال)</gray>"
+  enik_ve_enike:
+    name: "<gradient:#FF758C:#FF7EB3>حب إنيك وإنيكي الحقيقي</gradient>"
+    hover-text:
+      - "<gradient:#FF758C:#FF7EB3><b>حب إنيك وإنيكي الحقيقي</b></gradient>"
+      - "<gray>الرمز: </gray><aqua>:enik_ve_enike:</aqua> <dark_gray>|</dark_gray> <gray>الفئة: </gray><yellow>إنيك وإنيكي</yellow>"
+      - "<yellow>⭐ ملصق Veba</yellow> <gray>(انقر للإرسال)</gray>"
+  enik_ve_enike_nisan:
+    name: "<gradient:#FF758C:#FF7EB3>خطوبة إنيك وإنيكي</gradient>"
+    hover-text:
+      - "<gradient:#FF758C:#FF7EB3><b>خطوبة إنيك وإنيكي</b></gradient>"
+      - "<gray>الرمز: </gray><aqua>:enik_ve_enike_nisan:</aqua> <dark_gray>|</dark_gray> <gray>الفئة: </gray><yellow>إنيك وإنيكي</yellow>"
+      - "<yellow>⭐ ملصق Veba</yellow> <gray>(انقر للإرسال)</gray>"
+  enik_ve_enike_cocuk:
+    name: "<gradient:#FF758C:#FF7EB3>فرحة إنيك وإنيكي بالطفل</gradient>"
+    hover-text:
+      - "<gradient:#FF758C:#FF7EB3><b>فرحة إنيك وإنيكي بالطفل</b></gradient>"
+      - "<gray>الرمز: </gray><aqua>:enik_ve_enike_cocuk:</aqua> <dark_gray>|</dark_gray> <gray>الفئة: </gray><yellow>إنيك وإنيكي</yellow>"
+      - "<yellow>⭐ ملصق Veba</yellow> <gray>(انقر للإرسال)</gray>"
+  enik_ve_enike_cocuklar:
+    name: "<gradient:#FF758C:#FF7EB3>عائلة إنيك وإنيكي السعيدة</gradient>"
+    hover-text:
+      - "<gradient:#FF758C:#FF7EB3><b>عائلة إنيك وإنيكي السعيدة</b></gradient>"
+      - "<gray>الرمز: </gray><aqua>:enik_ve_enike_cocuklar:</aqua> <dark_gray>|</dark_gray> <gray>الفئة: </gray><yellow>إنيك وإنيكي</yellow>"
+      - "<yellow>⭐ ملصق Veba</yellow> <gray>(انقر للإرسال)</gray>"
+  patrick:
+    name: "<gradient:#FAD961:#F76B1C>بسيط نجم</gradient>"
+    hover-text:
+      - "<gradient:#FAD961:#F76B1C><b>بسيط نجم</b></gradient>"
+      - "<gray>الرمز: </gray><aqua>:patrick:</aqua> <dark_gray>|</dark_gray> <gray>الفئة: </gray><yellow>خاص وميمز</yellow>"
+      - "<yellow>⭐ ملصق Veba</yellow> <gray>(انقر للإرسال)</gray>"
+  flirty_bee:
+    name: "<gradient:#FAD961:#F76B1C>نحلة مغازلة</gradient>"
+    hover-text:
+      - "<gradient:#FAD961:#F76B1C><b>نحلة مغازلة</b></gradient>"
+      - "<gray>الرمز: </gray><aqua>:flirty_bee:</aqua> <dark_gray>|</dark_gray> <gray>الفئة: </gray><yellow>خاص وميمز</yellow>"
+      - "<yellow>⭐ ملصق Veba</yellow> <gray>(انقر للإرسال)</gray>"
+  lashed_bee:
+    name: "<gradient:#FAD961:#F76B1C>نحلة أنيقة ذات رموش</gradient>"
+    hover-text:
+      - "<gradient:#FAD961:#F76B1C><b>نحلة أنيقة ذات رموش</b></gradient>"
+      - "<gray>الرمز: </gray><aqua>:lashed_bee:</aqua> <dark_gray>|</dark_gray> <gray>الفئة: </gray><yellow>خاص وميمز</yellow>"
+      - "<yellow>⭐ ملصق Veba</yellow> <gray>(انقر للإرسال)</gray>"
+  aykut_fan:
+    name: "<gradient:#FAD961:#F76B1C>أيكوت وحب المروحة</gradient>"
+    hover-text:
+      - "<gradient:#FAD961:#F76B1C><b>أيكوت وحب المروحة</b></gradient>"
+      - "<gray>الرمز: </gray><aqua>:aykut_fan:</aqua> <dark_gray>|</dark_gray> <gray>الفئة: </gray><yellow>خاص وميمز</yellow>"
+      - "<yellow>⭐ ملصق Veba</yellow> <gray>(انقر للإرسال)</gray>"
+  hamster_myshyla:
+    name: "<gradient:#FAD961:#F76B1C>الهامستر السمين ميشيلا</gradient>"
+    hover-text:
+      - "<gradient:#FAD961:#F76B1C><b>الهامستر السمين ميشيلا</b></gradient>"
+      - "<gray>الرمز: </gray><aqua>:hamster_myshyla:</aqua> <dark_gray>|</dark_gray> <gray>الفئة: </gray><yellow>خاص وميمز</yellow>"
+      - "<yellow>⭐ ملصق Veba</yellow> <gray>(انقر للإرسال)</gray>"
+  theodore:
+    name: "<gradient:#FAD961:#F76B1C>الحكيم ثيودور</gradient>"
+    hover-text:
+      - "<gradient:#FAD961:#F76B1C><b>الحكيم ثيودور</b></gradient>"
+      - "<gray>الرمز: </gray><aqua>:theodore:</aqua> <dark_gray>|</dark_gray> <gray>الفئة: </gray><yellow>خاص وميمز</yellow>"
+      - "<yellow>⭐ ملصق Veba</yellow> <gray>(انقر للإرسال)</gray>"
+  off_mood:
+    name: "<gradient:#FAD961:#F76B1C>تنهيدة إرهاق</gradient>"
+    hover-text:
+      - "<gradient:#FAD961:#F76B1C><b>تنهيدة إرهاق</b></gradient>"
+      - "<gray>الرمز: </gray><aqua>:off_mood:</aqua> <dark_gray>|</dark_gray> <gray>الفئة: </gray><yellow>خاص وميمز</yellow>"
+      - "<yellow>⭐ ملصق Veba</yellow> <gray>(انقر للإرسال)</gray>"
+  angry_rage:
+    name: "<gradient:#FAD961:#F76B1C>وضع الغضب الأقصى</gradient>"
+    hover-text:
+      - "<gradient:#FAD961:#F76B1C><b>وضع الغضب الأقصى</b></gradient>"
+      - "<gray>الرمز: </gray><aqua>:angry_rage:</aqua> <dark_gray>|</dark_gray> <gray>الفئة: </gray><yellow>خاص وميمز</yellow>"
+      - "<yellow>⭐ ملصق Veba</yellow> <gray>(انقر للإرسال)</gray>"
+  blushing_1:
+    name: "<gradient:#FAD961:#F76B1C>احمرار خجول</gradient>"
+    hover-text:
+      - "<gradient:#FAD961:#F76B1C><b>احمرار خجول</b></gradient>"
+      - "<gray>الرمز: </gray><aqua>:blushing_1:</aqua> <dark_gray>|</dark_gray> <gray>الفئة: </gray><yellow>خاص وميمز</yellow>"
+      - "<yellow>⭐ ملصق Veba</yellow> <gray>(انقر للإرسال)</gray>"
+  blushing_2:
+    name: "<gradient:#FAD961:#F76B1C>خجل لطيف ومحبب</gradient>"
+    hover-text:
+      - "<gradient:#FAD961:#F76B1C><b>خجل لطيف ومحبب</b></gradient>"
+      - "<gray>الرمز: </gray><aqua>:blushing_2:</aqua> <dark_gray>|</dark_gray> <gray>الفئة: </gray><yellow>خاص وميمز</yellow>"
+      - "<yellow>⭐ ملصق Veba</yellow> <gray>(انقر للإرسال)</gray>"
+  inci_osurdu:
+    name: "<gradient:#FAD961:#F76B1C>ميم إنجي الكلاسيكي</gradient>"
+    hover-text:
+      - "<gradient:#FAD961:#F76B1C><b>ميم إنجي الكلاسيكي</b></gradient>"
+      - "<gray>الرمز: </gray><aqua>:inci_osurdu:</aqua> <dark_gray>|</dark_gray> <gray>الفئة: </gray><yellow>خاص وميمز</yellow>"
+      - "<yellow>⭐ ملصق Veba</yellow> <gray>(انقر للإرسال)</gray>"
+
+# Emoji Picker GUI Components
+emoji-gui:
+  title: "<gradient:#FFE000:#799F0C><b>✦ كتالوج الإيموجي ✦</b></gradient>"
+  tab-all: "<gold><b>✦ جميع الإيموجي</b></gold>"
+  cat-lore:
+    - "<dark_gray>الفئة: <white>{category}</white></dark_gray>"
+    - "<yellow>انقر للتصفية حسب هذه الفئة.</yellow>"
+  switch-stickers: "<gradient:#FF5555:#FFAA00><b>التبديل إلى الملصقات ➔</b></gradient>"
+  switch-lore:
+    - "<gray>استعراض ملصقات الدردشة HD</gray>"
+    - "<gray>في وضع المعرض الكامل.</gray>"
+    - "<yellow>انقر للتبديل!</yellow>"
+  available: "<green>✔ متاح</green>"
+  locked: "<red>✖ مغلق (يتطلب إذن)</red>"
+  click-suggest: "<yellow>نقرة يسار: <gray>نسخ إلى الدردشة</gray></yellow>"
+  click-send: "<green>▶ نقرة يسار: إرسال إلى الدردشة</green>"
+  shift-send: "<aqua>▶ Shift + نقرة يسار: إرسال (إبقاء القائمة)</aqua>"
+  right-suggest: "<yellow>▶ نقرة يمين: إضافة إلى الدردشة</yellow>"
+  suggest-hint: "<gray>(انقر للإضافة إلى الدردشة): </gray>"
+  suggest-button: "<yellow><click:suggest_command:'{code} '>[✏ إضافة]</click></yellow>"
+  previous-page: "<yellow>« الصفحة السابقة</yellow>"
+  next-page: "<yellow>الصفحة التالية »</yellow>"
+  page-info: "<gold>صفحة {current} / {total}</gold>"
+  total-emojis: "<gray>الإجمالي {count} إيموجي</gray>"
+  close: "<red>إغلاق القائمة</red>"
+
+# Emoji Command Messages
+emoji-cmd:
+  only-players: "<red>هذا الأمر متاح فقط للاعبين!</red>"
+  search-usage: "<red>الاستخدام: </red><yellow>/emoji search <كلمة البحث></yellow>"
+  send-usage: "<red>الاستخدام: </red><yellow>/emoji send <الرمز/المعرف></yellow>"
+  search-no-match: "<red>لم يتم العثور على إيموجي مطابق: </red><yellow>{query}</yellow>"
+  search-header: "<gradient:#FFE000:#799F0C><b>✦ الإيموجي المطابقة ({count}) ✦</b></gradient>"
+  search-click-hint: "<yellow>انقر لنسخ الرمز في الدردشة</yellow>"
+  list-header: "<gradient:#FFE000:#799F0C><b>✦ إجمالي {count} إيموجي متاح ✦</b></gradient>"
+  help-header: "<gradient:#FFE000:#799F0C><b>✦ VebaStickers والإيموجي ✦</b></gradient>"
+  help-gui: "<yellow>/emoji</yellow> <gray>- فتح قائمة اختيار الإيموجي التفاعلية</gray>"
+  help-send: "<yellow>/emoji send <الرمز/المعرف></yellow> <gray>- إرسال إيموجي مباشرة إلى الدردشة</gray>"
+  help-search: "<yellow>/emoji search <بحث></yellow> <gray>- البحث عن الإيموجي بالاسم أو الرمز</gray>"
+  help-list: "<yellow>/emoji list</yellow> <gray>- عرض قائمة قابلة للنقر لجميع الإيموجي</gray>"
+  help-cat: "<yellow>/emoji <الفئة></yellow> <gray>- فتح فئة معينة مباشرة</gray>"

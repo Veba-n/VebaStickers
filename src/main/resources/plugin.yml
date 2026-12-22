@@ -1,0 +1,78 @@
+name: VebaStickers
+version: '${version}'
+main: com.veba.sticker.StickerPlugin
+api-version: '1.13'
+folia-supported: true
+author: Veba
+description: Universal HD Chat Sticker & Emoji Suite with Zero-Pack Fallback, LuckPerms, PlaceholderAPI, and Geyser/Bedrock integration.
+softdepend:
+  - LuckPerms
+  - PlaceholderAPI
+  - Geyser-Spigot
+  - floodgate
+  - Vault
+  - PlayerPoints
+  - DiscordSRV
+
+commands:
+  emoji:
+    description: Open the interactive emoji picker GUI or search emojis.
+    aliases: [emojis, e, emoteler, ifadeler]
+    usage: /<command> [gui | search <query> | list | help]
+    permission: vebastickers.use
+  sticker:
+    description: Open the interactive sticker GUI catalog or manage sticker settings.
+    aliases: [s, stickers, emote, emotes, cikartma, cikartmalar, katalog, veba, vebasticker, vebastickers]
+    usage: /<command> [gui | send <id> | toggle | lang <code/list> | search <query> | favorites | help]
+    permission: sticker.gui
+  sbook:
+    description: Open the interactive sticker catalog book directly.
+    aliases: [stickerbook, sskitap, skitap]
+    usage: /<command>
+    permission: sticker.gui
+  stickeradmin:
+    description: Administrative controls and management suite for VebaStickers.
+    aliases: [sadmin, vsa, vebaadmin, vadm]
+    usage: /<command> [add | remove | give | take | givepack | takepack | ban | unban | status | verify | sync | exportbedrock | reload | gui]
+    permission: sticker.admin
+
+permissions:
+  sticker.gui:
+    description: Allows opening the sticker GUI catalog and book.
+    default: true
+  sticker.use:
+    description: Allows sending basic stickers in chat.
+    default: true
+  vebastickers.use:
+    description: Universal permission to use stickers and emojis.
+    default: true
+  vebastickers.emoji.sign:
+    description: Allows using emojis on signs.
+    default: true
+  vebastickers.emoji.anvil:
+    description: Allows using emojis in item renaming on anvils.
+    default: op
+  vebastickers.emoji.book:
+    description: Allows using emojis in books.
+    default: true
+  vebastickers.emoji.command:
+    description: Allows using emojis in private messaging commands.
+    default: true
+  sticker.use.*:
+    description: Grants access to send all stickers.
+    default: op
+  sticker.vip+:
+    description: Grants access to the VIP+ sticker collection.
+    default: op
+  sticker.category.*:
+    description: Grants access to all sticker categories.
+    default: op
+  sticker.bypass.cooldown:
+    description: Allows bypassing the sticker chat cooldown.
+    default: op
+  sticker.bypass.limit:
+    description: Allows bypassing the per-message sticker and emoji limit.
+    default: op
+  sticker.admin:
+    description: Grants access to all administrative commands and the Admin Dashboard GUI.
+    default: op

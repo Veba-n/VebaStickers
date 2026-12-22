@@ -1,0 +1,1029 @@
+# ================================================================
+#               VebaStickers - 中文语言包 (zh.yml)
+# ================================================================
+# 支持 MiniMessage 格式标签和占位符。
+
+prefix: "<gradient:#FF5555:#FFAA00><b>[✦ VebaStickers ✦]</b></gradient> "
+
+# 玩家与聊天消息
+no-permission: "<red>您没有权限执行此命令或使用此功能！</red>"
+sticker-no-permission: "<red><b>[!]</b> 您需要 <gold>{permission}</gold> 权限才能发送 <yellow>{sticker}</yellow>！</red>"
+cooldown-active: "<red><b>[!]</b> 请等待 <yellow>{time}</yellow> 秒后再发送表情贴纸。</red>"
+max-limit-reached: "<red><b>[!]</b> 单条消息中最多只能发送 <yellow>{max}</yellow> 个贴纸！</red>"
+sticker-sent: "<green>表情已发送：<white>{sticker}</white></green>"
+sticker-not-found: "<red>未找到表情：<yellow>{name}</yellow></red>"
+category-not-found: "<red>未找到分类：<yellow>{category}</yellow></red>"
+toggle-enabled: "<green>表情音效与视觉效果现已 <b>开启</b>。</green>"
+toggle-disabled: "<yellow>表情音效与视觉效果现已 <b>关闭</b>。</yellow>"
+language-changed: "<green>您的语言已更改为 <white>{lang}</white>！</green>"
+player-lang-set: "<green>您的语言偏好已更新为 <white>{lang}</white>！</green>"
+player-not-found: "<red>找不到指定玩家！</red>"
+only-players: "<red>只有游戏内玩家才能执行此命令！</red>"
+banned-message: "<red>您的贴纸权限已被暂停！</red> <gray>(原因：{reason} | 剩余：{time})</gray>"
+ban-time-minutes: "{minutes} 分钟"
+ban-time-permanent: "永久"
+ban-time-expired: "已过期"
+ban-default-reason: "不当使用"
+
+# 材质包流程
+pack-download-sent: "<gold>⏳ 已发送表情材质包下载请求。</gold>"
+pack-manual-info: " <gray>如果屏幕未弹出下载提示：</gray>\n <gray>▶</gray> <aqua><click:open_url:'{url}'><b>[🌐 手动下载 (.zip)]</b></click></aqua> <gray>并放入 <i>.minecraft/resourcepacks</i> 目录。</gray>"
+pack-bedrock-synced: "<green>✔ 基岩版/手机版贴纸包已通过 Geyser 激活！输入 <gold><b>/sticker</b></gold> 打开目录。</green>"
+pack-bedrock-declined: "<yellow>⚠ 已跳过材质包。表情贴纸将以 :代码: 文本形式显示。随时输入 <gold>/sticker pack</gold> 即可启用高清材质。</yellow>"
+pack-loading-actionbar: "<gold>⏳ 正在下载 Veba 贴纸材质包...</gold>"
+pack-loaded-success: "<green>✔ 贴纸材质包加载成功！输入 <b>/sticker</b> 打开菜单。</green>"
+pack-declined-warning: "<yellow>⚠ 您拒绝了贴纸材质包。随时可以通过 </yellow><gold><click:run_command:'/sticker pack'><b>[📥 /sticker pack]</b></click></gold><yellow> 下载。</yellow>"
+pack-failed-error: "<red>❌ 无法自动下载贴纸材质包。</red>\n <gray>▶</gray> <gold><click:run_command:'/sticker pack'><b>[🔄 重试]</b></click></gold> <gray>|</gray> <aqua><click:open_url:'{url}'><b>[🌐 手动下载 (.zip)]</b></click></aqua>"
+pack-fallback-badge-hover: "<gold><b>{name}</b></gold><newline><gray>如需查看高清贴纸，请下载材质包：</gray><newline><yellow>▶ <b>/sticker pack</b></yellow>"
+pack-choice-full-success: "<green>✔ 已选择 <b>全高清材质与现代化界面体验</b>！正在加载资源包...</green>"
+pack-choice-stickers-success: "<green>✔ 已选择 <b>仅表情贴纸模式</b>！正在加载资源包...</green>"
+pack-prompt-gui-title: "<gradient:#FF5555:#FFAA00><b>✦ VebaStickers 安装设置 ✦</b></gradient>"
+pack-prompt-full-title: "<gradient:#00FF87:#60EFFF><b>✦ 全高清 + 现代化界面 ✦</b></gradient> <yellow>★</yellow>"
+pack-prompt-stickers-title: "<gradient:#FFD700:#FFA500><b>✦ 仅表情贴纸（经典界面） ✦</b></gradient>"
+pack-prompt-skip-title: "<gradient:#FF416C:#FF4B2B><b>✖ 跳过下载（纯文本模式）</b></gradient>"
+pack-prompt-remember-title: "<gold><b>记住我的偏好设置</b></gold>"
+pack-prompt-full-lore:
+  - "<dark_gray>──────────────────────────────</dark_gray>"
+  - "<gray>下载完整的高清材质体验：</gray>"
+  - "<white>• 聊天框高清动态表情贴纸与图标</white>"
+  - "<white>• 现代化霓虹风格界面菜单与边框</white>"
+  - "<white>• 个性化定制高清图标与成就勋章</white>"
+  - ""
+  - "<green>✔ 大小：约7 MB | 仅需下载一次，自动缓存！</green>"
+  - "<dark_gray>──────────────────────────────</dark_gray>"
+  - "<gold><b>▶ 点击下载完整材质包（推荐体验）</b></gold>"
+pack-prompt-stickers-lore:
+  - "<dark_gray>──────────────────────────────</dark_gray>"
+  - "<gray>仅下载表情贴纸材质：</gray>"
+  - "<white>• 聊天框高清动态表情贴纸</white>"
+  - "<white>• 保留原版经典原汁原味木箱界面</white>"
+  - ""
+  - "<green>✔ 大小：约7 MB | 仅需下载一次，自动缓存！</green>"
+  - "<dark_gray>──────────────────────────────</dark_gray>"
+  - "<yellow><b>▶ 点击仅下载表情贴纸</b></yellow>"
+pack-prompt-skip-lore:
+  - "<dark_gray>──────────────────────────────</dark_gray>"
+  - "<gray>暂不下载任何材质包。</gray>"
+  - "<white>• 贴纸在聊天框中将以 :pepe: 文本形式显示</white>"
+  - "<white>• 零带宽消耗，完全无延迟</white>"
+  - ""
+  - "<gray>您随时可以通过输入 </gray><yellow>/s pack</yellow><gray> 下载体验</gray>"
+  - "<dark_gray>──────────────────────────────</dark_gray>"
+  - "<red><b>▶ 点击跳过下载（经典文本模式）</b></red>"
+
+# 菜单模式与快捷键
+menu-mode-set: "<green>菜单显示模式已设置为：<yellow>{mode}</yellow></green>"
+menu-mode-mobile-notice: "<yellow>移动端触控表单仅对基岩版玩家可用。正在打开箱子界面...</yellow>"
+quick-access-item-name: "<gradient:#FF5555:#FFAA00><b>✦ 贴纸菜单 ✦</b></gradient>"
+quick-access-item-lore:
+  - "<gray>手持此物品时右键或轻触</gray>"
+  - "<gray>即可立即打开贴纸菜单！</gray>"
+  - ""
+  - "<yellow>▶ 点击 / 轻触：打开菜单</yellow>"
+
+# 交互式搜索模式
+search-header: "<dark_gray>========================================</dark_gray>"
+search-title: "       <gradient:#FF8C00:#FFD700><b>✦ 表情贴纸搜索模式 ✦</b></gradient>"
+search-prompt: "<yellow>请在聊天框中输入贴纸名称或代码：</yellow>"
+search-examples: "<gray>搜索示例：<white>pepe</white>、<white>cat</white>、<white>dog</white>、<white>heart</white></gray>"
+search-cancel-button: "<dark_gray>• </dark_gray><click:run_command:'/sticker cancelsearch'><hover:show_text:'<gray>取消搜索并返回菜单。</gray>'><red><b>[❌ 取消搜索]</b></red></hover></click>"
+search-canceled: "<gray>贴纸搜索模式已取消。</gray>"
+search-no-results: "<red>未找到匹配 '<yellow>{query}</yellow>' 的贴纸。</red>"
+search-results-found: "<green>🔍 找到 <white>{count}</white> 个匹配 '<yellow>{query}</yellow>' 的贴纸！</green>"
+
+# 命令帮助说明
+help-header: "<gold><b>贴纸系统命令：</b></gold>"
+help-cmd-main: "<yellow>/{label}</yellow> <gray>- 打开贴纸菜单（或空手双击 F 键！）。</gray>"
+help-cmd-book: "<yellow>/{label} book</yellow> <gray>- 打开翻页书画册目录。</gray>"
+help-cmd-mode: "<yellow>/{label} mode</yellow> <gray>- 切换菜单模式（箱子 / 展台）。</gray>"
+help-cmd-lang: "<yellow>/{label} lang <代码></yellow> <gray>- 更改个人语言设置。</gray>"
+help-cmd-search: "<yellow>/{label} search <关键词></yellow> <gray>- 搜索贴纸。</gray>"
+help-cmd-fav: "<yellow>/{label} fav</yellow> <gray>- 打开星标收藏夹。</gray>"
+help-cmd-recent: "<yellow>/{label} recent</yellow> <gray>- 查看最近发送的贴纸。</gray>"
+help-cmd-send: "<yellow>/{label} send <id></yellow> <gray>- 直接在聊天框发送贴纸。</gray>"
+help-cmd-pack: "<yellow>/{label} pack</yellow> <gray>- 下载贴纸材质包。</gray>"
+help-cmd-toggle: "<yellow>/{label} toggle</yellow> <gray>- 开启/关闭贴纸提示音。</gray>"
+
+# 管理员命令与面板
+admin-help-header: "<gold><b>管理员贴纸指令：</b></gold>"
+admin-only-players-gui: "<red>管理面板只能由游戏内管理员打开！</red>"
+admin-reload-success: "<green>VebaStickers 配置文件、贴纸与语言包重载成功！</green>"
+admin-give-success: "<green>已为玩家 <yellow>{player}</yellow> 授予 <gold>{sticker}</gold> 权限！</green>"
+admin-take-success: "<yellow>已收回玩家 <yellow>{player}</yellow> 的 <gold>{sticker}</gold> 权限！</yellow>"
+admin-lang-set: "<green>服务器默认语言已设置为 <white>{lang}</white>！</green>"
+admin-lang-invalid: "<red>无效的语言代码！可用语言：<yellow>{langs}</yellow></red>"
+admin-import-started: "<aqua>正在从 <white>{source}</white> 进行异步下载与解压...</aqua>"
+admin-import-success: "<green>成功向 <gold>{category}</gold> 导入 <white>{count}</white> 个贴纸（耗时 {time}ms）！材质包已更新。</green>"
+admin-import-failed: "<red>导入包失败：<white>{error}</white></red>"
+admin-import-dryrun-success: "<aqua>[预览]</aqua> <green><yellow>{source}</yellow> 解析完成：<white>{stickers}</white> 个贴纸，<white>{emojis}</white> 个表情，<gray>{skipped}</gray> 个跳过，<red>{missing}</red> 个缺失贴图 ({time}ms)。</green>"
+admin-import-migration-success: "<green>已从 <yellow>{source}</yellow> 导入 <white>{count}</white> 项 (<gold>{stickers}</gold> 个贴纸，<aqua>{emojis}</aqua> 个表情) 到 <gold>{category}</gold>，耗时 {time}ms！备份：<white>{backup}</white></green>"
+admin-import-rollback-started: "<yellow>正在回滚导入快照 <white>{backup}</white>...</yellow>"
+admin-import-rollback-success: "<green>已成功回滚导入 <white>{backup}</white> 并在 {time}ms 内重新同步资源包！</green>"
+admin-import-rollback-failed: "<red>导入回滚失败：<white>{error}</white></red>"
+admin-import-no-sources: "<yellow>未检测到 ItemsAdder、Oraxen、Nexo 或本地导入包。</yellow>"
+admin-ban-success: "<green>玩家 <yellow>{player}</yellow> 已被禁止使用贴纸 <gold>{duration}</gold> 分钟。</green>"
+admin-unban-success: "<green>已解除玩家 <yellow>{player}</yellow> 的贴纸封禁。</green>"
+admin-sync-success: "<green>动态材质包已重新生成，SHA-1 校验码已更新！</green>"
+admin-pack-granted: "<green>已为玩家 <yellow>{player}</yellow> 授予 <gold>{pack}</gold> 贴纸包权限！</green>"
+admin-pack-unlocked-notify: "<gold>恭喜！<b>{pack}</b> 贴纸包已成功解锁！⭐</gold>"
+admin-pack-revoked: "<yellow>已取消玩家 <white>{player}</white> 的 <gold>{pack}</gold> 贴纸包权限。</yellow>"
+admin-add-processing: "<yellow>正在处理高清图片 ({res}x{res}) 并编译材质包...</yellow>"
+admin-add-success: "<green><b>成功！</b> 贴纸 <yellow>{id}</yellow> 已以高清配置 ({profile}) 添加，材质包已更新！</green>"
+admin-remove-processing: "<yellow>正在删除贴纸 <white>{id}</white> 并更新材质包...</yellow>"
+admin-remove-success: "<green><b>成功！</b> 贴纸 <yellow>{id}</yellow> 已成功删除，材质包已重新生成。</green>"
+admin-remove-failed: "<red>删除贴纸时出错或贴纸不存在。</red>"
+admin-sendpack-target: "<green>已向 <yellow>{player}</yellow> 发送材质包下载提示。</green>"
+admin-sendpack-all: "<green>已向全部 <yellow>{count}</yellow> 名在线玩家发送材质包下载提示。</green>"
+admin-test-preview: "<green>发送测试预览：{name}</green>"
+admin-test-item-added: "<aqua>贴纸模型物品已添加到您的背包。</aqua>"
+admin-stats-header: "<gradient:#FF8C00:#FFD700><b>✦ 最受欢迎表情贴纸 ✦</b></gradient>"
+admin-stats-empty: "<gray>暂无使用统计数据。</gray>"
+admin-info-header: "<gradient:#9900EF:#4300FF><b>═════════ 贴纸详细信息 ═════════</b></gradient>"
+admin-info-footer: "<gradient:#9900EF:#4300FF><b>═══════════════════════════════════════</b></gradient>"
+admin-list-header: "<gold><b>已安装贴纸 ({count})：</b></gold>"
+
+# GUI 界面与导航
+gui:
+  title: "<gradient:#FF5555:#FFAA00><b>✦ Veba 表情贴纸目录 ✦</b></gradient>"
+  previous-page: "<yellow><b>◀ 上一页</b></yellow>"
+  next-page: "<yellow><b>下一页 ▶</b></yellow>"
+  page-info: "<gold><b>第 {current} / {total} 页</b></gold>"
+  page-info-lore: "<gray>共 {count} 个贴纸</gray>"
+  close: "<red><b>关闭</b></red>"
+  close-lore: "<gray>点击退出菜单。</gray>"
+  view-gallery: "<gold><b>🖼️ 视图：画廊 (28格)</b></gold>"
+  view-gallery-lore:
+    - "<gray>当前模式：<aqua>紧凑画廊</aqua></gray>"
+    - "<yellow>▶ 点击切换到 3x3 巨型展台！</yellow>"
+  view-mega: "<gold><b>✨ 视图：3x3 巨型展台</b></gold>"
+  view-mega-lore:
+    - "<gray>当前模式：<yellow>超大展台</yellow></gray>"
+    - "<yellow>▶ 点击切换到紧凑画廊！</yellow>"
+  sound-enabled: "<green><b>🔊 贴纸音效：开启</b></green>"
+  sound-disabled: "<red><b>🔇 贴纸音效：关闭</b></red>"
+  sound-lore: "<gray>点击切换表情提示音。</gray>"
+  search-button: "<light_purple><b>🔍 搜索贴纸</b></light_purple>"
+  search-lore:
+    - "<gray>按名称或代码搜索。</gray>"
+    - "<yellow>▶ 点击并在聊天框输入！</yellow>"
+  search-active: "<gradient:#FF8C00:#FFD700><b>🔍 结果：\"{query}\"</b></gradient>"
+  search-active-lore:
+    - "<gray>点击重置搜索</gray>"
+    - "<yellow>▶ 点击查看全部贴纸</yellow>"
+
+  # 分类标签
+  tab-all-title: "全部目录"
+  tab-favorites-title: "我的收藏 ⭐"
+  tab-recents-title: "最近使用 ⏱"
+  category-unlocked-status: "<gray>解锁进度: <white>{unlocked}/{total} 已解锁</white></gray>"
+  lang-current: "<gray>当前语言: <yellow>{name} [{code}]</yellow></gray>"
+  lang-change-prompt: "<yellow>▶ 点击更改个人语言偏好</yellow>"
+  switch-emojis: "<gradient:#FFE000:#799F0C><b>✦ 查看表情图标 ➔</b></gradient>"
+  switch-emojis-lore:
+    - "<gray>浏览聊天行内紧凑表情</gray>"
+    - "<gray>以及常用快捷情绪符号。</gray>"
+    - "<yellow>▶ 点击切换至表情列表！</yellow>"
+  quick-guide: "<gold><b>📖 使用新手指南</b></gold>"
+  quick-guide-lore:
+    - "<gray>点击查看聊天贴纸使用指南。</gray>"
+    - "<yellow>▶ 点击打开交互式教程</yellow>"
+
+  tab-all: "<gradient:#FF5555:#FFAA00><b>✦ 全部贴纸 ✦</b></gradient>"
+  tab-all-lore: "<gray>浏览所有表情贴纸。</gray>"
+  tab-favorites: "<yellow><b>⭐ 收藏夹</b></yellow>"
+  tab-favorites-lore: "<gray>您星标收藏的贴纸。</gray>"
+  tab-recents: "<aqua><b>🕒 最近使用</b></aqua>"
+  tab-recents-lore: "<gray>您最近发送的表情贴纸。</gray>"
+  tab-selected: "<green>✔ 当前选中</green>"
+  tab-select-action: "<yellow>▶ 点击选择</yellow>"
+
+  # 贴纸物品与权限状态
+  locked-title: "<red>🔒 未解锁贴纸</red>"
+  locked-status: "<red>🔒 未解锁 (需要 {permission})</red>"
+  unlocked-status: "<green>✔ 已解锁</green>"
+  left-click-send: "<green>▶ 左键：发送至聊天框</green>"
+  shift-left-click-send: "<aqua>▶ Shift + 左键：发送（保持菜单开启）</aqua>"
+  right-click-fav-add: "<gold>▶ 右键：添加到收藏夹</gold>"
+  right-click-fav-remove: "<gold>▶ 右键：从收藏夹移除</gold>"
+  favorited-badge: "<yellow>⭐ 已保存在收藏夹</yellow>"
+  usage-count: "<gray>使用次数：<white>{count}</white></gray>"
+  chat-code: "<gray>聊天代码：<aqua>{code}</aqua></gray>"
+  category-name: "<gray>所属分类：<yellow>{category}</yellow></gray>"
+  shop-price: "<gold>🛒 价格: <yellow>{price}</yellow></gold>"
+  shop-buy-prompt: "<green>▶ 点击购买</green>"
+
+# 管理员 GUI
+admin-gui:
+  title: "<gradient:#FF5555:#FFAA00><b>✦ VebaStickers 管理仪表盘 ✦</b></gradient>"
+  status-title: "<gradient:#4E65FF:#92EFFD><b>⚡ 系统运行状态</b></gradient>"
+  status-lore:
+    - "<dark_gray>────────────────────</dark_gray>"
+    - "<gray>当前语言：<white>{lang}</white></gray>"
+    - "<gray>贴纸总数：<gold>{stickers}</gold></gray>"
+    - "<gray>分类总数：<gold>{categories}</gold></gray>"
+    - "<gray>HTTP 服务：<white>{http}</white></gray>"
+    - "<gray>SHA-1 哈希：<yellow>{sha1}</yellow></gray>"
+    - "<gray>材质大小：<aqua>{size} KB</aqua></gray>"
+    - "<dark_gray>────────────────────</dark_gray>"
+  rebuild-title: "<green><b>🔄 重构与同步材质包</b></green>"
+  rebuild-lore:
+    - "<gray>重新生成 Java 贴图、3x3 模型、</gray>"
+    - "<gray>基岩版 .mcpack 并更新 SHA-1。</gray>"
+    - "<yellow>▶ 点击开始同步</yellow>"
+  reload-title: "<gold><b>⚙ 重载配置文件</b></gold>"
+  reload-lore:
+    - "<gray>重新加载 config.yml、stickers.yml 与语言包。</gray>"
+    - "<yellow>▶ 点击重载</yellow>"
+  lang-title: "<light_purple><b>🌐 服务器语言选择</b></light_purple>"
+  lang-lore:
+    - "<gray>当前：<white>{current}</white></gray>"
+    - "<yellow>▶ 点击切换服务器语言</yellow>"
+  stats-title: "<yellow><b>📊 实时使用排行</b></yellow>"
+  stats-lore:
+    - "<gray>查看全服使用最多的表情贴纸。</gray>"
+    - "<yellow>▶ 点击查看排行榜</yellow>"
+  moderation-title: "<red><b>🔨 封禁管理与解封</b></red>"
+  moderation-lore:
+    - "<gray>查看并解封受限制的玩家。</gray>"
+    - "<yellow>▶ 点击进入封禁列表</yellow>"
+
+# Sticker Info Card & Favorites
+info-card-header: "<dark_gray>───────────────────────────────</dark_gray>"
+info-card-title: "<gold><b>✦ {name} ✦</b></gold>"
+info-card-line1: "<gray>代码: </gray><aqua>{code}</aqua> <dark_gray>|</dark_gray> <gray>分类: </gray><yellow>{category}</yellow>"
+info-card-line2: "<gray>使用次数: </gray><white>{usages}</white> <dark_gray>|</dark_gray> <gray>状态: </gray>{status}"
+info-card-send: "<green><click:run_command:'{code}'><b>[▶ 点击直接发送至聊天框]</b></click></green>"
+fav-added: "<green>贴纸已添加至我的收藏: <white>{name}</white></green>"
+fav-removed: "<yellow>贴纸已从我的收藏移除: <white>{name}</white></yellow>"
+menu-mode-mega-label: "3x3 巨幅画卷展厅模式"
+menu-mode-grid-label: "28格紧凑精选画廊模式"
+help-cmd-info: "<yellow>/{label} info <贴纸></yellow> <gray>- 查看贴纸详情与交互预览。</gray>"
+lang-list-header: "<gold><b>支持的语言列表 (16):</b></gold> <yellow>{langs}</yellow>"
+lang-list-current: "<gray>当前语言: <white>{current}</white>。输入 <yellow>/{label} lang <code></yellow> 可切换。</gray>"
+
+# Interactive Usage Guide
+guide:
+  header: "<dark_gray>========================================</dark_gray>"
+  title: "       <gradient:#FF8C00:#FFD700><b>✦ 表情贴纸新手指南 ✦</b></gradient>"
+  step1-title: "<gold>1. 如何发送贴纸？</gold>"
+  step1-line1: "   <gray>• 在 <yellow>/sticker</yellow> 菜单中<green>左键点击</green>任一贴纸。</gray>"
+  step1-line2: "   <gray>• 或直接在聊天框输入对应 <white>:代码:</white>（例如 <white>:pepe_kek:</white>）。</gray>"
+  step2-title: "<gold>2. 我的收藏系统 ⭐</gold>"
+  step2-line1: "   <gray>• 在菜单中<yellow>右键点击</yellow>任一贴纸即可快速添加或取消收藏。</gray>"
+  step3-title: "<gold>3. 专属特权贴纸 🔒</gold>"
+  step3-line1: "   <gray>• 部分炫彩高级贴纸需要 VIP 会员头衔或对应管理员权限。</gray>"
+  step4-title: "<gold>4. 音效与个性化 🔊</gold>"
+  step4-line1: "   <gray>• 输入 <yellow>/sticker toggle</yellow> 可快捷开启或静音发送提示音。</gray>"
+
+# WhatsApp Flippable Book Catalog
+book:
+  title: " 微信风格表情贴纸书\n"
+  catalog: "<dark_gray>移动端 / 贴纸目录</dark_gray>"
+  packs: "<gold><b>表情包合集:</b></gold>"
+  open-pack: "» 打开表情合集: "
+  recents: "最近使用"
+  view-recents: "» 查看最近发送的表情贴纸"
+  nav-hint: "<dark_gray>点击下方标签页按钮进行翻页浏览！</dark_gray>"
+  main-index: "主目录索引"
+  chat-code: "聊天快捷码: "
+  pack: "所属分类: "
+  send-hint: "👉 点击 / 轻触：发送至聊天框"
+  locked-hint: "您目前没有该贴纸的使用权限！"
+  empty-recents: "<dark_gray>您最近尚未发送过任何贴纸。</dark_gray>"
+  empty-recents-sub: "<gray>在图鉴目录中轻触贴纸即可向大家分享！</gray>"
+
+# Bedrock / Mobile Touch UI
+bedrock:
+  pack-prompt:
+    title: "§6✦ Veba Stickers - 材质包 ✦"
+    content: "§7检测到移动端或基岩版设备！\n\n§f是否要启用高清表情贴纸材质包，以在聊天中享受清晰的表情贴纸？\n\n{status}"
+    status-remembered: "§a✔ 偏好设置：已记住（不再询问）"
+    status-ask-everytime: "§e⚠ 偏好设置：每次登录时询问"
+    btn-download: "§a✦ 下载并启用材质包（推荐）\n§8激活聊天中的高清表情贴纸"
+    btn-skip: "§c✖ 跳过材质包（纯文本模式）\n§8保持纯文本 :代码: 模式，节省流量"
+    btn-remember-active: "§e⚙ 记住选择：[已开启]\n§8点击可在每次加入时询问"
+    btn-remember-inactive: "§7⚙ 记住选择：[未开启]\n§8点击可永久保存当前选择"
+    btn-close: "§8✖ 关闭 / 稍后"
+  welcome:
+    title: "§6✦ Veba Stickers ✦"
+    content: "§7基岩版表情贴纸包已成功加载！\n\n§7您现在可以在聊天中看到高清贴纸、表情和动态效果。\n§e是否现在打开表情贴纸库？"
+    open: "§a✦ 打开表情贴纸菜单\n§8立即浏览贴纸库"
+    close: "§c✖ 关闭 / 继续游戏\n§8随时输入 /sticker 即可打开"
+  main:
+    title: "§6✦ Veba Stickers ✦"
+    content: "§7移动触控版表情贴纸菜单。\n§e请选择操作："
+    all-stickers: "§6✦ 全部表情贴纸\n§8浏览完整收藏"
+    favorites: "§e★ 我的收藏\n§8[{count} 个表情]"
+    recents: "§b⏱ 最近使用\n§8快捷访问"
+    search: "§d🔍 搜索表情贴纸\n§8按名称或代码搜索"
+    sound-on: "§a[开] 表情音效\n§8点击静音"
+    sound-off: "§c[关] 表情音效\n§8点击开启"
+    unlocked-format: "[{unlocked}/{total} 已解锁]"
+  list:
+    content: "§7点击任意表情贴纸查看详情或直接发送到聊天："
+    empty: "§c该分类下没有找到表情贴纸。"
+    back: "§c<< 返回主菜单\n§8返回"
+  detail:
+    header: "§8---------------------------------"
+    sticker: "  §7表情名称: §f{name}"
+    code: "  §7聊天代码: §e{code}"
+    pack: "  §7所属分类: §f{category}"
+    status: "  §7当前状态: {status}"
+    favorite: "  §7收藏状态: {fav}"
+    usages: "  §7使用次数: §a{usages}"
+    unlocked: "§a已解锁"
+    locked: "§c已锁定（需要 VIP 权限）"
+    in-fav: "§e★ 已收藏"
+    not-fav: "§7未收藏"
+    prompt: "§e请选择操作："
+    send: "§a▶ 发送到聊天\n§8{code}"
+    send-touch: "§a✦ 发送到聊天\n§8点击即可快速发送"
+    locked-touch: "§c🔒 已锁定（权限不足）\n§8您无权使用此表情贴纸"
+    fav-add: "§e★ 添加到收藏\n§8保存以便快捷访问"
+    fav-remove: "§c✖ 取消收藏\n§8从收藏列表中移除"
+    back: "§c<< 返回列表\n§8返回"
+    close: "§7◀ 返回 / 关闭\n§8关闭菜单"
+    modal-title: "§6✦ {name} ✦"
+  search:
+    title: "§6✦ 搜索表情贴纸 ✦"
+    label: "§7请输入表情名称或代码："
+    placeholder: "例如：pepe, cat, dog"
+
+# Discord Integration & Webhooks
+discord-join-message: "🟢 **{player}** 加入了服务器！"
+discord-quit-message: "🔴 **{player}** 离开了服务器。"
+discord-death-message: "☠️ {message}"
+discord-advancement-message: "🏆 **{player}** 获得了成就：**[{title}]**"
+discord-bot-name: "服务器通知"
+discord-sticker-embed-title: "✦ 表情贴纸: {name} ✦"
+discord-test-success: "<green>✔ Discord Webhook 测试成功！（HTTP {code}，耗时 {time}ms）</green>"
+discord-test-failed: "<red>✖ Discord Webhook 测试失败！（HTTP {code}，耗时 {time}ms）- 请检查 Webhook URL。</red>"
+discord-settings-title: "<gradient:#5865F2:#57F287><b>✦ Discord Webhook 设置 ✦</b></gradient>"
+discord-toggle-updated: "<green><b>✔ Discord 设置已更新：</b><yellow>{feature}</yellow> 现在已{status}！</green>"
+discord-url-updated: "<green><b>✔ Discord Webhook URL 已成功更新！</b></green>"
+discord-events-url-updated: "<green><b>✔ Discord 事件 Webhook URL 已成功更新！</b></green>"
+discord-mode-updated: "<green><b>✔ Discord 转发模式已设置为：<yellow>{mode}</yellow></b></green>"
+discord-avatar-updated: "<green><b>✔ Discord 头像服务商已设置为：<yellow>{provider}</yellow></b></green>"
+discord-status-header: "<gradient:#5865F2:#57F287><b>═════════ DISCORD WEBHOOK 状态 ═════════</b></gradient>"
+discord-status-footer: "<gradient:#5865F2:#57F287><b>═════════════════════════════════════════</b></gradient>"
+discord-role-ping-blocked: "<red><b>[!]</b> 出于安全考虑，禁止向 Discord 发送身份组提及（@role）。</red>"
+discord-user-ping-blocked: "<red><b>[!]</b> 出于安全考虑，禁止向 Discord 发送用户提及（@user）。</red>"
+discord-rate-limited: "<yellow><b>[!]</b> 您向 Discord 发送消息过于频繁。消息仅在游戏内显示。</yellow>"
+
+# Admin Setup & Maintenance
+admin-only-players-command: "<red>此命令只能由玩家执行！</red>"
+admin-welcome-prompt: "<gradient:#FF5555:#FFAA00><b>✦ VebaStickers 设置向导 ✦</b></gradient> <gray>欢迎！点击 </gray><gold><click:run_command:'/vsa setup'><b>[⚙ 设置面板]</b></click></gold> <gray>或 </gray><yellow><click:run_command:'/vsa welcome'><b>[📖 设置手册]</b></click></yellow> <gray>以查看并配置选项。</gray>"
+admin-setup-completed: "<green><b>✔ 设置向导已成功完成！</b>欢迎使用 VebaStickers。</green>"
+admin-purge-defaults-success: "<green><b>✔ 默认表情贴纸已清空！</b>已保存备份文件。</green>"
+admin-restore-defaults-success: "<green><b>✔ 默认表情贴纸和 60+ 个内置 Emoji 已成功恢复！</b></green>"
+
+# Categories
+categories:
+  smileys:
+    name: "<gradient:#FFE000:#799F0C><b>笑脸与表情</b></gradient>"
+    description: "<gray>经典情感与面部表情</gray>"
+  essentials:
+    name: "<gradient:#FF416C:#FF4B2B><b>精选与互动</b></gradient>"
+    description: "<gray>火焰、红心、骷髅与热门互动图标</gray>"
+  minecraft:
+    name: "<gradient:#56CCF2:#2F80ED><b>Minecraft 与 RPG</b></gradient>"
+    description: "<gray>钻石、宝剑、护盾与游戏徽章</gray>"
+  memes:
+    name: "<gradient:#11998E:#38EF7D><b>网络模因与游戏</b></gradient>"
+    description: "<gray>Pepe、GigaChad、摇摆猫与网络热梗</gray>"
+  ranks:
+    name: "<gradient:#F7971E:#FFD200><b>头衔与徽章</b></gradient>"
+    description: "<gray>VIP、管理员、王冠与专属展示徽章</gray>"
+  symbols:
+    name: "<gradient:#A18CD1:#FBC2EB><b>符号与箭头</b></gradient>"
+    description: "<gray>箭头、星星、音符与装饰符号</gray>"
+  cats:
+    name: "<gradient:#FF9966:#FF5E62><b>✦ 猫咪系列 ✦</b></gradient>"
+    description: "<gray>可爱又搞笑的猫咪表情贴纸</gray>"
+  dogs:
+    name: "<gradient:#4E65FF:#92EFFD><b>✦ 狗狗系列 ✦</b></gradient>"
+    description: "<gray>活泼可爱的狗狗表情贴纸</gray>"
+  enik_enike:
+    name: "<gradient:#FF758C:#FF7EB3><b>✦ 艾尼克与艾妮克 ✦</b></gradient>"
+    description: "<gray>超萌的艾尼克与艾妮克冒险物语</gray>"
+  special_characters:
+    name: "<gradient:#FAD961:#F76B1C><b>✦ 特别角色 ✦</b></gradient>"
+    description: "<gray>特制动态与经典角色表情贴纸</gray>"
+
+# Chat Emojis (72 items)
+emojis:
+  smile:
+    name: "<yellow>微笑</yellow>"
+  grin:
+    name: "<yellow>咧嘴笑</yellow>"
+  laugh:
+    name: "<yellow>大笑</yellow>"
+  joy:
+    name: "<yellow>破涕为笑</yellow>"
+  sob:
+    name: "<aqua>痛哭</aqua>"
+  thinking:
+    name: "<yellow>思考</yellow>"
+  clown:
+    name: "<red>小丑</red>"
+  cool:
+    name: "<gold>酷炫墨镜</gold>"
+  sunglasses:
+    name: "<gold>太阳镜</gold>"
+  angry:
+    name: "<red>生气面容</red>"
+  wink:
+    name: "<yellow>眨眼</yellow>"
+  pleading:
+    name: "<yellow>恳求眼神</yellow>"
+  flushed:
+    name: "<gold>脸红羞涩</gold>"
+  sleepy:
+    name: "<blue>困倦面容</blue>"
+  screaming:
+    name: "<aqua>尖叫惊恐</aqua>"
+  partying:
+    name: "<gradient:#FF416C:#8A2387>派对狂欢</gradient>"
+  fire:
+    name: "<gold>火焰</gold>"
+  heart:
+    name: "<red>红心</red>"
+  broken_heart:
+    name: "<dark_red>心碎</dark_red>"
+  sparkles:
+    name: "<yellow>闪耀星光</yellow>"
+  "100":
+    name: "<red>满分百点</red>"
+  skull:
+    name: "<gray>骷髅头</gray>"
+  check:
+    name: "<green>勾选标记</green>"
+  cross:
+    name: "<red>叉号标记</red>"
+  star:
+    name: "<yellow>金色星标</yellow>"
+  warning:
+    name: "<gold>警告标志</gold>"
+  eyes:
+    name: "<white>注视双眼</white>"
+  thumbsup:
+    name: "<yellow>点赞手势</yellow>"
+  thumbsdown:
+    name: "<yellow>点踩手势</yellow>"
+  clap:
+    name: "<yellow>鼓掌双手</yellow>"
+  pray:
+    name: "<gold>合十祈祷</gold>"
+  rocket:
+    name: "<red>飞升火箭</red>"
+  diamond:
+    name: "<aqua>钻石宝石</aqua>"
+  emerald:
+    name: "<green>绿宝石</green>"
+  netherite:
+    name: "<dark_gray>下界合金锭</dark_gray>"
+  gold:
+    name: "<gold>金锭</gold>"
+  sword:
+    name: "<white>钻石剑</white>"
+  pickaxe:
+    name: "<aqua>钻石镐</aqua>"
+  bow:
+    name: "<gold>弓箭</gold>"
+  shield:
+    name: "<yellow>战斗护盾</yellow>"
+  totem:
+    name: "<yellow>不死图腾</yellow>"
+  golden_apple:
+    name: "<gold>金苹果</gold>"
+  creeper:
+    name: "<green>苦力怕面容</green>"
+  heart_pixel:
+    name: "<red>像素红心</red>"
+  half_heart:
+    name: "<dark_red>半颗心</dark_red>"
+  xp_bottle:
+    name: "<green>附魔之瓶</green>"
+  ender_pearl:
+    name: "<dark_aqua>末影珍珠</dark_aqua>"
+  pepe_kek:
+    name: "<green>Pepe 狂笑</green>"
+  pepe_sad:
+    name: "<blue>伤心 Pepe</blue>"
+  pepe_clap:
+    name: "<green>鼓掌 Pepe</green>"
+  gigachad:
+    name: "<gray>GigaChad 强者</gray>"
+  cat_vibe:
+    name: "<yellow>节奏摇摆猫</yellow>"
+  doge:
+    name: "<gold>Doge 赞叹</gold>"
+  popcat:
+    name: "<white>啵啵猫 Pop Cat</white>"
+  rip:
+    name: "<dark_gray>安息 R.I.P.</dark_gray>"
+  gg:
+    name: "<gold>好局 GG</gold>"
+  f:
+    name: "<red>按 F 致敬</red>"
+  ez:
+    name: "<green>轻松取胜 EZ</green>"
+  sus:
+    name: "<red>可疑之人 SUS</red>"
+  crown:
+    name: "<gold>皇家王冠</gold>"
+  vip:
+    name: "<green>贵宾 VIP 徽章</green>"
+  mod:
+    name: "<blue>版主护盾</blue>"
+  admin:
+    name: "<red>超级管理员</red>"
+  coin:
+    name: "<gold>金币</gold>"
+  trophy:
+    name: "<yellow>冠军奖杯</yellow>"
+  verified:
+    name: "<aqua>认证徽章</aqua>"
+  arrow_right:
+    name: "<yellow>向右箭头</yellow>"
+  arrow_left:
+    name: "<yellow>向左箭头</yellow>"
+  arrow_up:
+    name: "<yellow>向上箭头</yellow>"
+  lightning:
+    name: "<gold>闪电闪击</gold>"
+  music:
+    name: "<light_purple>音乐音符</light_purple>"
+  bell:
+    name: "<yellow>通知铃铛</yellow>"
+
+# Sticker Display Names (71 items)
+stickers:
+  happy_cat:
+    name: "<gradient:#FF9966:#FF5E62>快乐小猫</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>快乐小猫</b></gradient>"
+      - "<gray>代码: </gray><aqua>:happy_cat:</aqua> <dark_gray>|</dark_gray> <gray>分类: </gray><yellow>猫咪系列</yellow>"
+      - "<yellow>⭐ Veba专属贴纸</yellow> <gray>(点击发送)</gray>"
+  happy_cat_2:
+    name: "<gradient:#FF9966:#FF5E62>咧嘴笑小猫</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>咧嘴笑小猫</b></gradient>"
+      - "<gray>代码: </gray><aqua>:happy_cat_2:</aqua> <dark_gray>|</dark_gray> <gray>分类: </gray><yellow>猫咪系列</yellow>"
+      - "<yellow>⭐ Veba专属贴纸</yellow> <gray>(点击发送)</gray>"
+  happy_cat_3:
+    name: "<gradient:#FF9966:#FF5E62>欣喜小猫</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>欣喜小猫</b></gradient>"
+      - "<gray>代码: </gray><aqua>:happy_cat_3:</aqua> <dark_gray>|</dark_gray> <gray>分类: </gray><yellow>猫咪系列</yellow>"
+      - "<yellow>⭐ Veba专属贴纸</yellow> <gray>(点击发送)</gray>"
+  happy_cat_4:
+    name: "<gradient:#FF9966:#FF5E62>惬意小猫</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>惬意小猫</b></gradient>"
+      - "<gray>代码: </gray><aqua>:happy_cat_4:</aqua> <dark_gray>|</dark_gray> <gray>分类: </gray><yellow>猫咪系列</yellow>"
+      - "<yellow>⭐ Veba专属贴纸</yellow> <gray>(点击发送)</gray>"
+  angry_cat:
+    name: "<gradient:#FF9966:#FF5E62>生气小猫</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>生气小猫</b></gradient>"
+      - "<gray>代码: </gray><aqua>:angry_cat:</aqua> <dark_gray>|</dark_gray> <gray>分类: </gray><yellow>猫咪系列</yellow>"
+      - "<yellow>⭐ Veba专属贴纸</yellow> <gray>(点击发送)</gray>"
+  angry_cat_2:
+    name: "<gradient:#FF9966:#FF5E62>哈气小猫</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>哈气小猫</b></gradient>"
+      - "<gray>代码: </gray><aqua>:angry_cat_2:</aqua> <dark_gray>|</dark_gray> <gray>分类: </gray><yellow>猫咪系列</yellow>"
+      - "<yellow>⭐ Veba专属贴纸</yellow> <gray>(点击发送)</gray>"
+  angry_cat_3:
+    name: "<gradient:#FF9966:#FF5E62>狂暴小猫</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>狂暴小猫</b></gradient>"
+      - "<gray>代码: </gray><aqua>:angry_cat_3:</aqua> <dark_gray>|</dark_gray> <gray>分类: </gray><yellow>猫咪系列</yellow>"
+      - "<yellow>⭐ Veba专属贴纸</yellow> <gray>(点击发送)</gray>"
+  angry_cat_4:
+    name: "<gradient:#FF9966:#FF5E62>伸爪小猫</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>伸爪小猫</b></gradient>"
+      - "<gray>代码: </gray><aqua>:angry_cat_4:</aqua> <dark_gray>|</dark_gray> <gray>分类: </gray><yellow>猫咪系列</yellow>"
+      - "<yellow>⭐ Veba专属贴纸</yellow> <gray>(点击发送)</gray>"
+  crying_cat_1:
+    name: "<gradient:#FF9966:#FF5E62>哭泣小奶猫</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>哭泣小奶猫</b></gradient>"
+      - "<gray>代码: </gray><aqua>:crying_cat_1:</aqua> <dark_gray>|</dark_gray> <gray>分类: </gray><yellow>猫咪系列</yellow>"
+      - "<yellow>⭐ Veba专属贴纸</yellow> <gray>(点击发送)</gray>"
+  crying_cat_2:
+    name: "<gradient:#FF9966:#FF5E62>抽泣小猫</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>抽泣小猫</b></gradient>"
+      - "<gray>代码: </gray><aqua>:crying_cat_2:</aqua> <dark_gray>|</dark_gray> <gray>分类: </gray><yellow>猫咪系列</yellow>"
+      - "<yellow>⭐ Veba专属贴纸</yellow> <gray>(点击发送)</gray>"
+  crying_cat_3:
+    name: "<gradient:#FF9966:#FF5E62>眼含热泪小猫</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>眼含热泪小猫</b></gradient>"
+      - "<gray>代码: </gray><aqua>:crying_cat_3:</aqua> <dark_gray>|</dark_gray> <gray>分类: </gray><yellow>猫咪系列</yellow>"
+      - "<yellow>⭐ Veba专属贴纸</yellow> <gray>(点击发送)</gray>"
+  love_cat_1:
+    name: "<gradient:#FF9966:#FF5E62>爱心眼小猫</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>爱心眼小猫</b></gradient>"
+      - "<gray>代码: </gray><aqua>:love_cat_1:</aqua> <dark_gray>|</dark_gray> <gray>分类: </gray><yellow>猫咪系列</yellow>"
+      - "<yellow>⭐ Veba专属贴纸</yellow> <gray>(点击发送)</gray>"
+  love_cat_2:
+    name: "<gradient:#FF9966:#FF5E62>陷入热恋小猫</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>陷入热恋小猫</b></gradient>"
+      - "<gray>代码: </gray><aqua>:love_cat_2:</aqua> <dark_gray>|</dark_gray> <gray>分类: </gray><yellow>猫咪系列</yellow>"
+      - "<yellow>⭐ Veba专属贴纸</yellow> <gray>(点击发送)</gray>"
+  love_cat_3:
+    name: "<gradient:#FF9966:#FF5E62>抱抱撒娇小猫</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>抱抱撒娇小猫</b></gradient>"
+      - "<gray>代码: </gray><aqua>:love_cat_3:</aqua> <dark_gray>|</dark_gray> <gray>分类: </gray><yellow>猫咪系列</yellow>"
+      - "<yellow>⭐ Veba专属贴纸</yellow> <gray>(点击发送)</gray>"
+  love_cat_4:
+    name: "<gradient:#FF9966:#FF5E62>飞吻小猫</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>飞吻小猫</b></gradient>"
+      - "<gray>代码: </gray><aqua>:love_cat_4:</aqua> <dark_gray>|</dark_gray> <gray>分类: </gray><yellow>猫咪系列</yellow>"
+      - "<yellow>⭐ Veba专属贴纸</yellow> <gray>(点击发送)</gray>"
+  love_cat_5:
+    name: "<gradient:#FF9966:#FF5E62>浪漫小猫</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>浪漫小猫</b></gradient>"
+      - "<gray>代码: </gray><aqua>:love_cat_5:</aqua> <dark_gray>|</dark_gray> <gray>分类: </gray><yellow>猫咪系列</yellow>"
+      - "<yellow>⭐ Veba专属贴纸</yellow> <gray>(点击发送)</gray>"
+  sad_cat_1:
+    name: "<gradient:#FF9966:#FF5E62>绝望崩溃小猫</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>绝望崩溃小猫</b></gradient>"
+      - "<gray>代码: </gray><aqua>:sad_cat_1:</aqua> <dark_gray>|</dark_gray> <gray>分类: </gray><yellow>猫咪系列</yellow>"
+      - "<yellow>⭐ Veba专属贴纸</yellow> <gray>(点击发送)</gray>"
+  sad_cat_2:
+    name: "<gradient:#FF9966:#FF5E62>郁闷小猫</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>郁闷小猫</b></gradient>"
+      - "<gray>代码: </gray><aqua>:sad_cat_2:</aqua> <dark_gray>|</dark_gray> <gray>分类: </gray><yellow>猫咪系列</yellow>"
+      - "<yellow>⭐ Veba专属贴纸</yellow> <gray>(点击发送)</gray>"
+  sad_cat_3:
+    name: "<gradient:#FF9966:#FF5E62>孤单小猫</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>孤单小猫</b></gradient>"
+      - "<gray>代码: </gray><aqua>:sad_cat_3:</aqua> <dark_gray>|</dark_gray> <gray>分类: </gray><yellow>猫咪系列</yellow>"
+      - "<yellow>⭐ Veba专属贴纸</yellow> <gray>(点击发送)</gray>"
+  sad_cat_4:
+    name: "<gradient:#FF9966:#FF5E62>忧郁沉思小猫</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>忧郁沉思小猫</b></gradient>"
+      - "<gray>代码: </gray><aqua>:sad_cat_4:</aqua> <dark_gray>|</dark_gray> <gray>分类: </gray><yellow>猫咪系列</yellow>"
+      - "<yellow>⭐ Veba专属贴纸</yellow> <gray>(点击发送)</gray>"
+  sad_cat_5:
+    name: "<gradient:#FF9966:#FF5E62>闷闷不乐小猫</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>闷闷不乐小猫</b></gradient>"
+      - "<gray>代码: </gray><aqua>:sad_cat_5:</aqua> <dark_gray>|</dark_gray> <gray>分类: </gray><yellow>猫咪系列</yellow>"
+      - "<yellow>⭐ Veba专属贴纸</yellow> <gray>(点击发送)</gray>"
+  sad_cat_6:
+    name: "<gradient:#FF9966:#FF5E62>泪光闪闪小猫</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>泪光闪闪小猫</b></gradient>"
+      - "<gray>代码: </gray><aqua>:sad_cat_6:</aqua> <dark_gray>|</dark_gray> <gray>分类: </gray><yellow>猫咪系列</yellow>"
+      - "<yellow>⭐ Veba专属贴纸</yellow> <gray>(点击发送)</gray>"
+  surprised_cat_1:
+    name: "<gradient:#FF9966:#FF5E62>震惊小猫</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>震惊小猫</b></gradient>"
+      - "<gray>代码: </gray><aqua>:surprised_cat_1:</aqua> <dark_gray>|</dark_gray> <gray>分类: </gray><yellow>猫咪系列</yellow>"
+      - "<yellow>⭐ Veba专属贴纸</yellow> <gray>(点击发送)</gray>"
+  surprised_cat_2:
+    name: "<gradient:#FF9966:#FF5E62>瞪大双眼小猫</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>瞪大双眼小猫</b></gradient>"
+      - "<gray>代码: </gray><aqua>:surprised_cat_2:</aqua> <dark_gray>|</dark_gray> <gray>分类: </gray><yellow>猫咪系列</yellow>"
+      - "<yellow>⭐ Veba专属贴纸</yellow> <gray>(点击发送)</gray>"
+  surprised_cat_3:
+    name: "<gradient:#FF9966:#FF5E62>目瞪口呆小猫</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>目瞪口呆小猫</b></gradient>"
+      - "<gray>代码: </gray><aqua>:surprised_cat_3:</aqua> <dark_gray>|</dark_gray> <gray>分类: </gray><yellow>猫咪系列</yellow>"
+      - "<yellow>⭐ Veba专属贴纸</yellow> <gray>(点击发送)</gray>"
+  surprised_cat_4:
+    name: "<gradient:#FF9966:#FF5E62>难以置信小猫</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>难以置信小猫</b></gradient>"
+      - "<gray>代码: </gray><aqua>:surprised_cat_4:</aqua> <dark_gray>|</dark_gray> <gray>分类: </gray><yellow>猫咪系列</yellow>"
+      - "<yellow>⭐ Veba专属贴纸</yellow> <gray>(点击发送)</gray>"
+  blushing_cat_1:
+    name: "<gradient:#FF9966:#FF5E62>羞涩小奶猫</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>羞涩小奶猫</b></gradient>"
+      - "<gray>代码: </gray><aqua>:blushing_cat_1:</aqua> <dark_gray>|</dark_gray> <gray>分类: </gray><yellow>猫咪系列</yellow>"
+      - "<yellow>⭐ Veba专属贴纸</yellow> <gray>(点击发送)</gray>"
+  blushing_cat_2:
+    name: "<gradient:#FF9966:#FF5E62>害羞小猫</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>害羞小猫</b></gradient>"
+      - "<gray>代码: </gray><aqua>:blushing_cat_2:</aqua> <dark_gray>|</dark_gray> <gray>分类: </gray><yellow>猫咪系列</yellow>"
+      - "<yellow>⭐ Veba专属贴纸</yellow> <gray>(点击发送)</gray>"
+  bouquet_cat:
+    name: "<gradient:#FF9966:#FF5E62>送花小猫</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>送花小猫</b></gradient>"
+      - "<gray>代码: </gray><aqua>:bouquet_cat:</aqua> <dark_gray>|</dark_gray> <gray>分类: </gray><yellow>猫咪系列</yellow>"
+      - "<yellow>⭐ Veba专属贴纸</yellow> <gray>(点击发送)</gray>"
+  peeking_cat:
+    name: "<gradient:#FF9966:#FF5E62>偷看小猫</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>偷看小猫</b></gradient>"
+      - "<gray>代码: </gray><aqua>:peeking_cat:</aqua> <dark_gray>|</dark_gray> <gray>分类: </gray><yellow>猫咪系列</yellow>"
+      - "<yellow>⭐ Veba专属贴纸</yellow> <gray>(点击发送)</gray>"
+  diplomat_cat:
+    name: "<gradient:#FF9966:#FF5E62>外交官绅士猫</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>外交官绅士猫</b></gradient>"
+      - "<gray>代码: </gray><aqua>:diplomat_cat:</aqua> <dark_gray>|</dark_gray> <gray>分类: </gray><yellow>猫咪系列</yellow>"
+      - "<yellow>⭐ Veba专属贴纸</yellow> <gray>(点击发送)</gray>"
+  thinking_cat:
+    name: "<gradient:#FF9966:#FF5E62>哲思沉思猫</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>哲思沉思猫</b></gradient>"
+      - "<gray>代码: </gray><aqua>:thinking_cat:</aqua> <dark_gray>|</dark_gray> <gray>分类: </gray><yellow>猫咪系列</yellow>"
+      - "<yellow>⭐ Veba专属贴纸</yellow> <gray>(点击发送)</gray>"
+  red_cat:
+    name: "<gradient:#FF9966:#FF5E62>火红炽烈猫</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>火红炽烈猫</b></gradient>"
+      - "<gray>代码: </gray><aqua>:red_cat:</aqua> <dark_gray>|</dark_gray> <gray>分类: </gray><yellow>猫咪系列</yellow>"
+      - "<yellow>⭐ Veba专属贴纸</yellow> <gray>(点击发送)</gray>"
+  glance_cat:
+    name: "<gradient:#FF9966:#FF5E62>斜眼鄙视猫</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>斜眼鄙视猫</b></gradient>"
+      - "<gray>代码: </gray><aqua>:glance_cat:</aqua> <dark_gray>|</dark_gray> <gray>分类: </gray><yellow>猫咪系列</yellow>"
+      - "<yellow>⭐ Veba专属贴纸</yellow> <gray>(点击发送)</gray>"
+  waking_cat:
+    name: "<gradient:#FF9966:#FF5E62>起床气懒猫</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>起床气懒猫</b></gradient>"
+      - "<gray>代码: </gray><aqua>:waking_cat:</aqua> <dark_gray>|</dark_gray> <gray>分类: </gray><yellow>猫咪系列</yellow>"
+      - "<yellow>⭐ Veba专属贴纸</yellow> <gray>(点击发送)</gray>"
+  xs_cat:
+    name: "<gradient:#FF9966:#FF5E62>掌心口袋猫</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>掌心口袋猫</b></gradient>"
+      - "<gray>代码: </gray><aqua>:xs_cat:</aqua> <dark_gray>|</dark_gray> <gray>分类: </gray><yellow>猫咪系列</yellow>"
+      - "<yellow>⭐ Veba专属贴纸</yellow> <gray>(点击发送)</gray>"
+  screaming_cat:
+    name: "<gradient:#FF9966:#FF5E62>尖叫恐慌小猫</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>尖叫恐慌小猫</b></gradient>"
+      - "<gray>代码: </gray><aqua>:screaming_cat:</aqua> <dark_gray>|</dark_gray> <gray>分类: </gray><yellow>猫咪系列</yellow>"
+      - "<yellow>⭐ Veba专属贴纸</yellow> <gray>(点击发送)</gray>"
+  staring_dog:
+    name: "<gradient:#4E65FF:#92EFFD>凝视狗狗</gradient>"
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>凝视狗狗</b></gradient>"
+      - "<gray>代码: </gray><aqua>:staring_dog:</aqua> <dark_gray>|</dark_gray> <gray>分类: </gray><yellow>狗狗系列</yellow>"
+      - "<yellow>⭐ Veba专属贴纸</yellow> <gray>(点击发送)</gray>"
+  biting_dog:
+    name: "<gradient:#4E65FF:#92EFFD>咬人小狗</gradient>"
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>咬人小狗</b></gradient>"
+      - "<gray>代码: </gray><aqua>:biting_dog:</aqua> <dark_gray>|</dark_gray> <gray>分类: </gray><yellow>狗狗系列</yellow>"
+      - "<yellow>⭐ Veba专属贴纸</yellow> <gray>(点击发送)</gray>"
+  calling_dog:
+    name: "<gradient:#4E65FF:#92EFFD>接听电话狗</gradient>"
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>接听电话狗</b></gradient>"
+      - "<gray>代码: </gray><aqua>:calling_dog:</aqua> <dark_gray>|</dark_gray> <gray>分类: </gray><yellow>狗狗系列</yellow>"
+      - "<yellow>⭐ Veba专属贴纸</yellow> <gray>(点击发送)</gray>"
+  halay_dog:
+    name: "<gradient:#4E65FF:#92EFFD>狂欢热舞狗</gradient>"
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>狂欢热舞狗</b></gradient>"
+      - "<gray>代码: </gray><aqua>:halay_dog:</aqua> <dark_gray>|</dark_gray> <gray>分类: </gray><yellow>狗狗系列</yellow>"
+      - "<yellow>⭐ Veba专属贴纸</yellow> <gray>(点击发送)</gray>"
+  scared_dog:
+    name: "<gradient:#4E65FF:#92EFFD>吓坏的小狗</gradient>"
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>吓坏的小狗</b></gradient>"
+      - "<gray>代码: </gray><aqua>:scared_dog:</aqua> <dark_gray>|</dark_gray> <gray>分类: </gray><yellow>狗狗系列</yellow>"
+      - "<yellow>⭐ Veba专属贴纸</yellow> <gray>(点击发送)</gray>"
+  maddening_dog:
+    name: "<gradient:#4E65FF:#92EFFD>搞怪坏笑狗</gradient>"
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>搞怪坏笑狗</b></gradient>"
+      - "<gray>代码: </gray><aqua>:maddening_dog:</aqua> <dark_gray>|</dark_gray> <gray>分类: </gray><yellow>狗狗系列</yellow>"
+      - "<yellow>⭐ Veba专属贴纸</yellow> <gray>(点击发送)</gray>"
+  angry_dog_1:
+    name: "<gradient:#4E65FF:#92EFFD>低吼恶犬</gradient>"
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>低吼恶犬</b></gradient>"
+      - "<gray>代码: </gray><aqua>:angry_dog_1:</aqua> <dark_gray>|</dark_gray> <gray>分类: </gray><yellow>狗狗系列</yellow>"
+      - "<yellow>⭐ Veba专属贴纸</yellow> <gray>(点击发送)</gray>"
+  angry_dog_2:
+    name: "<gradient:#4E65FF:#92EFFD>龇牙凶猛狗</gradient>"
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>龇牙凶猛狗</b></gradient>"
+      - "<gray>代码: </gray><aqua>:angry_dog_2:</aqua> <dark_gray>|</dark_gray> <gray>分类: </gray><yellow>狗狗系列</yellow>"
+      - "<yellow>⭐ Veba专属贴纸</yellow> <gray>(点击发送)</gray>"
+  blushing_dog:
+    name: "<gradient:#4E65FF:#92EFFD>脸红害羞小狗</gradient>"
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>脸红害羞小狗</b></gradient>"
+      - "<gray>代码: </gray><aqua>:blushing_dog:</aqua> <dark_gray>|</dark_gray> <gray>分类: </gray><yellow>狗狗系列</yellow>"
+      - "<yellow>⭐ Veba专属贴纸</yellow> <gray>(点击发送)</gray>"
+  sad_dog_1:
+    name: "<gradient:#4E65FF:#92EFFD>委屈无辜小狗</gradient>"
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>委屈无辜小狗</b></gradient>"
+      - "<gray>代码: </gray><aqua>:sad_dog_1:</aqua> <dark_gray>|</dark_gray> <gray>分类: </gray><yellow>狗狗系列</yellow>"
+      - "<yellow>⭐ Veba专属贴纸</yellow> <gray>(点击发送)</gray>"
+  sad_dog_2:
+    name: "<gradient:#4E65FF:#92EFFD>伤心欲绝狗</gradient>"
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>伤心欲绝狗</b></gradient>"
+      - "<gray>代码: </gray><aqua>:sad_dog_2:</aqua> <dark_gray>|</dark_gray> <gray>分类: </gray><yellow>狗狗系列</yellow>"
+      - "<yellow>⭐ Veba专属贴纸</yellow> <gray>(点击发送)</gray>"
+  surprised_dog_1:
+    name: "<gradient:#4E65FF:#92EFFD>困惑不解狗</gradient>"
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>困惑不解狗</b></gradient>"
+      - "<gray>代码: </gray><aqua>:surprised_dog_1:</aqua> <dark_gray>|</dark_gray> <gray>分类: </gray><yellow>狗狗系列</yellow>"
+      - "<yellow>⭐ Veba专属贴纸</yellow> <gray>(点击发送)</gray>"
+  surprised_dog_2:
+    name: "<gradient:#4E65FF:#92EFFD>呆滞石化狗</gradient>"
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>呆滞石化狗</b></gradient>"
+      - "<gray>代码: </gray><aqua>:surprised_dog_2:</aqua> <dark_gray>|</dark_gray> <gray>分类: </gray><yellow>狗狗系列</yellow>"
+      - "<yellow>⭐ Veba专属贴纸</yellow> <gray>(点击发送)</gray>"
+  surprised_dog_3:
+    name: "<gradient:#4E65FF:#92EFFD>瞪大双眼狗</gradient>"
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>瞪大双眼狗</b></gradient>"
+      - "<gray>代码: </gray><aqua>:surprised_dog_3:</aqua> <dark_gray>|</dark_gray> <gray>分类: </gray><yellow>狗狗系列</yellow>"
+      - "<yellow>⭐ Veba专属贴纸</yellow> <gray>(点击发送)</gray>"
+  surprised_dog_4:
+    name: "<gradient:#4E65FF:#92EFFD>惊觉警惕狗</gradient>"
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>惊觉警惕狗</b></gradient>"
+      - "<gray>代码: </gray><aqua>:surprised_dog_4:</aqua> <dark_gray>|</dark_gray> <gray>分类: </gray><yellow>狗狗系列</yellow>"
+      - "<yellow>⭐ Veba专属贴纸</yellow> <gray>(点击发送)</gray>"
+  surprised_dog_5:
+    name: "<gradient:#4E65FF:#92EFFD>惊奇万分狗</gradient>"
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>惊奇万分狗</b></gradient>"
+      - "<gray>代码: </gray><aqua>:surprised_dog_5:</aqua> <dark_gray>|</dark_gray> <gray>分类: </gray><yellow>狗狗系列</yellow>"
+      - "<yellow>⭐ Veba专属贴纸</yellow> <gray>(点击发送)</gray>"
+  surprised_dog_6:
+    name: "<gradient:#4E65FF:#92EFFD>发懵茫然狗</gradient>"
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>发懵茫然狗</b></gradient>"
+      - "<gray>代码: </gray><aqua>:surprised_dog_6:</aqua> <dark_gray>|</dark_gray> <gray>分类: </gray><yellow>狗狗系列</yellow>"
+      - "<yellow>⭐ Veba专属贴纸</yellow> <gray>(点击发送)</gray>"
+  enik:
+    name: "<gradient:#FF758C:#FF7EB3>可爱艾尼克</gradient>"
+    hover-text:
+      - "<gradient:#FF758C:#FF7EB3><b>可爱艾尼克</b></gradient>"
+      - "<gray>代码: </gray><aqua>:enik:</aqua> <dark_gray>|</dark_gray> <gray>分类: </gray><yellow>艾尼克与艾妮克</yellow>"
+      - "<yellow>⭐ Veba专属贴纸</yellow> <gray>(点击发送)</gray>"
+  enike:
+    name: "<gradient:#FF758C:#FF7EB3>甜美艾妮克</gradient>"
+    hover-text:
+      - "<gradient:#FF758C:#FF7EB3><b>甜美艾妮克</b></gradient>"
+      - "<gray>代码: </gray><aqua>:enike:</aqua> <dark_gray>|</dark_gray> <gray>分类: </gray><yellow>艾尼克与艾妮克</yellow>"
+      - "<yellow>⭐ Veba专属贴纸</yellow> <gray>(点击发送)</gray>"
+  enik_ve_enike:
+    name: "<gradient:#FF758C:#FF7EB3>艾尼克与艾妮克 真爱永恒</gradient>"
+    hover-text:
+      - "<gradient:#FF758C:#FF7EB3><b>艾尼克与艾妮克 真爱永恒</b></gradient>"
+      - "<gray>代码: </gray><aqua>:enik_ve_enike:</aqua> <dark_gray>|</dark_gray> <gray>分类: </gray><yellow>艾尼克与艾妮克</yellow>"
+      - "<yellow>⭐ Veba专属贴纸</yellow> <gray>(点击发送)</gray>"
+  enik_ve_enike_nisan:
+    name: "<gradient:#FF758C:#FF7EB3>艾尼克与艾妮克 订婚喜悦</gradient>"
+    hover-text:
+      - "<gradient:#FF758C:#FF7EB3><b>艾尼克与艾妮克 订婚喜悦</b></gradient>"
+      - "<gray>代码: </gray><aqua>:enik_ve_enike_nisan:</aqua> <dark_gray>|</dark_gray> <gray>分类: </gray><yellow>艾尼克与艾妮克</yellow>"
+      - "<yellow>⭐ Veba专属贴纸</yellow> <gray>(点击发送)</gray>"
+  enik_ve_enike_cocuk:
+    name: "<gradient:#FF758C:#FF7EB3>艾尼克与艾妮克 新生宝贝</gradient>"
+    hover-text:
+      - "<gradient:#FF758C:#FF7EB3><b>艾尼克与艾妮克 新生宝贝</b></gradient>"
+      - "<gray>代码: </gray><aqua>:enik_ve_enike_cocuk:</aqua> <dark_gray>|</dark_gray> <gray>分类: </gray><yellow>艾尼克与艾妮克</yellow>"
+      - "<yellow>⭐ Veba专属贴纸</yellow> <gray>(点击发送)</gray>"
+  enik_ve_enike_cocuklar:
+    name: "<gradient:#FF758C:#FF7EB3>艾尼克与艾妮克 幸福一家人</gradient>"
+    hover-text:
+      - "<gradient:#FF758C:#FF7EB3><b>艾尼克与艾妮克 幸福一家人</b></gradient>"
+      - "<gray>代码: </gray><aqua>:enik_ve_enike_cocuklar:</aqua> <dark_gray>|</dark_gray> <gray>分类: </gray><yellow>艾尼克与艾妮克</yellow>"
+      - "<yellow>⭐ Veba专属贴纸</yellow> <gray>(点击发送)</gray>"
+  patrick:
+    name: "<gradient:#FAD961:#F76B1C>派大星</gradient>"
+    hover-text:
+      - "<gradient:#FAD961:#F76B1C><b>派大星</b></gradient>"
+      - "<gray>代码: </gray><aqua>:patrick:</aqua> <dark_gray>|</dark_gray> <gray>分类: </gray><yellow>特别角色与模因</yellow>"
+      - "<yellow>⭐ Veba专属贴纸</yellow> <gray>(点击发送)</gray>"
+  flirty_bee:
+    name: "<gradient:#FAD961:#F76B1C>俏皮撩人小蜜蜂</gradient>"
+    hover-text:
+      - "<gradient:#FAD961:#F76B1C><b>俏皮撩人小蜜蜂</b></gradient>"
+      - "<gray>代码: </gray><aqua>:flirty_bee:</aqua> <dark_gray>|</dark_gray> <gray>分类: </gray><yellow>特别角色与模因</yellow>"
+      - "<yellow>⭐ Veba专属贴纸</yellow> <gray>(点击发送)</gray>"
+  lashed_bee:
+    name: "<gradient:#FAD961:#F76B1C>浓密美睫蜜蜂</gradient>"
+    hover-text:
+      - "<gradient:#FAD961:#F76B1C><b>浓密美睫蜜蜂</b></gradient>"
+      - "<gray>代码: </gray><aqua>:lashed_bee:</aqua> <dark_gray>|</dark_gray> <gray>分类: </gray><yellow>特别角色与模因</yellow>"
+      - "<yellow>⭐ Veba专属贴纸</yellow> <gray>(点击发送)</gray>"
+  aykut_fan:
+    name: "<gradient:#FAD961:#F76B1C>Aykut 电风扇之恋</gradient>"
+    hover-text:
+      - "<gradient:#FAD961:#F76B1C><b>Aykut 电风扇之恋</b></gradient>"
+      - "<gray>代码: </gray><aqua>:aykut_fan:</aqua> <dark_gray>|</dark_gray> <gray>分类: </gray><yellow>特别角色与模因</yellow>"
+      - "<yellow>⭐ Veba专属贴纸</yellow> <gray>(点击发送)</gray>"
+  hamster_myshyla:
+    name: "<gradient:#FAD961:#F76B1C>胖嘟嘟仓鼠 Myshyla</gradient>"
+    hover-text:
+      - "<gradient:#FAD961:#F76B1C><b>胖嘟嘟仓鼠 Myshyla</b></gradient>"
+      - "<gray>代码: </gray><aqua>:hamster_myshyla:</aqua> <dark_gray>|</dark_gray> <gray>分类: </gray><yellow>特别角色与模因</yellow>"
+      - "<yellow>⭐ Veba专属贴纸</yellow> <gray>(点击发送)</gray>"
+  theodore:
+    name: "<gradient:#FAD961:#F76B1C>智者西奥多</gradient>"
+    hover-text:
+      - "<gradient:#FAD961:#F76B1C><b>智者西奥多</b></gradient>"
+      - "<gray>代码: </gray><aqua>:theodore:</aqua> <dark_gray>|</dark_gray> <gray>分类: </gray><yellow>特别角色与模因</yellow>"
+      - "<yellow>⭐ Veba专属贴纸</yellow> <gray>(点击发送)</gray>"
+  off_mood:
+    name: "<gradient:#FAD961:#F76B1C>疲惫叹气</gradient>"
+    hover-text:
+      - "<gradient:#FAD961:#F76B1C><b>疲惫叹气</b></gradient>"
+      - "<gray>代码: </gray><aqua>:off_mood:</aqua> <dark_gray>|</dark_gray> <gray>分类: </gray><yellow>特别角色与模因</yellow>"
+      - "<yellow>⭐ Veba专属贴纸</yellow> <gray>(点击发送)</gray>"
+  angry_rage:
+    name: "<gradient:#FAD961:#F76B1C>狂暴愤怒模式</gradient>"
+    hover-text:
+      - "<gradient:#FAD961:#F76B1C><b>狂暴愤怒模式</b></gradient>"
+      - "<gray>代码: </gray><aqua>:angry_rage:</aqua> <dark_gray>|</dark_gray> <gray>分类: </gray><yellow>特别角色与模因</yellow>"
+      - "<yellow>⭐ Veba专属贴纸</yellow> <gray>(点击发送)</gray>"
+  blushing_1:
+    name: "<gradient:#FAD961:#F76B1C>娇羞泛红</gradient>"
+    hover-text:
+      - "<gradient:#FAD961:#F76B1C><b>娇羞泛红</b></gradient>"
+      - "<gray>代码: </gray><aqua>:blushing_1:</aqua> <dark_gray>|</dark_gray> <gray>分类: </gray><yellow>特别角色与模因</yellow>"
+      - "<yellow>⭐ Veba专属贴纸</yellow> <gray>(点击发送)</gray>"
+  blushing_2:
+    name: "<gradient:#FAD961:#F76B1C>莞尔羞赧</gradient>"
+    hover-text:
+      - "<gradient:#FAD961:#F76B1C><b>莞尔羞赧</b></gradient>"
+      - "<gray>代码: </gray><aqua>:blushing_2:</aqua> <dark_gray>|</dark_gray> <gray>分类: </gray><yellow>特别角色与模因</yellow>"
+      - "<yellow>⭐ Veba专属贴纸</yellow> <gray>(点击发送)</gray>"
+  inci_osurdu:
+    name: "<gradient:#FAD961:#F76B1C>Inci 经典网络模因</gradient>"
+    hover-text:
+      - "<gradient:#FAD961:#F76B1C><b>Inci 经典网络模因</b></gradient>"
+      - "<gray>代码: </gray><aqua>:inci_osurdu:</aqua> <dark_gray>|</dark_gray> <gray>分类: </gray><yellow>特别角色与模因</yellow>"
+      - "<yellow>⭐ Veba专属贴纸</yellow> <gray>(点击发送)</gray>"
+
+# Emoji Picker GUI Components
+emoji-gui:
+  title: "<gradient:#FFE000:#799F0C><b>✦ Emoji 表情目录 ✦</b></gradient>"
+  tab-all: "<gold><b>✦ 全部 Emoji</b></gold>"
+  cat-lore:
+    - "<dark_gray>分类: <white>{category}</white></dark_gray>"
+    - "<yellow>点击以按此分类进行筛选。</yellow>"
+  switch-stickers: "<gradient:#FF5555:#FFAA00><b>切换至表情贴纸 ➔</b></gradient>"
+  switch-lore:
+    - "<gray>以精美画廊展柜模式浏览</gray>"
+    - "<gray>全尺寸高清动态表情贴纸。</gray>"
+    - "<yellow>点击切换！</yellow>"
+  available: "<green>✔ 可使用</green>"
+  locked: "<red>✖ 已锁定（需要相应权限）</red>"
+  click-suggest: "<yellow>左键点击: <gray>复制代码至聊天栏</gray></yellow>"
+  click-send: "<green>▶ 左键点击: 直接发送至聊天</green>"
+  shift-send: "<aqua>▶ Shift + 左键点击: 发送（保持窗口开启）</aqua>"
+  right-suggest: "<yellow>▶ 右键点击: 添加至聊天栏</yellow>"
+  suggest-hint: "<gray>(点击以添加至聊天): </gray>"
+  suggest-button: "<yellow><click:suggest_command:'{code} '>[✏ 添加]</click></yellow>"
+  previous-page: "<yellow>« 上一页</yellow>"
+  next-page: "<yellow>下一页 »</yellow>"
+  page-info: "<gold>第 {current} / {total} 页</gold>"
+  total-emojis: "<gray>共 {count} 个 Emoji</gray>"
+  close: "<red>关闭菜单</red>"
+
+# Emoji Command Messages
+emoji-cmd:
+  only-players: "<red>该命令仅允许游戏内玩家执行！</red>"
+  search-usage: "<red>用法: </red><yellow>/emoji search <关键词></yellow>"
+  send-usage: "<red>用法: </red><yellow>/emoji send <代码/ID></yellow>"
+  search-no-match: "<red>未找到匹配的 Emoji: </red><yellow>{query}</yellow>"
+  search-header: "<gradient:#FFE000:#799F0C><b>✦ 搜索匹配的 Emoji ({count}) ✦</b></gradient>"
+  search-click-hint: "<yellow>点击将代码复制到聊天栏</yellow>"
+  list-header: "<gradient:#FFE000:#799F0C><b>✦ 当前共有 {count} 个可用 Emoji ✦</b></gradient>"
+  help-header: "<gradient:#FFE000:#799F0C><b>✦ VebaStickers & Emojis 帮助 ✦</b></gradient>"
+  help-gui: "<yellow>/emoji</yellow> <gray>- 打开交互式 Emoji 选取面板</gray>"
+  help-send: "<yellow>/emoji send <代码/ID></yellow> <gray>- 直接将表情发送至聊天</gray>"
+  help-search: "<yellow>/emoji search <关键词></yellow> <gray>- 按名称或代码搜索表情</gray>"
+  help-list: "<yellow>/emoji list</yellow> <gray>- 在聊天栏列出所有可点击的 Emoji</gray>"
+  help-cat: "<yellow>/emoji <分类名></yellow> <gray>- 直接在面板中打开指定分类</gray>"

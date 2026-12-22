@@ -1,0 +1,1030 @@
+# ================================================================
+#               VebaStickers - 日本語言語パック (ja.yml)
+# ================================================================
+# MiniMessage フォーマットタグおよびプレースホルダーに対応しています。
+
+prefix: "<gradient:#FF5555:#FFAA00><b>[✦ VebaStickers ✦]</b></gradient> "
+
+# プレイヤー＆チャットメッセージ
+no-permission: "<red>このコマンドまたは機能を使用する権限がありません！</red>"
+sticker-no-permission: "<red><b>[!]</b> <yellow>{sticker}</yellow> を送信するには <gold>{permission}</gold> 権限が必要です！</red>"
+cooldown-active: "<red><b>[!]</b> 再度スタンプを送信するまで <yellow>{time}</yellow> 秒お待ちください。</red>"
+max-limit-reached: "<red><b>[!]</b> 1回のメッセージで送信できるスタンプは最大 <yellow>{max}</yellow> 個です！</red>"
+sticker-sent: "<green>スタンプを送信しました: <white>{sticker}</white></green>"
+sticker-not-found: "<red>スタンプが見つかりません: <yellow>{name}</yellow></red>"
+category-not-found: "<red>カテゴリーが見つかりません: <yellow>{category}</yellow></red>"
+toggle-enabled: "<green>スタンプの効果音と表示が <b>有効</b> になりました。</green>"
+toggle-disabled: "<yellow>スタンプの効果音と表示が <b>無効</b> になりました。</yellow>"
+language-changed: "<green>言語設定が <white>{lang}</white> に変更されました！</green>"
+player-lang-set: "<green>言語設定が <white>{lang}</white> に更新されました！</green>"
+player-not-found: "<red>プレイヤーが見つかりません！</red>"
+only-players: "<red>このコマンドはゲーム内のプレイヤーのみ実行できます！</red>"
+banned-message: "<red>スタンプの使用が一時停止されています！</red> <gray>(理由: {reason} | 残り時間: {time})</gray>"
+ban-time-minutes: "{minutes} 分"
+ban-time-permanent: "無期限"
+ban-time-expired: "期限切れ"
+ban-default-reason: "不適切な使用"
+
+# リソースパック関連
+pack-download-sent: "<gold>⏳ スタンプリソースパックのダウンロードリクエストを送信しました。</gold>"
+pack-manual-info: " <gray>ダウンロード確認画面が表示されない場合:</gray>\n <gray>▶</gray> <aqua><click:open_url:'{url}'><b>[🌐 手動ダウンロード (.zip)]</b></click></aqua> <gray>して <i>.minecraft/resourcepacks</i> に配置してください。</gray>"
+pack-bedrock-synced: "<green>✔ 統合版/スマホ版スタンプパックが Geyser 経由で有効化されました！<gold><b>/sticker</b></gold> でカタログを開きます。</green>"
+pack-bedrock-declined: "<yellow>⚠ リソースパックをスキップしました。ステッカーは :code: テキストで表示されます。<gold>/sticker pack</gold> でいつでもHDテクスチャを有効にできます。</yellow>"
+pack-loading-actionbar: "<gold>⏳ Veba スタンプパックをダウンロード中...</gold>"
+pack-loaded-success: "<green>✔ スタンプパックの読み込みが完了しました！<b>/sticker</b> でメニューを開けます。</green>"
+pack-declined-warning: "<yellow>⚠ スタンプパックを拒否しました。いつでも </yellow><gold><click:run_command:'/sticker pack'><b>[📥 /sticker pack]</b></click></gold><yellow> からダウンロードできます。</yellow>"
+pack-failed-error: "<red>❌ スタンプパックを自動ダウンロードできませんでした。</red>\n <gray>▶</gray> <gold><click:run_command:'/sticker pack'><b>[🔄 再試行]</b></click></gold> <gray>|</gray> <aqua><click:open_url:'{url}'><b>[🌐 手動ダウンロード (.zip)]</b></click></aqua>"
+pack-fallback-badge-hover: "<gold><b>{name}</b></gold><newline><gray>このスタンプを高画質で見るにはパックをダウンロード:</gray><newline><yellow>▶ <b>/sticker pack</b></yellow>"
+pack-choice-full-success: "<green>✔ <b>フルHD＆モダンGUIモード</b> が選択されました！リソースパックを読み込み中...</green>"
+pack-choice-stickers-success: "<green>✔ <b>ステッカーのみモード</b> が選択されました！リソースパックを読み込み中...</green>"
+pack-prompt-gui-title: "<gradient:#FF5555:#FFAA00><b>✦ VebaStickers 設定 ✦</b></gradient>"
+pack-prompt-full-title: "<gradient:#00FF87:#60EFFF><b>✦ フルHD ＋ モダンGUI ✦</b></gradient> <yellow>★</yellow>"
+pack-prompt-stickers-title: "<gradient:#FFD700:#FFA500><b>✦ ステッカーのみ（通常GUI） ✦</b></gradient>"
+pack-prompt-skip-title: "<gradient:#FF416C:#FF4B2B><b>✖ ダウンロードをスキップ（テキストモード）</b></gradient>"
+pack-prompt-remember-title: "<gold><b>設定を記憶する</b></gold>"
+pack-prompt-full-lore:
+  - "<dark_gray>──────────────────────────────</dark_gray>"
+  - "<gray>完全なHD体験をダウンロード：</gray>"
+  - "<white>• チャット用HDアニメーションステッカー＆絵文字</white>"
+  - "<white>• ネオンスタイルのモダンなGUIメニューと枠線</white>"
+  - "<white>• 美しく鮮明なカスタムアイコンとバッジ</white>"
+  - ""
+  - "<green>✔ サイズ: 約7MB | 1度ダウンロードすればキャッシュ保存！</green>"
+  - "<dark_gray>──────────────────────────────</dark_gray>"
+  - "<gold><b>▶ フルパックをダウンロード（推奨）</b></gold>"
+pack-prompt-stickers-lore:
+  - "<dark_gray>──────────────────────────────</dark_gray>"
+  - "<gray>ステッカーのみダウンロード：</gray>"
+  - "<white>• チャット用HDアニメーションステッカー</white>"
+  - "<white>• バニラのチェストUIをそのまま保持</white>"
+  - ""
+  - "<green>✔ サイズ: 約7MB | 1度ダウンロードすればキャッシュ保存！</green>"
+  - "<dark_gray>──────────────────────────────</dark_gray>"
+  - "<yellow><b>▶ ステッカーのみダウンロード</b></yellow>"
+pack-prompt-skip-lore:
+  - "<dark_gray>──────────────────────────────</dark_gray>"
+  - "<gray>リソースパックをダウンロードしません。</gray>"
+  - "<white>• チャットでは :pepe: のテキスト形式で表示</white>"
+  - "<white>• 通信ラグや読み込み負荷ゼロ</white>"
+  - ""
+  - "<gray>いつでも </gray><yellow>/s pack</yellow><gray> からダウンロード可能</gray>"
+  - "<dark_gray>──────────────────────────────</dark_gray>"
+  - "<red><b>▶ スキップ（クラシックテキストモード）</b></red>"
+
+# メニューモード＆ショートカット
+menu-mode-set: "<green>メニュー表示モードを設定しました: <yellow>{mode}</yellow></green>"
+menu-mode-mobile-notice: "<yellow>タッチフォームは統合版プレイヤー専用です。チェストメニューを開きます...</yellow>"
+quick-access-item-name: "<gradient:#FF5555:#FFAA00><b>✦ スタンプメニュー ✦</b></gradient>"
+quick-access-item-lore:
+  - "<gray>手に持った状態で右クリックまたはタップすると</gray>"
+  - "<gray>瞬時にスタンプメニューを開きます！</gray>"
+  - ""
+  - "<yellow>▶ クリック / タップ: メニューを開く</yellow>"
+
+# インタラクティブ検索モード
+search-header: "<dark_gray>========================================</dark_gray>"
+search-title: "       <gradient:#FF8C00:#FFD700><b>✦ スタンプ検索モード ✦</b></gradient>"
+search-prompt: "<yellow>スタンプの名前またはコードをチャットに入力してください:</yellow>"
+search-examples: "<gray>検索例: <white>pepe</white>, <white>cat</white>, <white>dog</white>, <white>heart</white></gray>"
+search-cancel-button: "<dark_gray>• </dark_gray><click:run_command:'/sticker cancelsearch'><hover:show_text:'<gray>検索をキャンセルしてメニューに戻る。</gray>'><red><b>[❌ 検索キャンセル]</b></red></hover></click>"
+search-canceled: "<gray>スタンプ検索モードがキャンセルされました。</gray>"
+search-no-results: "<red>'<yellow>{query}</yellow>' に一致するスタンプは見つかりませんでした。</red>"
+search-results-found: "<green>🔍 '<yellow>{query}</yellow>' に一致するスタンプが <white>{count}</white> 個見つかりました！</green>"
+
+# コマンドヘルプ
+help-header: "<gold><b>スタンプコマンド一覧:</b></gold>"
+help-cmd-main: "<yellow>/{label}</yellow> <gray>- スタンプメニューを開く（または素手でFキーを2回タップ！）。</gray>"
+help-cmd-book: "<yellow>/{label} book</yellow> <gray>- 本形式のインタラクティブカタログを開く。</gray>"
+help-cmd-mode: "<yellow>/{label} mode</yellow> <gray>- メニュー表示モードを切り替える（チェスト / ショーケース）。</gray>"
+help-cmd-lang: "<yellow>/{label} lang <コード></yellow> <gray>- 言語設定を変更する。</gray>"
+help-cmd-search: "<yellow>/{label} search <単語></yellow> <gray>- スタンプを検索する。</gray>"
+help-cmd-fav: "<yellow>/{label} fav</yellow> <gray>- お気に入りスタンプを開く。</gray>"
+help-cmd-recent: "<yellow>/{label} recent</yellow> <gray>- 最近送信したスタンプを表示する。</gray>"
+help-cmd-send: "<yellow>/{label} send <id></yellow> <gray>- チャットに直接スタンプを送信する。</gray>"
+help-cmd-pack: "<yellow>/{label} pack</yellow> <gray>- スタンプリソースパックをダウンロードする。</gray>"
+help-cmd-toggle: "<yellow>/{label} toggle</yellow> <gray>- スタンプの効果音を切り替える。</gray>"
+
+# 管理者コマンド＆パネル
+admin-help-header: "<gold><b>管理者スタンプコマンド:</b></gold>"
+admin-only-players-gui: "<red>管理GUIはゲーム内のプレイヤーのみ開くことができます！</red>"
+admin-reload-success: "<green>VebaStickers の設定、スタンプ、言語ファイルを再読み込みしました！</green>"
+admin-give-success: "<green>プレイヤー <yellow>{player}</yellow> に <gold>{sticker}</gold> の権限を付与しました！</green>"
+admin-take-success: "<yellow>プレイヤー <yellow>{player}</yellow> から <gold>{sticker}</gold> の権限を剥奪しました！</yellow>"
+admin-lang-set: "<green>サーバーデフォルト言語を <white>{lang}</white> に設定しました！</green>"
+admin-lang-invalid: "<red>無効な言語コードです！利用可能: <yellow>{langs}</yellow></red>"
+admin-import-started: "<aqua><white>{source}</white> から非同期ダウンロードと抽出を開始中...</aqua>"
+admin-import-success: "<green>パック <gold>{category}</gold> に <white>{count}</white> 個のスタンプを正常にインポートしました ({time}ms)！リソースパックを更新しました。</green>"
+admin-import-failed: "<red>パックのインポートに失敗しました: <white>{error}</white></red>"
+admin-import-dryrun-success: "<aqua>[プレビュー]</aqua> <green><yellow>{source}</yellow> の解析完了: ステッカー <white>{stickers}</white>、絵文字 <white>{emojis}</white>、スキップ <gray>{skipped}</gray>、テクスチャ欠落 <red>{missing}</red> ({time}ms)。</green>"
+admin-import-migration-success: "<green><yellow>{source}</yellow> から <white>{count}</white> 件 (<gold>{stickers}</gold> ステッカー、<aqua>{emojis}</aqua> 絵文字) を <gold>{category}</gold> に {time}ms でインポートしました！バックアップ: <white>{backup}</white></green>"
+admin-import-rollback-started: "<yellow>インポートスナップショット <white>{backup}</white> をロールバック中...</yellow>"
+admin-import-rollback-success: "<green>インポート <white>{backup}</white> をロールバックし、{time}ms でパックを再同期しました！</green>"
+admin-import-rollback-failed: "<red>インポートのロールバックに失敗しました: <white>{error}</white></red>"
+admin-import-no-sources: "<yellow>ItemsAdder、Oraxen、Nexo、またはローカルのインポートパックが見つかりませんでした。</yellow>"
+admin-ban-success: "<green>プレイヤー <yellow>{player}</yellow> を <gold>{duration}</gold> 分間スタンプ使用禁止にしました。</green>"
+admin-unban-success: "<green>プレイヤー <yellow>{player}</yellow> のスタンプ使用禁止を解除しました。</green>"
+admin-sync-success: "<green>ダイナミックリソースパックを再生成し、SHA-1 を更新しました！</green>"
+admin-pack-granted: "<green>プレイヤー <yellow>{player}</yellow> に <gold>{pack}</gold> パックの権限を付与しました！</green>"
+admin-pack-unlocked-notify: "<gold>おめでとうございます！<b>{pack}</b> スタンプパックがアンロックされました！⭐</gold>"
+admin-pack-revoked: "<yellow>プレイヤー <white>{player}</white> から <gold>{pack}</gold> パックの権限を取り消しました。</yellow>"
+admin-add-processing: "<yellow>HD画像 ({res}x{res}) を処理してリソースパックをビルド中...</yellow>"
+admin-add-success: "<green><b>成功！</b> スタンプ <yellow>{id}</yellow> がHDプロファイル ({profile}) で追加され、パックが更新されました！</green>"
+admin-remove-processing: "<yellow>スタンプ <white>{id}</white> を削除してリソースパックを更新中...</yellow>"
+admin-remove-success: "<green><b>成功！</b> スタンプ <yellow>{id}</yellow> を削除し、パックを再コンパイルしました。</green>"
+admin-remove-failed: "<red>スタンプの削除中にエラーが発生したか、スタンプが見つかりません。</red>"
+admin-sendpack-target: "<green><yellow>{player}</yellow> にリソースパックのダウンロード要求を送信しました。</green>"
+admin-sendpack-all: "<green>オンラインの全 <yellow>{count}</yellow> 名にダウンロード要求を送信しました。</green>"
+admin-test-preview: "<green>テストプレビューを送信中: {name}</green>"
+admin-test-item-added: "<aqua>スタンプモデルアイテムがインベントリに追加されました。</aqua>"
+admin-stats-header: "<gradient:#FF8C00:#FFD700><b>✦ 最も人気のスタンプ ✦</b></gradient>"
+admin-stats-empty: "<gray>使用統計はまだ記録されていません。</gray>"
+admin-info-header: "<gradient:#9900EF:#4300FF><b>═════════ スタンプ詳細 ═════════</b></gradient>"
+admin-info-footer: "<gradient:#9900EF:#4300FF><b>═══════════════════════════════════════</b></gradient>"
+admin-list-header: "<gold><b>インストール済みスタンプ ({count}):</b></gold>"
+
+# GUI コンポーネント＆ナビゲーション
+gui:
+  title: "<gradient:#FF5555:#FFAA00><b>✦ Veba スタンプカタログ ✦</b></gradient>"
+  previous-page: "<yellow><b>◀ 前のページ</b></yellow>"
+  next-page: "<yellow><b>次のページ ▶</b></yellow>"
+  page-info: "<gold><b>ページ {current} / {total}</b></gold>"
+  page-info-lore: "<gray>合計 {count} 個のスタンプ</gray>"
+  close: "<red><b>閉じる</b></red>"
+  close-lore: "<gray>クリックしてメニューを閉じます。</gray>"
+  view-gallery: "<gold><b>🖼️ 表示: ギャラリー (28枠)</b></gold>"
+  view-gallery-lore:
+    - "<gray>現在のモード: <aqua>コンパクトギャラリー</aqua></gray>"
+    - "<yellow>▶ 3x3 メガショーケースに切り替える！</yellow>"
+  view-mega: "<gold><b>✨ 表示: 3x3 メガショーケース</b></gold>"
+  view-mega-lore:
+    - "<gray>現在のモード: <yellow>特大ショーケース</yellow></gray>"
+    - "<yellow>▶ コンパクトギャラリーに切り替える！</yellow>"
+  sound-enabled: "<green><b>🔊 スタンプ効果音: オン</b></green>"
+  sound-disabled: "<red><b>🔇 スタンプ効果音: オフ</b></red>"
+  sound-lore: "<gray>クリックして効果音のオン/オフを切り替えます。</gray>"
+  search-button: "<light_purple><b>🔍 スタンプを検索</b></light_purple>"
+  search-lore:
+    - "<gray>名前またはコードで検索します。</gray>"
+    - "<yellow>▶ クリックしてチャットに入力！</yellow>"
+  search-active: "<gradient:#FF8C00:#FFD700><b>🔍 結果: \"{query}\"</b></gradient>"
+  search-active-lore:
+    - "<gray>検索をリセットして</gray>"
+    - "<gray>すべてのスタンプを表示</gray>"
+    - "<yellow>▶ クリックで解除</yellow>"
+
+  # カテゴリータブ
+  tab-all-title: "カタログ"
+  tab-favorites-title: "お気に入り ⭐"
+  tab-recents-title: "履歴 ⏱"
+  category-unlocked-status: "<gray>進捗: <white>{unlocked}/{total} 解放済み</white></gray>"
+  lang-current: "<gray>現在の言語: <yellow>{name} [{code}]</yellow></gray>"
+  lang-change-prompt: "<yellow>▶ クリックして言語を変更</yellow>"
+  switch-emojis: "<gradient:#FFE000:#799F0C><b>✦ 絵文字一覧へ ➔</b></gradient>"
+  switch-emojis-lore:
+    - "<gray>チャット用コンパクト絵文字</gray>"
+    - "<gray>や記号を一覧表示します。</gray>"
+    - "<yellow>▶ 絵文字に切り替え！</yellow>"
+  quick-guide: "<gold><b>📖 クイックガイド</b></gold>"
+  quick-guide-lore:
+    - "<gray>チャット操作ガイドを表示します。</gray>"
+    - "<yellow>▶ インタラクティブヘルプ</yellow>"
+
+  tab-all: "<gradient:#FF5555:#FFAA00><b>✦ すべてのスタンプ ✦</b></gradient>"
+  tab-all-lore: "<gray>スタンプコレクション全体を表示します。</gray>"
+  tab-favorites: "<yellow><b>⭐ お気に入り</b></yellow>"
+  tab-favorites-lore: "<gray>星を付けた自分のお気に入りスタンプ。</gray>"
+  tab-recents: "<aqua><b>🕒 最近使用</b></aqua>"
+  tab-recents-lore: "<gray>最近送信したスタンプ。</gray>"
+  tab-selected: "<green>✔ 選択中</green>"
+  tab-select-action: "<yellow>▶ クリックして選択</yellow>"
+
+  # スタンプアイテム＆ロック状態
+  locked-title: "<red>🔒 ロックされたスタンプ</red>"
+  locked-status: "<red>🔒 未解除 ({permission} が必要)</red>"
+  unlocked-status: "<green>✔ 解除済み</green>"
+  left-click-send: "<green>▶ 左クリック: チャットに送信</green>"
+  shift-left-click-send: "<aqua>▶ Shift + 左クリック: 送信（開いたままにする）</aqua>"
+  right-click-fav-add: "<gold>▶ 右クリック: お気に入りに追加</gold>"
+  right-click-fav-remove: "<gold>▶ 右クリック: お気に入りから削除</gold>"
+  favorited-badge: "<yellow>⭐ お気に入りに保存済み</yellow>"
+  usage-count: "<gray>使用回数: <white>{count}</white></gray>"
+  chat-code: "<gray>チャットコード: <aqua>{code}</aqua></gray>"
+  category-name: "<gray>カテゴリー: <yellow>{category}</yellow></gray>"
+  shop-price: "<gold>🛒 価格: <yellow>{price}</yellow></gold>"
+  shop-buy-prompt: "<green>▶ クリックして購入</green>"
+
+# 管理者 GUI
+admin-gui:
+  title: "<gradient:#FF5555:#FFAA00><b>✦ VebaStickers 管理ダッシュボード ✦</b></gradient>"
+  status-title: "<gradient:#4E65FF:#92EFFD><b>⚡ システム状態＆ヘルス</b></gradient>"
+  status-lore:
+    - "<dark_gray>────────────────────</dark_gray>"
+    - "<gray>現在の言語: <white>{lang}</white></gray>"
+    - "<gray>スタンプ総数: <gold>{stickers}</gold></gray>"
+    - "<gray>カテゴリー総数: <gold>{categories}</gold></gray>"
+    - "<gray>HTTP サーバー: <white>{http}</white></gray>"
+    - "<gray>SHA-1 ハッシュ: <yellow>{sha1}</yellow></gray>"
+    - "<gray>パックサイズ: <aqua>{size} KB</aqua></gray>"
+    - "<dark_gray>────────────────────</dark_gray>"
+  rebuild-title: "<green><b>🔄 リソースパックを再構築＆同期</b></green>"
+  rebuild-lore:
+    - "<gray>Javaテクスチャ、3x3モデル、</gray>"
+    - "<gray>統合版 .mcpack、SHA-1 を更新します。</gray>"
+    - "<yellow>▶ クリックして同期を実行</yellow>"
+  reload-title: "<gold><b>⚙ 設定を再読み込み</b></gold>"
+  reload-lore:
+    - "<gray>config.yml、stickers.yml、言語を更新します。</gray>"
+    - "<yellow>▶ クリックして再読み込み</yellow>"
+  lang-title: "<light_purple><b>🌐 サーバー言語セレクター</b></light_purple>"
+  lang-lore:
+    - "<gray>現在: <white>{current}</white></gray>"
+    - "<yellow>▶ クリックして言語を切り替える</yellow>"
+  stats-title: "<yellow><b>📊 リアルタイム使用統計</b></yellow>"
+  stats-lore:
+    - "<gray>サーバー全体の人気スタンプを表示します。</gray>"
+    - "<yellow>▶ クリックしてランキングを表示</yellow>"
+  moderation-title: "<red><b>🔨 モデレーション＆BANリスト</b></red>"
+  moderation-lore:
+    - "<gray>利用制限されたプレイヤーの確認と解除。</gray>"
+    - "<yellow>▶ クリックしてリストを表示</yellow>"
+
+# Sticker Info Card & Favorites
+info-card-header: "<dark_gray>───────────────────────────────</dark_gray>"
+info-card-title: "<gold><b>✦ {name} ✦</b></gold>"
+info-card-line1: "<gray>コード: </gray><aqua>{code}</aqua> <dark_gray>|</dark_gray> <gray>カテゴリー: </gray><yellow>{category}</yellow>"
+info-card-line2: "<gray>使用回数: </gray><white>{usages}</white> <dark_gray>|</dark_gray> <gray>ステータス: </gray>{status}"
+info-card-send: "<green><click:run_command:'{code}'><b>[▶ クリックしてチャットに送信]</b></click></green>"
+fav-added: "<green>ステッカーをお気に入りに追加しました: <white>{name}</white></green>"
+fav-removed: "<yellow>ステッカーをお気に入りから削除しました: <white>{name}</white></yellow>"
+menu-mode-mega-label: "3x3 メガショーケースモード"
+menu-mode-grid-label: "28スロット コンパクトギャラリーモード"
+help-cmd-info: "<yellow>/{label} info <ステッカー></yellow> <gray>- ステッカーの詳細とプレビューを表示。</gray>"
+lang-list-header: "<gold><b>利用可能な言語 (16):</b></gold> <yellow>{langs}</yellow>"
+lang-list-current: "<gray>現在の言語: <white>{current}</white>。変更するには <yellow>/{label} lang <code></yellow> を実行。</gray>"
+
+# Interactive Usage Guide
+guide:
+  header: "<dark_gray>========================================</dark_gray>"
+  title: "       <gradient:#FF8C00:#FFD700><b>✦ ステッカー使い方ガイド ✦</b></gradient>"
+  step1-title: "<gold>1. 送信方法</gold>"
+  step1-line1: "   <gray>• <yellow>/sticker</yellow> メニューでステッカーを<green>左クリック</green>します。</gray>"
+  step1-line2: "   <gray>• またはチャットに直接 <white>:コード:</white> を入力（例: <white>:pepe_kek:</white>）。</gray>"
+  step2-title: "<gold>2. お気に入り機能 ⭐</gold>"
+  step2-line1: "   <gray>• メニュー内で<yellow>右クリック</yellow>してお気に入りを登録・解除。</gray>"
+  step3-title: "<gold>3. ロックされたステッカー 🔒</gold>"
+  step3-line1: "   <gray>• 一部のステッカーはVIPランクや権限が必要です。</gray>"
+  step4-title: "<gold>4. サウンド設定 🔊</gold>"
+  step4-line1: "   <gray>• <yellow>/sticker toggle</yellow> で効果音のON/OFFを切り替えます。</gray>"
+
+# WhatsApp Flippable Book Catalog
+book:
+  title: " WhatsApp ステッカーブック\n"
+  catalog: "<dark_gray>モバイル／ステッカーカタログ</dark_gray>"
+  packs: "<gold><b>パック一覧:</b></gold>"
+  open-pack: "» パックを開く: "
+  recents: "履歴"
+  view-recents: "» 最近使用したステッカーを表示"
+  nav-hint: "<dark_gray>下部のタブまたはボタンでページ移動！</dark_gray>"
+  main-index: "メイン目次"
+  chat-code: "チャットコード: "
+  pack: "パック: "
+  send-hint: "👉 タップ／クリック: チャットに送信"
+  locked-hint: "このステッカーを使用する権限がありません！"
+  empty-recents: "<dark_gray>まだステッカーを使用していません。</dark_gray>"
+  empty-recents-sub: "<gray>カタログからステッカーを選んでチャットで共有！</gray>"
+
+# Bedrock / Mobile Touch UI
+bedrock:
+  pack-prompt:
+    title: "§6✦ Veba Stickers - パック ✦"
+    content: "§7モバイル・Bedrock端末を検出しました！\n\n§fチャットでクリアなHDステッカーと絵文字を表示するために、リソースパックを有効にしますか？\n\n{status}"
+    status-remembered: "§a✔ 設定: 記憶済み（次回以降表示されません）"
+    status-ask-everytime: "§e⚠ 設定: ログインごとに確認する"
+    btn-download: "§a✦ パックをダウンロード / 有効化 (推奨)\n§8HDステッカーと絵文字を有効化"
+    btn-skip: "§c✖ パックをスキップ (テキストモード)\n§8テキスト表示 :code: を維持し通信量を節約"
+    btn-remember-active: "§e⚙ 設定を記憶: [有効]\n§8タップしてログイン毎に確認"
+    btn-remember-inactive: "§7⚙ 設定を記憶: [無効]\n§8タップして設定を永続保存"
+    btn-close: "§8✖ 閉じる / 後で"
+  welcome:
+    title: "§6✦ Veba Stickers ✦"
+    content: "§7Bedrock版ステッカーパックの読み込みが完了しました！\n\n§7チャットでHDステッカー、絵文字、アニメーションを楽しめます。\n§e今すぐステッカーメニューを開きますか？"
+    open: "§a✦ ステッカーメニューを開く\n§8コレクションを今すぐ見る"
+    close: "§c✖ 閉じる / プレイを続ける\n§8いつでも /sticker で開けます"
+  main:
+    title: "§6✦ Veba Stickers ✦"
+    content: "§7モバイルタッチ対応ステッカーメニュー。\n§eアクションを選択してください:"
+    all-stickers: "§6✦ すべてのステッカー\n§8全コレクションを表示"
+    favorites: "§e★ お気に入り\n§8[{count} 個のステッカー]"
+    recents: "§b⏱ 最近使用した項目\n§8素早くアクセス"
+    search: "§d🔍 ステッカーを検索\n§8名前またはコードで検索"
+    sound-on: "§a[ON] 効果音\n§8タップしてミュート"
+    sound-off: "§c[OFF] 効果音\n§8タップして有効化"
+    unlocked-format: "[{unlocked}/{total} 解放済み]"
+  list:
+    content: "§7ステッカーをタップして詳細の確認やチャット送信ができます:"
+    empty: "§cこのセクションにはステッカーがありません。"
+    back: "§c<< メインメニューに戻る\n§8戻る"
+  detail:
+    header: "§8---------------------------------"
+    sticker: "  §7ステッカー名: §f{name}"
+    code: "  §7チャットコード: §e{code}"
+    pack: "  §7カテゴリ: §f{category}"
+    status: "  §7状態: {status}"
+    favorite: "  §7お気に入り: {fav}"
+    usages: "  §7使用回数: §a{usages}"
+    unlocked: "§a解放済み"
+    locked: "§cロック中 (VIP権限が必要)"
+    in-fav: "§e★ お気に入り登録中"
+    not-fav: "§7未登録"
+    prompt: "§eアクションを選択してください:"
+    send: "§a▶ チャットに送信\n§8{code}"
+    send-touch: "§a✦ チャットに送信\n§8タップして素早く送信"
+    locked-touch: "§c🔒 ロック中 (権限が必要です)\n§8このステッカーは使用できません"
+    fav-add: "§e★ お気に入りに追加\n§8すばやく呼び出せるよう保存"
+    fav-remove: "§c✖ お気に入りから削除\n§8一覧から外す"
+    back: "§c<< 一覧に戻る\n§8戻る"
+    close: "§7◀ 戻る / 閉じる\n§8メニューを閉じる"
+    modal-title: "§6✦ {name} ✦"
+  search:
+    title: "§6✦ ステッカー検索 ✦"
+    label: "§7ステッカー名またはコードを入力:"
+    placeholder: "例: pepe, cat, dog"
+
+# Discord Integration & Webhooks
+discord-join-message: "🟢 **{player}** がサーバーに参加しました！"
+discord-quit-message: "🔴 **{player}** がサーバーから退出しました。"
+discord-death-message: "☠️ {message}"
+discord-advancement-message: "🏆 **{player}** が進捗を達成しました: **[{title}]**"
+discord-bot-name: "サーバー通知"
+discord-sticker-embed-title: "✦ ステッカー: {name} ✦"
+discord-test-success: "<green>✔ Discord Webhookテスト成功！(HTTP {code}, {time}ms)</green>"
+discord-test-failed: "<red>✖ Discord Webhookテスト失敗！(HTTP {code}, {time}ms) - Webhook URLを確認してください。</red>"
+discord-settings-title: "<gradient:#5865F2:#57F287><b>✦ Discord Webhook設定 ✦</b></gradient>"
+discord-toggle-updated: "<green><b>✔ Discord設定を更新しました:</b> <yellow>{feature}</yellow> が {status} になりました！</green>"
+discord-url-updated: "<green><b>✔ Discord Webhook URLを更新しました！</b></green>"
+discord-events-url-updated: "<green><b>✔ Discord イベント Webhook URLを更新しました！</b></green>"
+discord-mode-updated: "<green><b>✔ Discord転送モードを <yellow>{mode}</yellow> に設定しました</b></green>"
+discord-avatar-updated: "<green><b>✔ Discordアバタープロバイダーを <yellow>{provider}</yellow> に設定しました</b></green>"
+discord-status-header: "<gradient:#5865F2:#57F287><b>═════════ DISCORD WEBHOOK ステータス ═════════</b></gradient>"
+discord-status-footer: "<gradient:#5865F2:#57F287><b>══════════════════════════════════════════════</b></gradient>"
+discord-role-ping-blocked: "<red><b>[!]</b> セキュリティ保護のため、Discordの役職メンションはブロックされています。</red>"
+discord-user-ping-blocked: "<red><b>[!]</b> セキュリティ保護のため、Discordのユーザーメンションはブロックされています。</red>"
+discord-rate-limited: "<yellow><b>[!]</b> Discordへのメッセージ送信間隔が短すぎます。ゲーム内のみ送信されました。</yellow>"
+
+# Admin Setup & Maintenance
+admin-only-players-command: "<red>このコマンドはプレイヤーのみ実行できます！</red>"
+admin-welcome-prompt: "<gradient:#FF5555:#FFAA00><b>✦ VebaStickers セットアップウィザード ✦</b></gradient> <gray>ようこそ！</gray><gold><click:run_command:'/vsa setup'><b>[⚙ 設定GUI]</b></click></gold> <gray>または </gray><yellow><click:run_command:'/vsa welcome'><b>[📖 設定ブック]</b></click></yellow> <gray>をクリックして設定を確認してください。</gray>"
+admin-setup-completed: "<green><b>✔ セットアップウィザードが完了しました！</b>VebaStickers へようこそ。</green>"
+admin-purge-defaults-success: "<green><b>✔ デフォルトのステッカーと絵文字を消去しました！</b>バックアップを保存しました。</green>"
+admin-restore-defaults-success: "<green><b>✔ デフォルトステッカーと60種類以上の絵文字を復元しました！</b></green>"
+
+# Categories
+categories:
+  smileys:
+    name: "<gradient:#FFE000:#799F0C><b>顔文字＆スマイル</b></gradient>"
+    description: "<gray>クラシックな感情と表情の絵文字</gray>"
+  essentials:
+    name: "<gradient:#FF416C:#FF4B2B><b>定番＆リアクション</b></gradient>"
+    description: "<gray>炎、ハート、ドクロ＆人気アイコン</gray>"
+  minecraft:
+    name: "<gradient:#56CCF2:#2F80ED><b>マインクラフト＆RPG</b></gradient>"
+    description: "<gray>ダイヤ、剣、盾＆ゲームバッジ</gray>"
+  memes:
+    name: "<gradient:#11998E:#38EF7D><b>ミーム＆ゲーミング</b></gradient>"
+    description: "<gray>Pepe、GigaChad、CatVibe＆人気ネットミーム</gray>"
+  ranks:
+    name: "<gradient:#F7971E:#FFD200><b>ランク＆バッジ</b></gradient>"
+    description: "<gray>VIP、管理者、王冠＆プレイヤーバッジ</gray>"
+  symbols:
+    name: "<gradient:#A18CD1:#FBC2EB><b>記号＆矢印</b></gradient>"
+    description: "<gray>矢印、星、音符＆装飾用グリフ</gray>"
+  cats:
+    name: "<gradient:#FF9966:#FF5E62><b>✦ 猫ちゃん ✦</b></gradient>"
+    description: "<gray>可愛くてユニークな猫のステッカー</gray>"
+  dogs:
+    name: "<gradient:#4E65FF:#92EFFD><b>✦ わんちゃん ✦</b></gradient>"
+    description: "<gray>元気で愛らしい犬のステッカー</gray>"
+  enik_enike:
+    name: "<gradient:#FF758C:#FF7EB3><b>✦ エニク＆エニケ ✦</b></gradient>"
+    description: "<gray>エニクとエニケの可愛い冒険ステッカー</gray>"
+  special_characters:
+    name: "<gradient:#FAD961:#F76B1C><b>✦ スペシャル＆キャラ ✦</b></gradient>"
+    description: "<gray>アニメーション付き特別キャラクターステッカー</gray>"
+
+# Chat Emojis (72 items)
+emojis:
+  smile:
+    name: "<yellow>笑顔</yellow>"
+  grin:
+    name: "<yellow>にやり</yellow>"
+  laugh:
+    name: "<yellow>大笑い</yellow>"
+  joy:
+    name: "<yellow>嬉し泣き</yellow>"
+  sob:
+    name: "<aqua>号泣</aqua>"
+  thinking:
+    name: "<yellow>考え中</yellow>"
+  clown:
+    name: "<red>ピエロ</red>"
+  cool:
+    name: "<gold>クールなサングラス</gold>"
+  sunglasses:
+    name: "<gold>サングラス</gold>"
+  angry:
+    name: "<red>怒り顔</red>"
+  wink:
+    name: "<yellow>ウインク</yellow>"
+  pleading:
+    name: "<yellow>うるうる目</yellow>"
+  flushed:
+    name: "<gold>赤面顔</gold>"
+  sleepy:
+    name: "<blue>眠そうな顔</blue>"
+  screaming:
+    name: "<aqua>叫び顔</aqua>"
+  partying:
+    name: "<gradient:#FF416C:#8A2387>パーティー顔</gradient>"
+  fire:
+    name: "<gold>炎</gold>"
+  heart:
+    name: "<red>赤色のハート</red>"
+  broken_heart:
+    name: "<dark_red>失恋ハート</dark_red>"
+  sparkles:
+    name: "<yellow>きらめき</yellow>"
+  "100":
+    name: "<red>100点満点</red>"
+  skull:
+    name: "<gray>ドクロ</gray>"
+  check:
+    name: "<green>チェックマーク</green>"
+  cross:
+    name: "<red>バツ印</red>"
+  star:
+    name: "<yellow>ゴールドスター</yellow>"
+  warning:
+    name: "<gold>警告サイン</gold>"
+  eyes:
+    name: "<white>目玉</white>"
+  thumbsup:
+    name: "<yellow>いいね</yellow>"
+  thumbsdown:
+    name: "<yellow>よくないね</yellow>"
+  clap:
+    name: "<yellow>拍手</yellow>"
+  pray:
+    name: "<gold>合掌</gold>"
+  rocket:
+    name: "<red>ロケット</red>"
+  diamond:
+    name: "<aqua>ダイヤ</aqua>"
+  emerald:
+    name: "<green>エメラルド</green>"
+  netherite:
+    name: "<dark_gray>ネザライトインゴット</dark_gray>"
+  gold:
+    name: "<gold>金インゴット</gold>"
+  sword:
+    name: "<white>ダイヤの剣</white>"
+  pickaxe:
+    name: "<aqua>ダイヤのツルハシ</aqua>"
+  bow:
+    name: "<gold>弓矢</gold>"
+  shield:
+    name: "<yellow>盾</yellow>"
+  totem:
+    name: "<yellow>不死のトーテム</yellow>"
+  golden_apple:
+    name: "<gold>金のリンゴ</gold>"
+  creeper:
+    name: "<green>クリーパーの顔</green>"
+  heart_pixel:
+    name: "<red>ピクセルハート</red>"
+  half_heart:
+    name: "<dark_red>ハーフハート</dark_red>"
+  xp_bottle:
+    name: "<green>エンチャントの瓶</green>"
+  ender_pearl:
+    name: "<dark_aqua>エンダーパール</dark_aqua>"
+  pepe_kek:
+    name: "<green>Pepe Kek</green>"
+  pepe_sad:
+    name: "<blue>悲しいPepe</blue>"
+  pepe_clap:
+    name: "<green>拍手Pepe</green>"
+  gigachad:
+    name: "<gray>GigaChad</gray>"
+  cat_vibe:
+    name: "<yellow>Cat Vibe</yellow>"
+  doge:
+    name: "<gold>Doge Wow</gold>"
+  popcat:
+    name: "<white>ポップキャット</white>"
+  rip:
+    name: "<dark_gray>R.I.P.</dark_gray>"
+  gg:
+    name: "<gold>ナイスゲーム (GG)</gold>"
+  f:
+    name: "<red>Fキーを押す</red>"
+  ez:
+    name: "<green>簡単勝利 (EZ)</green>"
+  sus:
+    name: "<red>怪しい (SUS)</red>"
+  crown:
+    name: "<gold>ロイヤルクラウン</gold>"
+  vip:
+    name: "<green>VIPバッジ</green>"
+  mod:
+    name: "<blue>モデレーターシールド</blue>"
+  admin:
+    name: "<red>管理者</red>"
+  coin:
+    name: "<gold>金貨</gold>"
+  trophy:
+    name: "<yellow>チャンピオントロフィー</yellow>"
+  verified:
+    name: "<aqua>認証済みバッジ</aqua>"
+  arrow_right:
+    name: "<yellow>右矢印</yellow>"
+  arrow_left:
+    name: "<yellow>左矢印</yellow>"
+  arrow_up:
+    name: "<yellow>上矢印</yellow>"
+  lightning:
+    name: "<gold>稲妻</gold>"
+  music:
+    name: "<light_purple>音符</light_purple>"
+  bell:
+    name: "<yellow>通知ベル</yellow>"
+
+# Sticker Display Names (71 items)
+stickers:
+  happy_cat:
+    name: "<gradient:#FF9966:#FF5E62>ハッピーキャット</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>ハッピーキャット</b></gradient>"
+      - "<gray>コード: </gray><aqua>:happy_cat:</aqua> <dark_gray>|</dark_gray> <gray>カテゴリー: </gray><yellow>猫ちゃん</yellow>"
+      - "<yellow>⭐ Vebaステッカー</yellow> <gray>(クリックで送信)</gray>"
+  happy_cat_2:
+    name: "<gradient:#FF9966:#FF5E62>にっこり猫</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>にっこり猫</b></gradient>"
+      - "<gray>コード: </gray><aqua>:happy_cat_2:</aqua> <dark_gray>|</dark_gray> <gray>カテゴリー: </gray><yellow>猫ちゃん</yellow>"
+      - "<yellow>⭐ Vebaステッカー</yellow> <gray>(クリックで送信)</gray>"
+  happy_cat_3:
+    name: "<gradient:#FF9966:#FF5E62>大喜び猫</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>大喜び猫</b></gradient>"
+      - "<gray>コード: </gray><aqua>:happy_cat_3:</aqua> <dark_gray>|</dark_gray> <gray>カテゴリー: </gray><yellow>猫ちゃん</yellow>"
+      - "<yellow>⭐ Vebaステッカー</yellow> <gray>(クリックで送信)</gray>"
+  happy_cat_4:
+    name: "<gradient:#FF9966:#FF5E62>まったり猫</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>まったり猫</b></gradient>"
+      - "<gray>コード: </gray><aqua>:happy_cat_4:</aqua> <dark_gray>|</dark_gray> <gray>カテゴリー: </gray><yellow>猫ちゃん</yellow>"
+      - "<yellow>⭐ Vebaステッカー</yellow> <gray>(クリックで送信)</gray>"
+  angry_cat:
+    name: "<gradient:#FF9966:#FF5E62>怒り猫</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>怒り猫</b></gradient>"
+      - "<gray>コード: </gray><aqua>:angry_cat:</aqua> <dark_gray>|</dark_gray> <gray>カテゴリー: </gray><yellow>猫ちゃん</yellow>"
+      - "<yellow>⭐ Vebaステッカー</yellow> <gray>(クリックで送信)</gray>"
+  angry_cat_2:
+    name: "<gradient:#FF9966:#FF5E62>威嚇猫</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>威嚇猫</b></gradient>"
+      - "<gray>コード: </gray><aqua>:angry_cat_2:</aqua> <dark_gray>|</dark_gray> <gray>カテゴリー: </gray><yellow>猫ちゃん</yellow>"
+      - "<yellow>⭐ Vebaステッカー</yellow> <gray>(クリックで送信)</gray>"
+  angry_cat_3:
+    name: "<gradient:#FF9966:#FF5E62>激怒猫</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>激怒猫</b></gradient>"
+      - "<gray>コード: </gray><aqua>:angry_cat_3:</aqua> <dark_gray>|</dark_gray> <gray>カテゴリー: </gray><yellow>猫ちゃん</yellow>"
+      - "<yellow>⭐ Vebaステッカー</yellow> <gray>(クリックで送信)</gray>"
+  angry_cat_4:
+    name: "<gradient:#FF9966:#FF5E62>ひっかき猫</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>ひっかき猫</b></gradient>"
+      - "<gray>コード: </gray><aqua>:angry_cat_4:</aqua> <dark_gray>|</dark_gray> <gray>カテゴリー: </gray><yellow>猫ちゃん</yellow>"
+      - "<yellow>⭐ Vebaステッカー</yellow> <gray>(クリックで送信)</gray>"
+  crying_cat_1:
+    name: "<gradient:#FF9966:#FF5E62>泣き虫子猫</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>泣き虫子猫</b></gradient>"
+      - "<gray>コード: </gray><aqua>:crying_cat_1:</aqua> <dark_gray>|</dark_gray> <gray>カテゴリー: </gray><yellow>猫ちゃん</yellow>"
+      - "<yellow>⭐ Vebaステッカー</yellow> <gray>(クリックで送信)</gray>"
+  crying_cat_2:
+    name: "<gradient:#FF9966:#FF5E62>しくしく猫</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>しくしく猫</b></gradient>"
+      - "<gray>コード: </gray><aqua>:crying_cat_2:</aqua> <dark_gray>|</dark_gray> <gray>カテゴリー: </gray><yellow>猫ちゃん</yellow>"
+      - "<yellow>⭐ Vebaステッカー</yellow> <gray>(クリックで送信)</gray>"
+  crying_cat_3:
+    name: "<gradient:#FF9966:#FF5E62>涙目猫</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>涙目猫</b></gradient>"
+      - "<gray>コード: </gray><aqua>:crying_cat_3:</aqua> <dark_gray>|</dark_gray> <gray>カテゴリー: </gray><yellow>猫ちゃん</yellow>"
+      - "<yellow>⭐ Vebaステッカー</yellow> <gray>(クリックで送信)</gray>"
+  love_cat_1:
+    name: "<gradient:#FF9966:#FF5E62>恋するハート猫</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>恋するハート猫</b></gradient>"
+      - "<gray>コード: </gray><aqua>:love_cat_1:</aqua> <dark_gray>|</dark_gray> <gray>カテゴリー: </gray><yellow>猫ちゃん</yellow>"
+      - "<yellow>⭐ Vebaステッカー</yellow> <gray>(クリックで送信)</gray>"
+  love_cat_2:
+    name: "<gradient:#FF9966:#FF5E62>恋に落ちた猫</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>恋に落ちた猫</b></gradient>"
+      - "<gray>コード: </gray><aqua>:love_cat_2:</aqua> <dark_gray>|</dark_gray> <gray>カテゴリー: </gray><yellow>猫ちゃん</yellow>"
+      - "<yellow>⭐ Vebaステッカー</yellow> <gray>(クリックで送信)</gray>"
+  love_cat_3:
+    name: "<gradient:#FF9966:#FF5E62>甘えん坊猫</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>甘えん坊猫</b></gradient>"
+      - "<gray>コード: </gray><aqua>:love_cat_3:</aqua> <dark_gray>|</dark_gray> <gray>カテゴリー: </gray><yellow>猫ちゃん</yellow>"
+      - "<yellow>⭐ Vebaステッカー</yellow> <gray>(クリックで送信)</gray>"
+  love_cat_4:
+    name: "<gradient:#FF9966:#FF5E62>投げキッス猫</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>投げキッス猫</b></gradient>"
+      - "<gray>コード: </gray><aqua>:love_cat_4:</aqua> <dark_gray>|</dark_gray> <gray>カテゴリー: </gray><yellow>猫ちゃん</yellow>"
+      - "<yellow>⭐ Vebaステッカー</yellow> <gray>(クリックで送信)</gray>"
+  love_cat_5:
+    name: "<gradient:#FF9966:#FF5E62>ロマンチック猫</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>ロマンチック猫</b></gradient>"
+      - "<gray>コード: </gray><aqua>:love_cat_5:</aqua> <dark_gray>|</dark_gray> <gray>カテゴリー: </gray><yellow>猫ちゃん</yellow>"
+      - "<yellow>⭐ Vebaステッカー</yellow> <gray>(クリックで送信)</gray>"
+  sad_cat_1:
+    name: "<gradient:#FF9966:#FF5E62>絶望猫</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>絶望猫</b></gradient>"
+      - "<gray>コード: </gray><aqua>:sad_cat_1:</aqua> <dark_gray>|</dark_gray> <gray>カテゴリー: </gray><yellow>猫ちゃん</yellow>"
+      - "<yellow>⭐ Vebaステッカー</yellow> <gray>(クリックで送信)</gray>"
+  sad_cat_2:
+    name: "<gradient:#FF9966:#FF5E62>気落ち猫</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>気落ち猫</b></gradient>"
+      - "<gray>コード: </gray><aqua>:sad_cat_2:</aqua> <dark_gray>|</dark_gray> <gray>カテゴリー: </gray><yellow>猫ちゃん</yellow>"
+      - "<yellow>⭐ Vebaステッカー</yellow> <gray>(クリックで送信)</gray>"
+  sad_cat_3:
+    name: "<gradient:#FF9966:#FF5E62>ひとりぼっち猫</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>ひとりぼっち猫</b></gradient>"
+      - "<gray>コード: </gray><aqua>:sad_cat_3:</aqua> <dark_gray>|</dark_gray> <gray>カテゴリー: </gray><yellow>猫ちゃん</yellow>"
+      - "<yellow>⭐ Vebaステッカー</yellow> <gray>(クリックで送信)</gray>"
+  sad_cat_4:
+    name: "<gradient:#FF9966:#FF5E62>哀愁猫</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>哀愁猫</b></gradient>"
+      - "<gray>コード: </gray><aqua>:sad_cat_4:</aqua> <dark_gray>|</dark_gray> <gray>カテゴリー: </gray><yellow>猫ちゃん</yellow>"
+      - "<yellow>⭐ Vebaステッカー</yellow> <gray>(クリックで送信)</gray>"
+  sad_cat_5:
+    name: "<gradient:#FF9966:#FF5E62>物思い猫</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>物思い猫</b></gradient>"
+      - "<gray>コード: </gray><aqua>:sad_cat_5:</aqua> <dark_gray>|</dark_gray> <gray>カテゴリー: </gray><yellow>猫ちゃん</yellow>"
+      - "<yellow>⭐ Vebaステッカー</yellow> <gray>(クリックで送信)</gray>"
+  sad_cat_6:
+    name: "<gradient:#FF9966:#FF5E62>うるみ目猫</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>うるみ目猫</b></gradient>"
+      - "<gray>コード: </gray><aqua>:sad_cat_6:</aqua> <dark_gray>|</dark_gray> <gray>カテゴリー: </gray><yellow>猫ちゃん</yellow>"
+      - "<yellow>⭐ Vebaステッカー</yellow> <gray>(クリックで送信)</gray>"
+  surprised_cat_1:
+    name: "<gradient:#FF9966:#FF5E62>ショック猫</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>ショック猫</b></gradient>"
+      - "<gray>コード: </gray><aqua>:surprised_cat_1:</aqua> <dark_gray>|</dark_gray> <gray>カテゴリー: </gray><yellow>猫ちゃん</yellow>"
+      - "<yellow>⭐ Vebaステッカー</yellow> <gray>(クリックで送信)</gray>"
+  surprised_cat_2:
+    name: "<gradient:#FF9966:#FF5E62>目を丸くした猫</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>目を丸くした猫</b></gradient>"
+      - "<gray>コード: </gray><aqua>:surprised_cat_2:</aqua> <dark_gray>|</dark_gray> <gray>カテゴリー: </gray><yellow>猫ちゃん</yellow>"
+      - "<yellow>⭐ Vebaステッカー</yellow> <gray>(クリックで送信)</gray>"
+  surprised_cat_3:
+    name: "<gradient:#FF9966:#FF5E62>あ然猫</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>あ然猫</b></gradient>"
+      - "<gray>コード: </gray><aqua>:surprised_cat_3:</aqua> <dark_gray>|</dark_gray> <gray>カテゴリー: </gray><yellow>猫ちゃん</yellow>"
+      - "<yellow>⭐ Vebaステッカー</yellow> <gray>(クリックで送信)</gray>"
+  surprised_cat_4:
+    name: "<gradient:#FF9966:#FF5E62>びっくり仰天猫</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>びっくり仰天猫</b></gradient>"
+      - "<gray>コード: </gray><aqua>:surprised_cat_4:</aqua> <dark_gray>|</dark_gray> <gray>カテゴリー: </gray><yellow>猫ちゃん</yellow>"
+      - "<yellow>⭐ Vebaステッカー</yellow> <gray>(クリックで送信)</gray>"
+  blushing_cat_1:
+    name: "<gradient:#FF9966:#FF5E62>照れ照れ子猫</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>照れ照れ子猫</b></gradient>"
+      - "<gray>コード: </gray><aqua>:blushing_cat_1:</aqua> <dark_gray>|</dark_gray> <gray>カテゴリー: </gray><yellow>猫ちゃん</yellow>"
+      - "<yellow>⭐ Vebaステッカー</yellow> <gray>(クリックで送信)</gray>"
+  blushing_cat_2:
+    name: "<gradient:#FF9966:#FF5E62>内気な猫</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>内気な猫</b></gradient>"
+      - "<gray>コード: </gray><aqua>:blushing_cat_2:</aqua> <dark_gray>|</dark_gray> <gray>カテゴリー: </gray><yellow>猫ちゃん</yellow>"
+      - "<yellow>⭐ Vebaステッカー</yellow> <gray>(クリックで送信)</gray>"
+  bouquet_cat:
+    name: "<gradient:#FF9966:#FF5E62>花束猫</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>花束猫</b></gradient>"
+      - "<gray>コード: </gray><aqua>:bouquet_cat:</aqua> <dark_gray>|</dark_gray> <gray>カテゴリー: </gray><yellow>猫ちゃん</yellow>"
+      - "<yellow>⭐ Vebaステッカー</yellow> <gray>(クリックで送信)</gray>"
+  peeking_cat:
+    name: "<gradient:#FF9966:#FF5E62>チラ見猫</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>チラ見猫</b></gradient>"
+      - "<gray>コード: </gray><aqua>:peeking_cat:</aqua> <dark_gray>|</dark_gray> <gray>カテゴリー: </gray><yellow>猫ちゃん</yellow>"
+      - "<yellow>⭐ Vebaステッカー</yellow> <gray>(クリックで送信)</gray>"
+  diplomat_cat:
+    name: "<gradient:#FF9966:#FF5E62>紳士な外交官猫</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>紳士な外交官猫</b></gradient>"
+      - "<gray>コード: </gray><aqua>:diplomat_cat:</aqua> <dark_gray>|</dark_gray> <gray>カテゴリー: </gray><yellow>猫ちゃん</yellow>"
+      - "<yellow>⭐ Vebaステッカー</yellow> <gray>(クリックで送信)</gray>"
+  thinking_cat:
+    name: "<gradient:#FF9966:#FF5E62>哲学猫</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>哲学猫</b></gradient>"
+      - "<gray>コード: </gray><aqua>:thinking_cat:</aqua> <dark_gray>|</dark_gray> <gray>カテゴリー: </gray><yellow>猫ちゃん</yellow>"
+      - "<yellow>⭐ Vebaステッカー</yellow> <gray>(クリックで送信)</gray>"
+  red_cat:
+    name: "<gradient:#FF9966:#FF5E62>燃える赤猫</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>燃える赤猫</b></gradient>"
+      - "<gray>コード: </gray><aqua>:red_cat:</aqua> <dark_gray>|</dark_gray> <gray>カテゴリー: </gray><yellow>猫ちゃん</yellow>"
+      - "<yellow>⭐ Vebaステッカー</yellow> <gray>(クリックで送信)</gray>"
+  glance_cat:
+    name: "<gradient:#FF9966:#FF5E62>チラ見え目線猫</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>チラ見え目線猫</b></gradient>"
+      - "<gray>コード: </gray><aqua>:glance_cat:</aqua> <dark_gray>|</dark_gray> <gray>カテゴリー: </gray><yellow>猫ちゃん</yellow>"
+      - "<yellow>⭐ Vebaステッカー</yellow> <gray>(クリックで送信)</gray>"
+  waking_cat:
+    name: "<gradient:#FF9966:#FF5E62>寝起き不機嫌猫</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>寝起き不機嫌猫</b></gradient>"
+      - "<gray>コード: </gray><aqua>:waking_cat:</aqua> <dark_gray>|</dark_gray> <gray>カテゴリー: </gray><yellow>猫ちゃん</yellow>"
+      - "<yellow>⭐ Vebaステッカー</yellow> <gray>(クリックで送信)</gray>"
+  xs_cat:
+    name: "<gradient:#FF9966:#FF5E62>ポケット子猫</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>ポケット子猫</b></gradient>"
+      - "<gray>コード: </gray><aqua>:xs_cat:</aqua> <dark_gray>|</dark_gray> <gray>カテゴリー: </gray><yellow>猫ちゃん</yellow>"
+      - "<yellow>⭐ Vebaステッカー</yellow> <gray>(クリックで送信)</gray>"
+  screaming_cat:
+    name: "<gradient:#FF9966:#FF5E62>叫ぶパニック猫</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>叫ぶパニック猫</b></gradient>"
+      - "<gray>コード: </gray><aqua>:screaming_cat:</aqua> <dark_gray>|</dark_gray> <gray>カテゴリー: </gray><yellow>猫ちゃん</yellow>"
+      - "<yellow>⭐ Vebaステッカー</yellow> <gray>(クリックで送信)</gray>"
+  staring_dog:
+    name: "<gradient:#4E65FF:#92EFFD>じっと見つめる犬</gradient>"
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>じっと見つめる犬</b></gradient>"
+      - "<gray>コード: </gray><aqua>:staring_dog:</aqua> <dark_gray>|</dark_gray> <gray>カテゴリー: </gray><yellow>わんちゃん</yellow>"
+      - "<yellow>⭐ Vebaステッカー</yellow> <gray>(クリックで送信)</gray>"
+  biting_dog:
+    name: "<gradient:#4E65FF:#92EFFD>噛みつき子犬</gradient>"
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>噛みつき子犬</b></gradient>"
+      - "<gray>コード: </gray><aqua>:biting_dog:</aqua> <dark_gray>|</dark_gray> <gray>カテゴリー: </gray><yellow>わんちゃん</yellow>"
+      - "<yellow>⭐ Vebaステッカー</yellow> <gray>(クリックで送信)</gray>"
+  calling_dog:
+    name: "<gradient:#4E65FF:#92EFFD>電話中わんこ</gradient>"
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>電話中わんこ</b></gradient>"
+      - "<gray>コード: </gray><aqua>:calling_dog:</aqua> <dark_gray>|</dark_gray> <gray>カテゴリー: </gray><yellow>わんちゃん</yellow>"
+      - "<yellow>⭐ Vebaステッカー</yellow> <gray>(クリックで送信)</gray>"
+  halay_dog:
+    name: "<gradient:#4E65FF:#92EFFD>パリピダンス犬</gradient>"
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>パリピダンス犬</b></gradient>"
+      - "<gray>コード: </gray><aqua>:halay_dog:</aqua> <dark_gray>|</dark_gray> <gray>カテゴリー: </gray><yellow>わんちゃん</yellow>"
+      - "<yellow>⭐ Vebaステッカー</yellow> <gray>(クリックで送信)</gray>"
+  scared_dog:
+    name: "<gradient:#4E65FF:#92EFFD>怯える子犬</gradient>"
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>怯える子犬</b></gradient>"
+      - "<gray>コード: </gray><aqua>:scared_dog:</aqua> <dark_gray>|</dark_gray> <gray>カテゴリー: </gray><yellow>わんちゃん</yellow>"
+      - "<yellow>⭐ Vebaステッカー</yellow> <gray>(クリックで送信)</gray>"
+  maddening_dog:
+    name: "<gradient:#4E65FF:#92EFFD>ドヤ顔煽り犬</gradient>"
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>ドヤ顔煽り犬</b></gradient>"
+      - "<gray>コード: </gray><aqua>:maddening_dog:</aqua> <dark_gray>|</dark_gray> <gray>カテゴリー: </gray><yellow>わんちゃん</yellow>"
+      - "<yellow>⭐ Vebaステッカー</yellow> <gray>(クリックで送信)</gray>"
+  angry_dog_1:
+    name: "<gradient:#4E65FF:#92EFFD>唸る犬</gradient>"
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>唸る犬</b></gradient>"
+      - "<gray>コード: </gray><aqua>:angry_dog_1:</aqua> <dark_gray>|</dark_gray> <gray>カテゴリー: </gray><yellow>わんちゃん</yellow>"
+      - "<yellow>⭐ Vebaステッカー</yellow> <gray>(クリックで送信)</gray>"
+  angry_dog_2:
+    name: "<gradient:#4E65FF:#92EFFD>牙をむく犬</gradient>"
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>牙をむく犬</b></gradient>"
+      - "<gray>コード: </gray><aqua>:angry_dog_2:</aqua> <dark_gray>|</dark_gray> <gray>カテゴリー: </gray><yellow>わんちゃん</yellow>"
+      - "<yellow>⭐ Vebaステッカー</yellow> <gray>(クリックで送信)</gray>"
+  blushing_dog:
+    name: "<gradient:#4E65FF:#92EFFD>照れる子犬</gradient>"
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>照れる子犬</b></gradient>"
+      - "<gray>コード: </gray><aqua>:blushing_dog:</aqua> <dark_gray>|</dark_gray> <gray>カテゴリー: </gray><yellow>わんちゃん</yellow>"
+      - "<yellow>⭐ Vebaステッカー</yellow> <gray>(クリックで送信)</gray>"
+  sad_dog_1:
+    name: "<gradient:#4E65FF:#92EFFD>悲しげな目線の子犬</gradient>"
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>悲しげな目線の子犬</b></gradient>"
+      - "<gray>コード: </gray><aqua>:sad_dog_1:</aqua> <dark_gray>|</dark_gray> <gray>カテゴリー: </gray><yellow>わんちゃん</yellow>"
+      - "<yellow>⭐ Vebaステッカー</yellow> <gray>(クリックで送信)</gray>"
+  sad_dog_2:
+    name: "<gradient:#4E65FF:#92EFFD>失意の犬</gradient>"
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>失意の犬</b></gradient>"
+      - "<gray>コード: </gray><aqua>:sad_dog_2:</aqua> <dark_gray>|</dark_gray> <gray>カテゴリー: </gray><yellow>わんちゃん</yellow>"
+      - "<yellow>⭐ Vebaステッカー</yellow> <gray>(クリックで送信)</gray>"
+  surprised_dog_1:
+    name: "<gradient:#4E65FF:#92EFFD>首をかしげる犬</gradient>"
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>首をかしげる犬</b></gradient>"
+      - "<gray>コード: </gray><aqua>:surprised_dog_1:</aqua> <dark_gray>|</dark_gray> <gray>カテゴリー: </gray><yellow>わんちゃん</yellow>"
+      - "<yellow>⭐ Vebaステッカー</yellow> <gray>(クリックで送信)</gray>"
+  surprised_dog_2:
+    name: "<gradient:#4E65FF:#92EFFD>固まるショック犬</gradient>"
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>固まるショック犬</b></gradient>"
+      - "<gray>コード: </gray><aqua>:surprised_dog_2:</aqua> <dark_gray>|</dark_gray> <gray>カテゴリー: </gray><yellow>わんちゃん</yellow>"
+      - "<yellow>⭐ Vebaステッカー</yellow> <gray>(クリックで送信)</gray>"
+  surprised_dog_3:
+    name: "<gradient:#4E65FF:#92EFFD>目を見開いた子犬</gradient>"
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>目を見開いた子犬</b></gradient>"
+      - "<gray>コード: </gray><aqua>:surprised_dog_3:</aqua> <dark_gray>|</dark_gray> <gray>カテゴリー: </gray><yellow>わんちゃん</yellow>"
+      - "<yellow>⭐ Vebaステッカー</yellow> <gray>(クリックで送信)</gray>"
+  surprised_dog_4:
+    name: "<gradient:#4E65FF:#92EFFD>ギョッとする犬</gradient>"
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>ギョッとする犬</b></gradient>"
+      - "<gray>コード: </gray><aqua>:surprised_dog_4:</aqua> <dark_gray>|</dark_gray> <gray>カテゴリー: </gray><yellow>わんちゃん</yellow>"
+      - "<yellow>⭐ Vebaステッカー</yellow> <gray>(クリックで送信)</gray>"
+  surprised_dog_5:
+    name: "<gradient:#4E65FF:#92EFFD>驚愕の犬</gradient>"
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>驚愕の犬</b></gradient>"
+      - "<gray>コード: </gray><aqua>:surprised_dog_5:</aqua> <dark_gray>|</dark_gray> <gray>カテゴリー: </gray><yellow>わんちゃん</yellow>"
+      - "<yellow>⭐ Vebaステッカー</yellow> <gray>(クリックで送信)</gray>"
+  surprised_dog_6:
+    name: "<gradient:#4E65FF:#92EFFD>呆然わんこ</gradient>"
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>呆然わんこ</b></gradient>"
+      - "<gray>コード: </gray><aqua>:surprised_dog_6:</aqua> <dark_gray>|</dark_gray> <gray>カテゴリー: </gray><yellow>わんちゃん</yellow>"
+      - "<yellow>⭐ Vebaステッカー</yellow> <gray>(クリックで送信)</gray>"
+  enik:
+    name: "<gradient:#FF758C:#FF7EB3>愛らしいエニク</gradient>"
+    hover-text:
+      - "<gradient:#FF758C:#FF7EB3><b>愛らしいエニク</b></gradient>"
+      - "<gray>コード: </gray><aqua>:enik:</aqua> <dark_gray>|</dark_gray> <gray>カテゴリー: </gray><yellow>エニク＆エニケ</yellow>"
+      - "<yellow>⭐ Vebaステッカー</yellow> <gray>(クリックで送信)</gray>"
+  enike:
+    name: "<gradient:#FF758C:#FF7EB3>優しいエニケ</gradient>"
+    hover-text:
+      - "<gradient:#FF758C:#FF7EB3><b>優しいエニケ</b></gradient>"
+      - "<gray>コード: </gray><aqua>:enike:</aqua> <dark_gray>|</dark_gray> <gray>カテゴリー: </gray><yellow>エニク＆エニケ</yellow>"
+      - "<yellow>⭐ Vebaステッカー</yellow> <gray>(クリックで送信)</gray>"
+  enik_ve_enike:
+    name: "<gradient:#FF758C:#FF7EB3>エニク＆エニケ 真実の愛</gradient>"
+    hover-text:
+      - "<gradient:#FF758C:#FF7EB3><b>エニク＆エニケ 真実の愛</b></gradient>"
+      - "<gray>コード: </gray><aqua>:enik_ve_enike:</aqua> <dark_gray>|</dark_gray> <gray>カテゴリー: </gray><yellow>エニク＆エニケ</yellow>"
+      - "<yellow>⭐ Vebaステッカー</yellow> <gray>(クリックで送信)</gray>"
+  enik_ve_enike_nisan:
+    name: "<gradient:#FF758C:#FF7EB3>エニク＆エニケ 婚約記念</gradient>"
+    hover-text:
+      - "<gradient:#FF758C:#FF7EB3><b>エニク＆エニケ 婚約記念</b></gradient>"
+      - "<gray>コード: </gray><aqua>:enik_ve_enike_nisan:</aqua> <dark_gray>|</dark_gray> <gray>カテゴリー: </gray><yellow>エニク＆エニケ</yellow>"
+      - "<yellow>⭐ Vebaステッカー</yellow> <gray>(クリックで送信)</gray>"
+  enik_ve_enike_cocuk:
+    name: "<gradient:#FF758C:#FF7EB3>エニク＆エニケ 赤ちゃんの誕生</gradient>"
+    hover-text:
+      - "<gradient:#FF758C:#FF7EB3><b>エニク＆エニケ 赤ちゃんの誕生</b></gradient>"
+      - "<gray>コード: </gray><aqua>:enik_ve_enike_cocuk:</aqua> <dark_gray>|</dark_gray> <gray>カテゴリー: </gray><yellow>エニク＆エニケ</yellow>"
+      - "<yellow>⭐ Vebaステッカー</yellow> <gray>(クリックで送信)</gray>"
+  enik_ve_enike_cocuklar:
+    name: "<gradient:#FF758C:#FF7EB3>エニク＆エニケ 幸せ家族</gradient>"
+    hover-text:
+      - "<gradient:#FF758C:#FF7EB3><b>エニク＆エニケ 幸せ家族</b></gradient>"
+      - "<gray>コード: </gray><aqua>:enik_ve_enike_cocuklar:</aqua> <dark_gray>|</dark_gray> <gray>カテゴリー: </gray><yellow>エニク＆エニケ</yellow>"
+      - "<yellow>⭐ Vebaステッカー</yellow> <gray>(クリックで送信)</gray>"
+  patrick:
+    name: "<gradient:#FAD961:#F76B1C>パトリック・スター</gradient>"
+    hover-text:
+      - "<gradient:#FAD961:#F76B1C><b>パトリック・スター</b></gradient>"
+      - "<gray>コード: </gray><aqua>:patrick:</aqua> <dark_gray>|</dark_gray> <gray>カテゴリー: </gray><yellow>スペシャル＆ミーム</yellow>"
+      - "<yellow>⭐ Vebaステッカー</yellow> <gray>(クリックで送信)</gray>"
+  flirty_bee:
+    name: "<gradient:#FAD961:#F76B1C>おちゃめなミツバチ</gradient>"
+    hover-text:
+      - "<gradient:#FAD961:#F76B1C><b>おちゃめなミツバチ</b></gradient>"
+      - "<gray>コード: </gray><aqua>:flirty_bee:</aqua> <dark_gray>|</dark_gray> <gray>カテゴリー: </gray><yellow>スペシャル＆ミーム</yellow>"
+      - "<yellow>⭐ Vebaステッカー</yellow> <gray>(クリックで送信)</gray>"
+  lashed_bee:
+    name: "<gradient:#FAD961:#F76B1C>まつげバッチリ蜂</gradient>"
+    hover-text:
+      - "<gradient:#FAD961:#F76B1C><b>まつげバッチリ蜂</b></gradient>"
+      - "<gray>コード: </gray><aqua>:lashed_bee:</aqua> <dark_gray>|</dark_gray> <gray>カテゴリー: </gray><yellow>スペシャル＆ミーム</yellow>"
+      - "<yellow>⭐ Vebaステッカー</yellow> <gray>(クリックで送信)</gray>"
+  aykut_fan:
+    name: "<gradient:#FAD961:#F76B1C>アイクト 扇風機愛</gradient>"
+    hover-text:
+      - "<gradient:#FAD961:#F76B1C><b>アイクト 扇風機愛</b></gradient>"
+      - "<gray>コード: </gray><aqua>:aykut_fan:</aqua> <dark_gray>|</dark_gray> <gray>カテゴリー: </gray><yellow>スペシャル＆ミーム</yellow>"
+      - "<yellow>⭐ Vebaステッカー</yellow> <gray>(クリックで送信)</gray>"
+  hamster_myshyla:
+    name: "<gradient:#FAD961:#F76B1C>ぽっちゃりハムスター Myshyla</gradient>"
+    hover-text:
+      - "<gradient:#FAD961:#F76B1C><b>ぽっちゃりハムスター Myshyla</b></gradient>"
+      - "<gray>コード: </gray><aqua>:hamster_myshyla:</aqua> <dark_gray>|</dark_gray> <gray>カテゴリー: </gray><yellow>スペシャル＆ミーム</yellow>"
+      - "<yellow>⭐ Vebaステッカー</yellow> <gray>(クリックで送信)</gray>"
+  theodore:
+    name: "<gradient:#FAD961:#F76B1C>賢者セオドア</gradient>"
+    hover-text:
+      - "<gradient:#FAD961:#F76B1C><b>賢者セオドア</b></gradient>"
+      - "<gray>コード: </gray><aqua>:theodore:</aqua> <dark_gray>|</dark_gray> <gray>カテゴリー: </gray><yellow>スペシャル＆ミーム</yellow>"
+      - "<yellow>⭐ Vebaステッカー</yellow> <gray>(クリックで送信)</gray>"
+  off_mood:
+    name: "<gradient:#FAD961:#F76B1C>やれやれ ため息</gradient>"
+    hover-text:
+      - "<gradient:#FAD961:#F76B1C><b>やれやれ ため息</b></gradient>"
+      - "<gray>コード: </gray><aqua>:off_mood:</aqua> <dark_gray>|</dark_gray> <gray>カテゴリー: </gray><yellow>スペシャル＆ミーム</yellow>"
+      - "<yellow>⭐ Vebaステッカー</yellow> <gray>(クリックで送信)</gray>"
+  angry_rage:
+    name: "<gradient:#FAD961:#F76B1C>激怒モード</gradient>"
+    hover-text:
+      - "<gradient:#FAD961:#F76B1C><b>激怒モード</b></gradient>"
+      - "<gray>コード: </gray><aqua>:angry_rage:</aqua> <dark_gray>|</dark_gray> <gray>カテゴリー: </gray><yellow>スペシャル＆ミーム</yellow>"
+      - "<yellow>⭐ Vebaステッカー</yellow> <gray>(クリックで送信)</gray>"
+  blushing_1:
+    name: "<gradient:#FAD961:#F76B1C>照れ照れ赤面</gradient>"
+    hover-text:
+      - "<gradient:#FAD961:#F76B1C><b>照れ照れ赤面</b></gradient>"
+      - "<gray>コード: </gray><aqua>:blushing_1:</aqua> <dark_gray>|</dark_gray> <gray>カテゴリー: </gray><yellow>スペシャル＆ミーム</yellow>"
+      - "<yellow>⭐ Vebaステッカー</yellow> <gray>(クリックで送信)</gray>"
+  blushing_2:
+    name: "<gradient:#FAD961:#F76B1C>かわいい照れ顔</gradient>"
+    hover-text:
+      - "<gradient:#FAD961:#F76B1C><b>かわいい照れ顔</b></gradient>"
+      - "<gray>コード: </gray><aqua>:blushing_2:</aqua> <dark_gray>|</dark_gray> <gray>カテゴリー: </gray><yellow>スペシャル＆ミーム</yellow>"
+      - "<yellow>⭐ Vebaステッカー</yellow> <gray>(クリックで送信)</gray>"
+  inci_osurdu:
+    name: "<gradient:#FAD961:#F76B1C>Inci クラシックミーム</gradient>"
+    hover-text:
+      - "<gradient:#FAD961:#F76B1C><b>Inci クラシックミーム</b></gradient>"
+      - "<gray>コード: </gray><aqua>:inci_osurdu:</aqua> <dark_gray>|</dark_gray> <gray>カテゴリー: </gray><yellow>スペシャル＆ミーム</yellow>"
+      - "<yellow>⭐ Vebaステッカー</yellow> <gray>(クリックで送信)</gray>"
+
+# Emoji Picker GUI Components
+emoji-gui:
+  title: "<gradient:#FFE000:#799F0C><b>✦ 絵文字カタログ ✦</b></gradient>"
+  tab-all: "<gold><b>✦ すべての絵文字</b></gold>"
+  cat-lore:
+    - "<dark_gray>カテゴリ: <white>{category}</white></dark_gray>"
+    - "<yellow>クリックしてこのカテゴリで絞り込みます。</yellow>"
+  switch-stickers: "<gradient:#FF5555:#FFAA00><b>ステッカーへ切り替え ➔</b></gradient>"
+  switch-lore:
+    - "<gray>フルサイズのHDステッカーを</gray>"
+    - "<gray>ギャラリーモードで確認します。</gray>"
+    - "<yellow>クリックして切り替え！</yellow>"
+  available: "<green>✔ 利用可能</green>"
+  locked: "<red>✖ ロック中（権限が必要です）</red>"
+  click-suggest: "<yellow>左クリック: <gray>チャット欄に入力</gray></yellow>"
+  click-send: "<green>▶ 左クリック: チャットに送信</green>"
+  shift-send: "<aqua>▶ Shift + 左クリック: 送信（メニューを保持）</aqua>"
+  right-suggest: "<yellow>▶ 右クリック: チャットに追加</yellow>"
+  suggest-hint: "<gray>(クリックしてチャットに追加): </gray>"
+  suggest-button: "<yellow><click:suggest_command:'{code} '>[✏ 追加]</click></yellow>"
+  previous-page: "<yellow>« 前のページ</yellow>"
+  next-page: "<yellow>次のページ »</yellow>"
+  page-info: "<gold>ページ {current} / {total}</gold>"
+  total-emojis: "<gray>合計 {count} 個の絵文字</gray>"
+  close: "<red>メニューを閉じる</red>"
+
+# Emoji Command Messages
+emoji-cmd:
+  only-players: "<red>このコマンドはプレイヤーのみ実行できます！</red>"
+  search-usage: "<red>使用方法: </red><yellow>/emoji search <キーワード></yellow>"
+  send-usage: "<red>使用方法: </red><yellow>/emoji send <コード/ID></yellow>"
+  search-no-match: "<red>一致する絵文字が見つかりません: </red><yellow>{query}</yellow>"
+  search-header: "<gradient:#FFE000:#799F0C><b>✦ 一致した絵文字 ({count}) ✦</b></gradient>"
+  search-click-hint: "<yellow>クリックしてチャットにコードを補完</yellow>"
+  list-header: "<gradient:#FFE000:#799F0C><b>✦ 利用可能な全 {count} 個の絵文字 ✦</b></gradient>"
+  help-header: "<gradient:#FFE000:#799F0C><b>✦ VebaStickers ＆ 絵文字 ✦</b></gradient>"
+  help-gui: "<yellow>/emoji</yellow> <gray>- インタラクティブな絵文字ピッカーを開く</gray>"
+  help-send: "<yellow>/emoji send <コード/ID></yellow> <gray>- チャットに直接絵文字を送信</gray>"
+  help-search: "<yellow>/emoji search <検索語></yellow> <gray>- コードまたは名前で絵文字を検索</gray>"
+  help-list: "<yellow>/emoji list</yellow> <gray>- 全絵文字のクリック可能なリストを表示</gray>"
+  help-cat: "<yellow>/emoji <カテゴリ></yellow> <gray>- 指定カテゴリのメニューを開く</gray>"

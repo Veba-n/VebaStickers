@@ -1,0 +1,1074 @@
+# ================================================================
+#                   VebaStickers & Emojis
+#       Universal Out-of-the-Box Emoji Library (70+ Emojis)
+# ================================================================
+
+categories:
+  smileys:
+    name: "<gradient:#FFE000:#799F0C><b>Smileys & Faces</b></gradient>"
+    icon: PLAYER_HEAD
+    description: "<gray>Classic emotions and facial expressions</gray>"
+    permission: "vebastickers.use"
+
+  essentials:
+    name: "<gradient:#FF416C:#FF4B2B><b>Essentials & Reactions</b></gradient>"
+    icon: NETHER_STAR
+    description: "<gray>Fire, hearts, skulls & popular reaction icons</gray>"
+    permission: "vebastickers.use"
+
+  minecraft:
+    name: "<gradient:#56CCF2:#2F80ED><b>Minecraft & RPG</b></gradient>"
+    icon: DIAMOND
+    description: "<gray>Diamonds, swords, shields & game badges</gray>"
+    permission: "vebastickers.use"
+
+  memes:
+    name: "<gradient:#11998E:#38EF7D><b>Memes & Gaming</b></gradient>"
+    icon: SLIME_BALL
+    description: "<gray>Pepe, GigaChad, CatVibe & viral gaming icons</gray>"
+    permission: "vebastickers.use"
+
+  ranks:
+    name: "<gradient:#F7971E:#FFD200><b>Ranks & Badges</b></gradient>"
+    icon: GOLD_INGOT
+    description: "<gray>VIP, Admin, Crown & showcase player flairs</gray>"
+    permission: "vebastickers.use"
+
+  symbols:
+    name: "<gradient:#A18CD1:#FBC2EB><b>Symbols & Arrows</b></gradient>"
+    icon: COMPASS
+    description: "<gray>Arrows, stars, music & decorative glyphs</gray>"
+    permission: "vebastickers.use"
+
+emojis:
+  # ═════════════════════════════════════════════════════════════
+  # 1. SMILEYS & EMOTIONS
+  # ═════════════════════════════════════════════════════════════
+  "smile":
+    name: "<yellow>Smile</yellow>"
+    code: ":smile:"
+    unicode: "\uE201"
+    fallback-char: "😊"
+    category: "smileys"
+    permission: "vebastickers.use"
+    font-height: 9
+    font-ascent: 7
+
+  "grin":
+    name: "<yellow>Grin</yellow>"
+    code: ":grin:"
+    unicode: "\uE202"
+    fallback-char: "😁"
+    category: "smileys"
+    permission: "vebastickers.use"
+    font-height: 9
+    font-ascent: 7
+
+  "laugh":
+    name: "<yellow>Laugh</yellow>"
+    code: ":laugh:"
+    unicode: "\uE203"
+    fallback-char: "😂"
+    category: "smileys"
+    permission: "vebastickers.use"
+    font-height: 9
+    font-ascent: 7
+
+  "joy":
+    name: "<yellow>Tears of Joy</yellow>"
+    code: ":joy:"
+    unicode: "\uE204"
+    fallback-char: "😂"
+    category: "smileys"
+    permission: "vebastickers.use"
+    font-height: 9
+    font-ascent: 7
+
+  "sob":
+    name: "<aqua>Loudly Crying</aqua>"
+    code: ":sob:"
+    unicode: "\uE205"
+    fallback-char: "😭"
+    category: "smileys"
+    permission: "vebastickers.use"
+    font-height: 9
+    font-ascent: 7
+
+  "thinking":
+    name: "<yellow>Thinking</yellow>"
+    code: ":thinking:"
+    unicode: "\uE206"
+    fallback-char: "🤔"
+    category: "smileys"
+    permission: "vebastickers.use"
+    font-height: 9
+    font-ascent: 7
+
+  "clown":
+    name: "<red>Clown</red>"
+    code: ":clown:"
+    unicode: "\uE207"
+    fallback-char: "🤡"
+    category: "smileys"
+    permission: "vebastickers.use"
+    font-height: 9
+    font-ascent: 7
+
+  "cool":
+    name: "<gold>Cool Shades</gold>"
+    code: ":cool:"
+    unicode: "\uE208"
+    fallback-char: "😎"
+    category: "smileys"
+    permission: "vebastickers.use"
+    font-height: 9
+    font-ascent: 7
+
+  "sunglasses":
+    name: "<gold>Sunglasses</gold>"
+    code: ":sunglasses:"
+    unicode: "\uE209"
+    fallback-char: "😎"
+    category: "smileys"
+    permission: "vebastickers.use"
+    font-height: 9
+    font-ascent: 7
+
+  "angry":
+    name: "<red>Angry Face</red>"
+    code: ":angry:"
+    unicode: "\uE20A"
+    fallback-char: "😡"
+    category: "smileys"
+    permission: "vebastickers.use"
+    font-height: 9
+    font-ascent: 7
+
+  "wink":
+    name: "<yellow>Wink</yellow>"
+    code: ":wink:"
+    unicode: "\uE20B"
+    fallback-char: "😉"
+    category: "smileys"
+    permission: "vebastickers.use"
+    font-height: 9
+    font-ascent: 7
+
+  "pleading":
+    name: "<yellow>Pleading Eyes</yellow>"
+    code: ":pleading:"
+    unicode: "\uE20C"
+    fallback-char: "🥺"
+    category: "smileys"
+    permission: "vebastickers.use"
+    font-height: 9
+    font-ascent: 7
+
+  "flushed":
+    name: "<gold>Flushed Face</gold>"
+    code: ":flushed:"
+    unicode: "\uE20D"
+    fallback-char: "😳"
+    category: "smileys"
+    permission: "vebastickers.use"
+    font-height: 9
+    font-ascent: 7
+
+  "sleepy":
+    name: "<blue>Sleepy Face</blue>"
+    code: ":sleepy:"
+    unicode: "\uE20E"
+    fallback-char: "😴"
+    category: "smileys"
+    permission: "vebastickers.use"
+    font-height: 9
+    font-ascent: 7
+
+  "screaming":
+    name: "<aqua>Screaming</aqua>"
+    code: ":screaming:"
+    unicode: "\uE20F"
+    fallback-char: "😱"
+    category: "smileys"
+    permission: "vebastickers.use"
+    font-height: 9
+    font-ascent: 7
+
+  "partying":
+    name: "<gradient:#FF416C:#8A2387>Partying Face</gradient>"
+    code: ":partying:"
+    unicode: "\uE210"
+    fallback-char: "🥳"
+    category: "smileys"
+    permission: "vebastickers.use"
+    font-height: 9
+    font-ascent: 7
+
+  # ═════════════════════════════════════════════════════════════
+  # 2. ESSENTIALS & REACTIONS
+  # ═════════════════════════════════════════════════════════════
+  "fire":
+    name: "<gold>Fire</gold>"
+    code: ":fire:"
+    unicode: "\uE211"
+    fallback-char: "🔥"
+    category: "essentials"
+    permission: "vebastickers.use"
+    font-height: 9
+    font-ascent: 7
+
+  "heart":
+    name: "<red>Red Heart</red>"
+    code: ":heart:"
+    unicode: "\uE212"
+    fallback-char: "❤"
+    category: "essentials"
+    permission: "vebastickers.use"
+    font-height: 9
+    font-ascent: 7
+
+  "broken_heart":
+    name: "<dark_red>Broken Heart</dark_red>"
+    code: ":broken_heart:"
+    unicode: "\uE213"
+    fallback-char: "💔"
+    category: "essentials"
+    permission: "vebastickers.use"
+    font-height: 9
+    font-ascent: 7
+
+  "sparkles":
+    name: "<yellow>Sparkles</yellow>"
+    code: ":sparkles:"
+    unicode: "\uE214"
+    fallback-char: "✨"
+    category: "essentials"
+    permission: "vebastickers.use"
+    font-height: 9
+    font-ascent: 7
+
+  "100":
+    name: "<red>Hundred Points</red>"
+    code: ":100:"
+    unicode: "\uE215"
+    fallback-char: "💯"
+    category: "essentials"
+    permission: "vebastickers.use"
+    font-height: 9
+    font-ascent: 7
+
+  "skull":
+    name: "<gray>Skull</gray>"
+    code: ":skull:"
+    unicode: "\uE216"
+    fallback-char: "💀"
+    category: "essentials"
+    permission: "vebastickers.use"
+    font-height: 9
+    font-ascent: 7
+
+  "check":
+    name: "<green>Check Mark</green>"
+    code: ":check:"
+    unicode: "\uE217"
+    fallback-char: "✔"
+    category: "essentials"
+    permission: "vebastickers.use"
+    font-height: 9
+    font-ascent: 7
+
+  "cross":
+    name: "<red>Cross Mark</red>"
+    code: ":cross:"
+    unicode: "\uE218"
+    fallback-char: "❌"
+    category: "essentials"
+    permission: "vebastickers.use"
+    font-height: 9
+    font-ascent: 7
+
+  "star":
+    name: "<yellow>Gold Star</yellow>"
+    code: ":star:"
+    unicode: "\uE219"
+    fallback-char: "⭐"
+    category: "essentials"
+    permission: "vebastickers.use"
+    font-height: 9
+    font-ascent: 7
+
+  "warning":
+    name: "<gold>Warning Sign</gold>"
+    code: ":warning:"
+    unicode: "\uE21A"
+    fallback-char: "⚠"
+    category: "essentials"
+    permission: "vebastickers.use"
+    font-height: 9
+    font-ascent: 7
+
+  "eyes":
+    name: "<white>Eyes</white>"
+    code: ":eyes:"
+    unicode: "\uE21B"
+    fallback-char: "👀"
+    category: "essentials"
+    permission: "vebastickers.use"
+    font-height: 9
+    font-ascent: 7
+
+  "thumbsup":
+    name: "<yellow>Thumbs Up</yellow>"
+    code: ":thumbsup:"
+    unicode: "\uE21C"
+    fallback-char: "👍"
+    category: "essentials"
+    permission: "vebastickers.use"
+    font-height: 9
+    font-ascent: 7
+
+  "thumbsdown":
+    name: "<yellow>Thumbs Down</yellow>"
+    code: ":thumbsdown:"
+    unicode: "\uE21D"
+    fallback-char: "👎"
+    category: "essentials"
+    permission: "vebastickers.use"
+    font-height: 9
+    font-ascent: 7
+
+  "clap":
+    name: "<yellow>Clapping Hands</yellow>"
+    code: ":clap:"
+    unicode: "\uE21E"
+    fallback-char: "👏"
+    category: "essentials"
+    permission: "vebastickers.use"
+    font-height: 9
+    font-ascent: 7
+
+  "pray":
+    name: "<gold>Folded Hands</gold>"
+    code: ":pray:"
+    unicode: "\uE21F"
+    fallback-char: "🙏"
+    category: "essentials"
+    permission: "vebastickers.use"
+    font-height: 9
+    font-ascent: 7
+
+  "rocket":
+    name: "<red>Rocket</red>"
+    code: ":rocket:"
+    unicode: "\uE220"
+    fallback-char: "🚀"
+    category: "essentials"
+    permission: "vebastickers.use"
+    font-height: 9
+    font-ascent: 7
+
+  # ═════════════════════════════════════════════════════════════
+  # 3. MINECRAFT & RPG
+  # ═════════════════════════════════════════════════════════════
+  "diamond":
+    name: "<aqua>Diamond Gem</aqua>"
+    code: ":diamond:"
+    unicode: "\uE221"
+    fallback-char: "💎"
+    category: "minecraft"
+    permission: "vebastickers.use"
+    font-height: 9
+    font-ascent: 7
+
+  "emerald":
+    name: "<green>Emerald Gem</green>"
+    code: ":emerald:"
+    unicode: "\uE222"
+    fallback-char: "❇"
+    category: "minecraft"
+    permission: "vebastickers.use"
+    font-height: 9
+    font-ascent: 7
+
+  "netherite":
+    name: "<dark_gray>Netherite Ingot</dark_gray>"
+    code: ":netherite:"
+    unicode: "\uE223"
+    fallback-char: "⬛"
+    category: "minecraft"
+    permission: "vebastickers.use"
+    font-height: 9
+    font-ascent: 7
+
+  "gold":
+    name: "<gold>Gold Ingot</gold>"
+    code: ":gold:"
+    unicode: "\uE224"
+    fallback-char: "🪙"
+    category: "minecraft"
+    permission: "vebastickers.use"
+    font-height: 9
+    font-ascent: 7
+
+  "sword":
+    name: "<white>Diamond Sword</white>"
+    code: ":sword:"
+    unicode: "\uE225"
+    fallback-char: "⚔"
+    category: "minecraft"
+    permission: "vebastickers.use"
+    font-height: 9
+    font-ascent: 7
+
+  "pickaxe":
+    name: "<aqua>Diamond Pickaxe</aqua>"
+    code: ":pickaxe:"
+    unicode: "\uE226"
+    fallback-char: "⛏"
+    category: "minecraft"
+    permission: "vebastickers.use"
+    font-height: 9
+    font-ascent: 7
+
+  "bow":
+    name: "<gold>Bow & Arrow</gold>"
+    code: ":bow:"
+    unicode: "\uE227"
+    fallback-char: "🏹"
+    category: "minecraft"
+    permission: "vebastickers.use"
+    font-height: 9
+    font-ascent: 7
+
+  "shield":
+    name: "<yellow>Combat Shield</yellow>"
+    code: ":shield:"
+    unicode: "\uE228"
+    fallback-char: "🛡"
+    category: "minecraft"
+    permission: "vebastickers.use"
+    font-height: 9
+    font-ascent: 7
+
+  "totem":
+    name: "<yellow>Totem of Undying</yellow>"
+    code: ":totem:"
+    unicode: "\uE229"
+    fallback-char: "🗿"
+    category: "minecraft"
+    permission: "vebastickers.use"
+    font-height: 9
+    font-ascent: 7
+
+  "golden_apple":
+    name: "<gold>Golden Apple</gold>"
+    code: ":golden_apple:"
+    unicode: "\uE22A"
+    fallback-char: "🍏"
+    category: "minecraft"
+    permission: "vebastickers.use"
+    font-height: 9
+    font-ascent: 7
+
+  "creeper":
+    name: "<green>Creeper Face</green>"
+    code: ":creeper:"
+    unicode: "\uE22B"
+    fallback-char: "🟩"
+    category: "minecraft"
+    permission: "vebastickers.use"
+    font-height: 9
+    font-ascent: 7
+
+  "heart_pixel":
+    name: "<red>Pixel Heart</red>"
+    code: ":heart_pixel:"
+    unicode: "\uE22C"
+    fallback-char: "💖"
+    category: "minecraft"
+    permission: "vebastickers.use"
+    font-height: 9
+    font-ascent: 7
+
+  "half_heart":
+    name: "<dark_red>Half Heart</dark_red>"
+    code: ":half_heart:"
+    unicode: "\uE22D"
+    fallback-char: "💔"
+    category: "minecraft"
+    permission: "vebastickers.use"
+    font-height: 9
+    font-ascent: 7
+
+  "xp_bottle":
+    name: "<green>Experience Bottle</green>"
+    code: ":xp_bottle:"
+    unicode: "\uE22E"
+    fallback-char: "🧪"
+    category: "minecraft"
+    permission: "vebastickers.use"
+    font-height: 9
+    font-ascent: 7
+
+  "ender_pearl":
+    name: "<dark_aqua>Ender Pearl</dark_aqua>"
+    code: ":ender_pearl:"
+    unicode: "\uE22F"
+    fallback-char: "🟣"
+    category: "minecraft"
+    permission: "vebastickers.use"
+    font-height: 9
+    font-ascent: 7
+
+  # ═════════════════════════════════════════════════════════════
+  # 4. MEMES & GAMING
+  # ═════════════════════════════════════════════════════════════
+  "pepe_kek":
+    name: "<green>Pepe Kek</green>"
+    code: ":pepe_kek:"
+    unicode: "\uE230"
+    fallback-char: "🐸"
+    category: "memes"
+    permission: "vebastickers.use"
+    font-height: 9
+    font-ascent: 7
+
+  "pepe_sad":
+    name: "<blue>Sad Pepe</blue>"
+    code: ":pepe_sad:"
+    unicode: "\uE231"
+    fallback-char: "🐸"
+    category: "memes"
+    permission: "vebastickers.use"
+    font-height: 9
+    font-ascent: 7
+
+  "pepe_clap":
+    name: "<green>Clapping Pepe</green>"
+    code: ":pepe_clap:"
+    unicode: "\uE232"
+    fallback-char: "🐸"
+    category: "memes"
+    permission: "vebastickers.use"
+    font-height: 9
+    font-ascent: 7
+
+  "gigachad":
+    name: "<gray>GigaChad</gray>"
+    code: ":gigachad:"
+    unicode: "\uE233"
+    fallback-char: "🗿"
+    category: "memes"
+    permission: "vebastickers.use"
+    font-height: 9
+    font-ascent: 7
+
+  "cat_vibe":
+    name: "<yellow>Cat Vibe</yellow>"
+    code: ":cat_vibe:"
+    unicode: "\uE234"
+    fallback-char: "🐱"
+    category: "memes"
+    permission: "vebastickers.use"
+    font-height: 9
+    font-ascent: 7
+
+  "doge":
+    name: "<gold>Doge Wow</gold>"
+    code: ":doge:"
+    unicode: "\uE235"
+    fallback-char: "🐕"
+    category: "memes"
+    permission: "vebastickers.use"
+    font-height: 9
+    font-ascent: 7
+
+  "popcat":
+    name: "<white>Pop Cat</white>"
+    code: ":popcat:"
+    unicode: "\uE236"
+    fallback-char: "🐱"
+    category: "memes"
+    permission: "vebastickers.use"
+    font-height: 9
+    font-ascent: 7
+
+  "rip":
+    name: "<dark_gray>R.I.P.</dark_gray>"
+    code: ":rip:"
+    unicode: "\uE237"
+    fallback-char: "⚰"
+    category: "memes"
+    permission: "vebastickers.use"
+    font-height: 9
+    font-ascent: 7
+
+  "gg":
+    name: "<gold>Good Game</gold>"
+    code: ":gg:"
+    unicode: "\uE238"
+    fallback-char: "🏆"
+    category: "memes"
+    permission: "vebastickers.use"
+    font-height: 9
+    font-ascent: 7
+
+  "f":
+    name: "<red>Press F</red>"
+    code: ":f:"
+    unicode: "\uE239"
+    fallback-char: "🫡"
+    category: "memes"
+    permission: "vebastickers.use"
+    font-height: 9
+    font-ascent: 7
+
+  "ez":
+    name: "<green>Easy Win</green>"
+    code: ":ez:"
+    unicode: "\uE23A"
+    fallback-char: "⚡"
+    category: "memes"
+    permission: "vebastickers.use"
+    font-height: 9
+    font-ascent: 7
+
+  "sus":
+    name: "<red>Suspicious</red>"
+    code: ":sus:"
+    unicode: "\uE23B"
+    fallback-char: "👁"
+    category: "memes"
+    permission: "vebastickers.use"
+    font-height: 9
+    font-ascent: 7
+
+  # ═════════════════════════════════════════════════════════════
+  # 5. RANKS & BADGES
+  # ═════════════════════════════════════════════════════════════
+  "crown":
+    name: "<gold>Royal Crown</gold>"
+    code: ":crown:"
+    unicode: "\uE240"
+    fallback-char: "👑"
+    category: "ranks"
+    permission: "vebastickers.use"
+    font-height: 9
+    font-ascent: 7
+
+  "vip":
+    name: "<green>VIP Badge</green>"
+    code: ":vip:"
+    unicode: "\uE241"
+    fallback-char: "🎖"
+    category: "ranks"
+    permission: "vebastickers.use"
+    font-height: 9
+    font-ascent: 7
+
+  "mod":
+    name: "<blue>Moderator Shield</blue>"
+    code: ":mod:"
+    unicode: "\uE242"
+    fallback-char: "🛡"
+    category: "ranks"
+    permission: "vebastickers.use"
+    font-height: 9
+    font-ascent: 7
+
+  "admin":
+    name: "<red>Administrator</red>"
+    code: ":admin:"
+    unicode: "\uE243"
+    fallback-char: "⚡"
+    category: "ranks"
+    permission: "vebastickers.use"
+    font-height: 9
+    font-ascent: 7
+
+  "coin":
+    name: "<gold>Gold Coin</gold>"
+    code: ":coin:"
+    unicode: "\uE244"
+    fallback-char: "🪙"
+    category: "ranks"
+    permission: "vebastickers.use"
+    font-height: 9
+    font-ascent: 7
+
+  "trophy":
+    name: "<yellow>Champion Trophy</yellow>"
+    code: ":trophy:"
+    unicode: "\uE245"
+    fallback-char: "🏆"
+    category: "ranks"
+    permission: "vebastickers.use"
+    font-height: 9
+    font-ascent: 7
+
+  "verified":
+    name: "<aqua>Verified Badge</aqua>"
+    code: ":verified:"
+    unicode: "\uE246"
+    fallback-char: "🔮"
+    category: "ranks"
+    permission: "vebastickers.use"
+    font-height: 9
+    font-ascent: 7
+
+  # ═════════════════════════════════════════════════════════════
+  # 6. SYMBOLS & ARROWS
+  # ═════════════════════════════════════════════════════════════
+  "arrow_right":
+    name: "<yellow>Right Arrow</yellow>"
+    code: ":arrow_right:"
+    unicode: "\uE266"
+    fallback-char: "➡"
+    category: "symbols"
+    permission: "vebastickers.use"
+    font-height: 9
+    font-ascent: 7
+
+  "arrow_left":
+    name: "<yellow>Left Arrow</yellow>"
+    code: ":arrow_left:"
+    unicode: "\uE267"
+    fallback-char: "⬅"
+    category: "symbols"
+    permission: "vebastickers.use"
+    font-height: 9
+    font-ascent: 7
+
+  "arrow_up":
+    name: "<yellow>Up Arrow</yellow>"
+    code: ":arrow_up:"
+    unicode: "\uE268"
+    fallback-char: "⬆"
+    category: "symbols"
+    permission: "vebastickers.use"
+    font-height: 9
+    font-ascent: 7
+
+  "lightning":
+    name: "<gold>Lightning Bolt</gold>"
+    code: ":lightning:"
+    unicode: "\uE269"
+    fallback-char: "⚡"
+    category: "symbols"
+    permission: "vebastickers.use"
+    font-height: 9
+    font-ascent: 7
+
+  "music":
+    name: "<light_purple>Musical Note</light_purple>"
+    code: ":music:"
+    unicode: "\uE26A"
+    fallback-char: "🎵"
+    category: "symbols"
+    permission: "vebastickers.use"
+    font-height: 9
+    font-ascent: 7
+
+  "bell":
+    name: "<yellow>Notification Bell</yellow>"
+    code: ":bell:"
+    unicode: "\uE26B"
+    fallback-char: "🔔"
+    category: "symbols"
+    permission: "vebastickers.use"
+    font-height: 9
+    font-ascent: 7
+
+  # ═════════════════════════════════════════════════════════════
+  # 7. EXPANDED GAMING, RPG & EXPRESSION PACK (100+ EMOJIS)
+  # ═════════════════════════════════════════════════════════════
+  "pog":
+    name: "<yellow>PogChamp</yellow>"
+    code: ":pog:"
+    unicode: "\uE249"
+    fallback-char: "😲"
+    category: "memes"
+    permission: "vebastickers.use"
+    font-height: 9
+    font-ascent: 7
+
+  "hype":
+    name: "<gold>Hype</gold>"
+    code: ":hype:"
+    unicode: "\uE24A"
+    fallback-char: "🚀"
+    category: "memes"
+    permission: "vebastickers.use"
+    font-height: 9
+    font-ascent: 7
+
+  "amogus":
+    name: "<red>Among Us</red>"
+    code: ":amogus:"
+    unicode: "\uE24B"
+    fallback-char: "ඞ"
+    category: "memes"
+    permission: "vebastickers.use"
+    font-height: 9
+    font-ascent: 7
+
+  "stonks":
+    name: "<green>Stonks</green>"
+    code: ":stonks:"
+    unicode: "\uE24C"
+    fallback-char: "📈"
+    category: "memes"
+    permission: "vebastickers.use"
+    font-height: 9
+    font-ascent: 7
+
+  "notstonks":
+    name: "<red>Not Stonks</red>"
+    code: ":notstonks:"
+    unicode: "\uE24D"
+    fallback-char: "📉"
+    category: "memes"
+    permission: "vebastickers.use"
+    font-height: 9
+    font-ascent: 7
+
+  "salute":
+    name: "<yellow>Salute o7</yellow>"
+    code: ":salute:"
+    unicode: "\uE24E"
+    fallback-char: "🫡"
+    category: "memes"
+    permission: "vebastickers.use"
+    font-height: 9
+    font-ascent: 7
+
+  "toxic":
+    name: "<green>Toxic</green>"
+    code: ":toxic:"
+    unicode: "\uE24F"
+    fallback-char: "☣"
+    category: "memes"
+    permission: "vebastickers.use"
+    font-height: 9
+    font-ascent: 7
+
+  "lmao":
+    name: "<yellow>LMAO</yellow>"
+    code: ":lmao:"
+    unicode: "\uE250"
+    fallback-char: "🤣"
+    category: "memes"
+    permission: "vebastickers.use"
+    font-height: 9
+    font-ascent: 7
+
+  "elytra":
+    name: "<aqua>Elytra Wings</aqua>"
+    code: ":elytra:"
+    unicode: "\uE251"
+    fallback-char: "🪽"
+    category: "minecraft"
+    permission: "vebastickers.use"
+    font-height: 9
+    font-ascent: 7
+
+  "mace":
+    name: "<gold>Heavy Mace</gold>"
+    code: ":mace:"
+    unicode: "\uE252"
+    fallback-char: "🔨"
+    category: "minecraft"
+    permission: "vebastickers.use"
+    font-height: 9
+    font-ascent: 7
+
+  "tnt":
+    name: "<red>TNT Explosive</red>"
+    code: ":tnt:"
+    unicode: "\uE253"
+    fallback-char: "🧨"
+    category: "minecraft"
+    permission: "vebastickers.use"
+    font-height: 9
+    font-ascent: 7
+
+  "dragon":
+    name: "<dark_purple>Ender Dragon</dark_purple>"
+    code: ":dragon:"
+    unicode: "\uE254"
+    fallback-char: "🐉"
+    category: "minecraft"
+    permission: "vebastickers.use"
+    font-height: 9
+    font-ascent: 7
+
+  "shulker":
+    name: "<light_purple>Shulker Box</light_purple>"
+    code: ":shulker:"
+    unicode: "\uE255"
+    fallback-char: "📦"
+    category: "minecraft"
+    permission: "vebastickers.use"
+    font-height: 9
+    font-ascent: 7
+
+  "bed":
+    name: "<red>Respawn Bed</red>"
+    code: ":bed:"
+    unicode: "\uE256"
+    fallback-char: "🛏"
+    category: "minecraft"
+    permission: "vebastickers.use"
+    font-height: 9
+    font-ascent: 7
+
+  "owner":
+    name: "<gradient:#FFD700:#FF8C00>Owner</gradient>"
+    code: ":owner:"
+    unicode: "\uE257"
+    fallback-char: "👑"
+    category: "ranks"
+    permission: "vebastickers.use"
+    font-height: 9
+    font-ascent: 7
+
+  "mvp":
+    name: "<gradient:#56CCF2:#2F80ED>MVP</gradient>"
+    code: ":mvp:"
+    unicode: "\uE258"
+    fallback-char: "⭐"
+    category: "ranks"
+    permission: "vebastickers.use"
+    font-height: 9
+    font-ascent: 7
+
+  "media":
+    name: "<red>Content Creator</red>"
+    code: ":media:"
+    unicode: "\uE259"
+    fallback-char: "▶"
+    category: "ranks"
+    permission: "vebastickers.use"
+    font-height: 9
+    font-ascent: 7
+
+  "gem":
+    name: "<aqua>Donator Gem</aqua>"
+    code: ":gem:"
+    unicode: "\uE25A"
+    fallback-char: "💎"
+    category: "ranks"
+    permission: "vebastickers.use"
+    font-height: 9
+    font-ascent: 7
+
+  "shield_badge":
+    name: "<blue>Staff Guardian</blue>"
+    code: ":shield_badge:"
+    unicode: "\uE25B"
+    fallback-char: "🛡"
+    category: "ranks"
+    permission: "vebastickers.use"
+    font-height: 9
+    font-ascent: 7
+
+  "coffee":
+    name: "<gold>Coffee Chill</gold>"
+    code: ":coffee:"
+    unicode: "\uE25C"
+    fallback-char: "☕"
+    category: "essentials"
+    permission: "vebastickers.use"
+    font-height: 9
+    font-ascent: 7
+
+  "tada":
+    name: "<light_purple>Celebration</light_purple>"
+    code: ":tada:"
+    unicode: "\uE25D"
+    fallback-char: "🎉"
+    category: "essentials"
+    permission: "vebastickers.use"
+    font-height: 9
+    font-ascent: 7
+
+  "money":
+    name: "<green>Money Bag</green>"
+    code: ":money:"
+    unicode: "\uE25E"
+    fallback-char: "💰"
+    category: "essentials"
+    permission: "vebastickers.use"
+    font-height: 9
+    font-ascent: 7
+
+  "target":
+    name: "<red>Bullseye</red>"
+    code: ":target:"
+    unicode: "\uE25F"
+    fallback-char: "🎯"
+    category: "essentials"
+    permission: "vebastickers.use"
+    font-height: 9
+    font-ascent: 7
+
+  "ping":
+    name: "<green>Signal Ping</green>"
+    code: ":ping:"
+    unicode: "\uE260"
+    fallback-char: "📶"
+    category: "essentials"
+    permission: "vebastickers.use"
+    font-height: 9
+    font-ascent: 7
+
+  "checkmark_double":
+    name: "<aqua>Double Check</aqua>"
+    code: ":checkmark_double:"
+    unicode: "\uE261"
+    fallback-char: "✔"
+    category: "symbols"
+    permission: "vebastickers.use"
+    font-height: 9
+    font-ascent: 7
+
+  "infinity":
+    name: "<blue>Infinity</blue>"
+    code: ":infinity:"
+    unicode: "\uE262"
+    fallback-char: "∞"
+    category: "symbols"
+    permission: "vebastickers.use"
+    font-height: 9
+    font-ascent: 7
+
+  "question":
+    name: "<gold>Question Mark</gold>"
+    code: ":question:"
+    unicode: "\uE263"
+    fallback-char: "❓"
+    category: "symbols"
+    permission: "vebastickers.use"
+    font-height: 9
+    font-ascent: 7
+
+  "exclamation":
+    name: "<red>Exclamation Mark</red>"
+    code: ":exclamation:"
+    unicode: "\uE264"
+    fallback-char: "❗"
+    category: "symbols"
+    permission: "vebastickers.use"
+    font-height: 9
+    font-ascent: 7
+
+  "loading":
+    name: "<gray>Loading Spinner</gray>"
+    code: ":loading:"
+    unicode: "\uE265"
+    fallback-char: "⏳"
+    category: "symbols"
+    permission: "vebastickers.use"
+    font-height: 9
+    font-ascent: 7
+

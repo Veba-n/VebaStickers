@@ -1,0 +1,1037 @@
+# ================================================================
+#               VebaStickers - Türkçe Dil Paketi (tr.yml)
+# ================================================================
+# MiniMessage etiketleri (<gradient>, <color>, <bold> vb.) ve yer tutucular desteklenir.
+
+prefix: "<gradient:#FF5555:#FFAA00><b>[✦ VebaStickers ✦]</b></gradient> "
+
+# Genel & Sohbet Mesajları
+no-permission: "<red>Bu komutu veya çıkartmayı kullanmak için yetkiniz bulunmuyor!</red>"
+sticker-no-permission: "<red><b>[!]</b> Bu çıkartmayı (<yellow>{sticker}</yellow>) kullanmak için <gold>{permission}</gold> yetkisine sahip olmalısınız!</red>"
+cooldown-active: "<red><b>[!]</b> Tekrar çıkartma kullanabilmek için lütfen <yellow>{time}</yellow> saniye bekleyiniz.</red>"
+max-limit-reached: "<red><b>[!]</b> Bir mesajda en fazla <yellow>{max}</yellow> adet çıkartma kullanabilirsiniz!</red>"
+sticker-sent: "<green>Çıkartma gönderildi: <white>{sticker}</white></green>"
+sticker-not-found: "<red>Böyle bir çıkartma bulunamadı: <yellow>{name}</yellow></red>"
+category-not-found: "<red>Böyle bir kategori bulunamadı: <yellow>{category}</yellow></red>"
+toggle-enabled: "<green>Çıkartma efektleri ve sesleri <b>AÇILDI</b>.</green>"
+toggle-disabled: "<yellow>Çıkartma efektleri ve sesleri <b>KAPATILDI</b>.</yellow>"
+language-changed: "<green>Dil tercihiniz başarıyla <white>{lang}</white> olarak güncellendi!</green>"
+player-lang-set: "<green>Dil tercihiniz başarıyla <white>{lang}</white> olarak güncellendi!</green>"
+player-not-found: "<red>Oyuncu bulunamadı!</red>"
+only-players: "<red>Bu komut yalnızca oyundaki oyuncular tarafından kullanılabilir!</red>"
+banned-message: "<red>Çıkartma kullanımınız askıya alınmıştır!</red> <gray>(Sebep: {reason} | Kalan: {time})</gray>"
+ban-time-minutes: "{minutes} dakika"
+ban-time-permanent: "Kalıcı"
+ban-time-expired: "Süresi doldu"
+ban-default-reason: "Uygunsuz kullanım"
+
+# Kaynak Paketi Akışı
+pack-download-sent: "<gold>⏳ Çıkartma kaynak paketi indirme isteği gönderildi.</gold>"
+pack-manual-info: " <gray>Eğer indirme onay penceresi ekranınızda çıkmadıysa:</gray>\n <gray>▶</gray> <aqua><click:open_url:'{url}'><b>[🌐 Manuel İndir (.zip)]</b></click></aqua> <gray>ve dosyasını <i>.minecraft/resourcepacks</i> içine atın.</gray>"
+pack-bedrock-synced: "<green>✔ Mobil & Bedrock çıkartma paketi aktif! Kataloğu açmak için <gold><b>/sticker</b></gold> yazabilirsiniz.</green>"
+pack-bedrock-declined: "<yellow>⚠ Doku paketi atlandı. Çıkartmalar klasik :kod: şeklinde görünecektir. Dilediğiniz zaman <gold>/sticker pack</gold> yazarak aktif edebilirsiniz.</yellow>"
+pack-loading-actionbar: "<gold>⏳ Veba Çıkartma Paketi indiriliyor...</gold>"
+pack-loaded-success: "<green>✔ Çıkartma paketi başarıyla yüklendi! Menüyü açmak için <b>/sticker</b> yazabilirsiniz.</green>"
+pack-declined-warning: "<yellow>⚠ Çıkartma paketini reddettiniz. İstediğiniz zaman </yellow><gold><click:run_command:'/sticker pack'><b>[📥 /sticker pack]</b></click></gold><yellow> yazarak yükleyebilirsiniz.</yellow>"
+pack-failed-error: "<red>❌ Çıkartma paketi otomatik indirilemedi.</red>\n <gray>▶</gray> <gold><click:run_command:'/sticker pack'><b>[🔄 Yeniden Dene]</b></click></gold> <gray>|</gray> <aqua><click:open_url:'{url}'><b>[🌐 Manuel İndir (.zip)]</b></click></aqua>"
+pack-fallback-badge-hover: "<gold><b>{name}</b></gold><newline><gray>Bu çıkartmayı HD görmek için paketi yükleyin:</gray><newline><yellow>▶ <b>/sticker pack</b></yellow>"
+pack-choice-full-success: "<green>✔ <b>Full HD & Modern Menü Deneyimi</b> seçildi! Kaynak paketi yükleniyor...</green>"
+pack-choice-stickers-success: "<green>✔ <b>Sadece Çıkartmalar Modu</b> seçildi! Kaynak paketi yükleniyor...</green>"
+pack-prompt-gui-title: "<gradient:#FF5555:#FFAA00><b>✦ VebaStickers Kurulum ✦</b></gradient>"
+pack-prompt-full-title: "<gradient:#00FF87:#60EFFF><b>✦ Full HD + Modern Menü ✦</b></gradient> <yellow>★</yellow>"
+pack-prompt-stickers-title: "<gradient:#FFD700:#FFA500><b>✦ Sadece Çıkartmalar (Klasik Sandık) ✦</b></gradient>"
+pack-prompt-skip-title: "<gradient:#FF416C:#FF4B2B><b>✖ İndirmeyi Atla (Metin Modu)</b></gradient>"
+pack-prompt-remember-title: "<gold><b>Tercihimi Hatırla</b></gold>"
+pack-prompt-full-lore:
+  - "<dark_gray>──────────────────────────────</dark_gray>"
+  - "<gray>Eksiksiz Full HD deneyimini indirin:</gray>"
+  - "<white>• HD animasyonlu sohbet çıkartmaları & emojiler</white>"
+  - "<white>• Modern neon GUI menüleri & pencere kenarlıkları</white>"
+  - "<white>• Özel simgeler ve rozetler</white>"
+  - ""
+  - "<green>✔ Boyut: ~7 MB | Bir kez indirilir ve önbelleğe alınır!</green>"
+  - "<dark_gray>──────────────────────────────</dark_gray>"
+  - "<gold><b>▶ Full Paketi İndirmek İçin Tıkla (Önerilen)</b></gold>"
+pack-prompt-stickers-lore:
+  - "<dark_gray>──────────────────────────────</dark_gray>"
+  - "<gray>Yalnızca çıkartma emojilerini indirin:</gray>"
+  - "<white>• HD animasyonlu sohbet çıkartmaları</white>"
+  - "<white>• Klasik vanilya Minecraft sandık görünümünü korur</white>"
+  - ""
+  - "<green>✔ Boyut: ~7 MB | Bir kez indirilir ve önbelleğe alınır!</green>"
+  - "<dark_gray>──────────────────────────────</dark_gray>"
+  - "<yellow><b>▶ Sadece Çıkartmaları İndirmek İçin Tıkla</b></yellow>"
+pack-prompt-skip-lore:
+  - "<dark_gray>──────────────────────────────</dark_gray>"
+  - "<gray>Herhangi bir kaynak paketi indirmez.</gray>"
+  - "<white>• Çıkartmalar sohbette :pepe: gibi metin kalır</white>"
+  - "<white>• Sıfır indirme veya bekleme süresi</white>"
+  - ""
+  - "<gray>İstediğiniz zaman </gray><yellow>/s pack</yellow><gray> ile indirebilirsiniz.</gray>"
+  - "<dark_gray>──────────────────────────────</dark_gray>"
+  - "<red><b>▶ İndirmeyi Atlamak İçin Tıkla</b></red>"
+
+
+# Menü Modu & Kısayollar
+menu-mode-set: "<green>Menü görünüm modu ayarlandı: <yellow>{mode}</yellow></green>"
+menu-mode-mobile-notice: "<yellow>Mobil dokunmatik form yalnızca Bedrock/Geyser oyuncuları içindir. Sandık menüsü açılıyor...</yellow>"
+quick-access-item-name: "<gradient:#FF5555:#FFAA00><b>✦ Çıkartma Menüsü ✦</b></gradient>"
+quick-access-item-lore:
+  - "<gray>Elinizdeyken sağ tıklayarak veya dokunarak</gray>"
+  - "<gray>anında çıkartma menüsünü açın!</gray>"
+  - ""
+  - "<yellow>▶ Tıkla / Dokun: Menüyü Aç</yellow>"
+
+# Etkileşimli Arama Modu
+search-header: "<dark_gray>========================================</dark_gray>"
+search-title: "       <gradient:#FF8C00:#FFD700><b>✦ ÇIKARTMA ARAMA MODU ✦</b></gradient>"
+search-prompt: "<yellow>Aramak istediğiniz çıkartmanın adını veya kodunu sohbete yazın:</yellow>"
+search-examples: "<gray>Örnek aramalar: <white>pepe</white>, <white>kedi</white>, <white>kopek</white>, <white>kalp</white></gray>"
+search-cancel-button: "<dark_gray>• </dark_gray><click:run_command:'/sticker cancelsearch'><hover:show_text:'<gray>Aramayı iptal et ve menüye dön.</gray>'><red><b>[❌ Aramayı İptal Et]</b></red></hover></click>"
+search-canceled: "<gray>Çıkartma arama modu iptal edildi.</gray>"
+search-no-results: "<red>'<yellow>{query}</yellow>' aramasına uygun çıkartma bulunamadı.</red>"
+search-results-found: "<green>🔍 '<yellow>{query}</yellow>' aramasına uygun <white>{count}</white> adet çıkartma bulundu!</green>"
+
+# Komut Yardım Satırları
+help-header: "<gold><b>Çıkartma Komutları:</b></gold>"
+help-cmd-main: "<yellow>/{label}</yellow> <gray>- Çıkartma menüsünü açar (veya eliniz boşken çift F yapın!).</gray>"
+help-cmd-book: "<yellow>/{label} book</yellow> <gray>- Etkileşimli kitap kataloğunu açar.</gray>"
+help-cmd-mode: "<yellow>/{label} mode</yellow> <gray>- Menü görünümünü değiştirir (Sandık / Vitrin).</gray>"
+help-cmd-lang: "<yellow>/{label} lang <kod></yellow> <gray>- Dil tercihinizi değiştirir.</gray>"
+help-cmd-search: "<yellow>/{label} search <kelime></yellow> <gray>- Çıkartma arar.</gray>"
+help-cmd-fav: "<yellow>/{label} fav</yellow> <gray>- Yıldızlı favori çıkartmalarınızı açar.</gray>"
+help-cmd-recent: "<yellow>/{label} recent</yellow> <gray>- En son gönderilen çıkartmaları gösterir.</gray>"
+help-cmd-send: "<yellow>/{label} send <id></yellow> <gray>- Sohbete doğrudan çıkartma gönderir.</gray>"
+help-cmd-pack: "<yellow>/{label} pack</yellow> <gray>- Çıkartma kaynak paketini indirir.</gray>"
+help-cmd-toggle: "<yellow>/{label} toggle</yellow> <gray>- Çıkartma ses efektlerini açar/kapatır.</gray>"
+
+# Yönetici Komutları & Yönetim
+admin-help-header: "<gold><b>Çıkartma Yönetici Komutları:</b></gold>"
+admin-only-players-gui: "<red>Yönetici Paneli yalnızca oyundaki yöneticiler tarafından açılabilir!</red>"
+admin-reload-success: "<green>VebaStickers yapılandırma, çıkartma ve dil dosyaları başarıyla yenilendi!</green>"
+admin-give-success: "<green><yellow>{player}</yellow> adlı oyuncuya <gold>{sticker}</gold> yetkisi tanımlandı!</green>"
+admin-take-success: "<yellow><yellow>{player}</yellow> adlı oyuncudan <gold>{sticker}</gold> yetkisi alındı!</yellow>"
+admin-lang-set: "<green>Sunucu varsayılan dili <white>{lang}</white> olarak ayarlandı!</green>"
+admin-lang-invalid: "<red>Geçersiz dil kodu! Kullanılabilir diller: <yellow>{langs}</yellow></red>"
+admin-import-started: "<aqua><white>{source}</white> kaynağından asenkron indirme ve çıkartma işlemi başlatıldı...</aqua>"
+admin-import-success: "<green><gold>{category}</gold> paketine başarıyla <white>{count}</white> adet çıkartma {time}ms içinde eklendi! Kaynak paketi güncellendi.</green>"
+admin-import-failed: "<red>Paket içe aktarılamadı: <white>{error}</white></red>"
+admin-import-dryrun-success: "<aqua>[Önizleme]</aqua> <green><yellow>{source}</yellow> taraması tamamlandı: <white>{stickers}</white> çıkartma, <white>{emojis}</white> emoji, <gray>{skipped}</gray> atlanan, <red>{missing}</red> eksik doku ({time}ms).</green>"
+admin-import-migration-success: "<green><yellow>{source}</yellow> kaynağından <white>{count}</white> öğe (<gold>{stickers}</gold> çıkartma, <aqua>{emojis}</aqua> emoji) <gold>{category}</gold> kategorisine {time}ms içinde aktarıldı! Yedek: <white>{backup}</white></green>"
+admin-import-rollback-started: "<yellow><white>{backup}</white> aktarım yedeği geri yükleniyor...</yellow>"
+admin-import-rollback-success: "<green><white>{backup}</white> aktarımı başarıyla geri alındı ve kaynak paketleri {time}ms içinde senkronize edildi!</green>"
+admin-import-rollback-failed: "<red>Aktarım geri alma başarısız: <white>{error}</white></red>"
+admin-import-no-sources: "<yellow>ItemsAdder, Oraxen, Nexo veya yerel aktarım paketi algılanamadı.</yellow>"
+admin-ban-success: "<green><yellow>{player}</yellow> adlı oyuncu <gold>{duration}</gold> dakika boyunca çıkartmalardan yasaklandı.</green>"
+admin-unban-success: "<green><yellow>{player}</yellow> adlı oyuncunun çıkartma yasağı kaldırıldı.</green>"
+admin-sync-success: "<green>Dinamik kaynak paketi yeniden oluşturuldu ve SHA-1 doğrulandı!</green>"
+admin-pack-granted: "<green><yellow>{player}</yellow> adlı oyuncuya <gold>{pack}</gold> paket yetkisi verildi!</green>"
+admin-pack-unlocked-notify: "<gold>Tebrikler! <b>{pack}</b> çıkartma paketinin kilidi açıldı! ⭐</gold>"
+admin-pack-revoked: "<yellow><white>{player}</white> adlı oyuncudan <gold>{pack}</gold> paket yetkisi alındı.</yellow>"
+admin-add-processing: "<yellow>HD görsel ({res}x{res}) işleniyor ve kaynak paketi derleniyor...</yellow>"
+admin-add-success: "<green><b>Başarılı!</b> <yellow>{id}</yellow> çıkartması HD profille ({profile}) eklendi ve kaynak paketi güncellendi!</green>"
+admin-remove-processing: "<yellow><white>{id}</white> çıkartması siliniyor ve kaynak paketi güncelleniyor...</yellow>"
+admin-remove-success: "<green><b>Başarılı!</b> <yellow>{id}</yellow> çıkartması başarıyla silindi ve paket yeniden derlendi.</green>"
+admin-remove-failed: "<red>Çıkartma silinirken hata oluştu veya çıkartma bulunamadı.</red>"
+admin-sendpack-target: "<green><yellow>{player}</yellow> adlı oyuncuya kaynak paketi indirme isteği gönderildi.</green>"
+admin-sendpack-all: "<green>Tüm <yellow>{count}</yellow> aktif oyuncuya kaynak paketi indirme isteği gönderildi.</green>"
+admin-test-preview: "<green>Test Önizlemesi Gönderiliyor: {name}</green>"
+admin-test-item-added: "<aqua>Çıkartma modeli envanterinize eklendi.</aqua>"
+admin-stats-header: "<gradient:#FF8C00:#FFD700><b>✦ En Popüler Çıkartmalar ✦</b></gradient>"
+admin-stats-empty: "<gray>Henüz kullanım istatistiği kaydedilmedi.</gray>"
+admin-info-header: "<gradient:#9900EF:#4300FF><b>═════════ ÇIKARTMA DETAYLARI ═════════</b></gradient>"
+admin-info-footer: "<gradient:#9900EF:#4300FF><b>═══════════════════════════════════════</b></gradient>"
+admin-list-header: "<gold><b>Yüklü Çıkartmalar ({count}):</b></gold>"
+
+# GUI Bileşenleri & Menü
+gui:
+  title: "<gradient:#FF5555:#FFAA00><b>✦ Veba Çıkartma Kataloğu ✦</b></gradient>"
+  previous-page: "<yellow><b>◀ Önceki Sayfa</b></yellow>"
+  next-page: "<yellow><b>Sonraki Sayfa ▶</b></yellow>"
+  page-info: "<gold><b>Sayfa {current} / {total}</b></gold>"
+  page-info-lore: "<gray>Toplam {count} Çıkartma</gray>"
+  close: "<red><b>Kapat</b></red>"
+  close-lore: "<gray>Menüden çıkmak için tıklayın.</gray>"
+  view-gallery: "<gold><b>🖼️ Görünüm: Galeri (28'li)</b></gold>"
+  view-gallery-lore:
+    - "<gray>Şu anki mod: <aqua>Kompakt Galeri</aqua></gray>"
+    - "<yellow>▶ 3x3 Mega-Vitrin moduna geçmek için tıklayın!</yellow>"
+  view-mega: "<gold><b>✨ Görünüm: 3x3 Mega-Vitrin</b></gold>"
+  view-mega-lore:
+    - "<gray>Şu anki mod: <yellow>Devasa 3x3 Vitrin</yellow></gray>"
+    - "<yellow>▶ 28'li Galeri moduna geçmek için tıklayın!</yellow>"
+  sound-enabled: "<green><b>🔊 Çıkartma Sesleri: AÇIK</b></green>"
+  sound-disabled: "<red><b>🔇 Çıkartma Sesleri: KAPALI</b></red>"
+  sound-lore: "<gray>Ses efektlerini açıp kapatmak için tıklayın.</gray>"
+  search-button: "<light_purple><b>🔍 Çıkartma Ara</b></light_purple>"
+  search-lore:
+    - "<gray>İsme veya koda göre arayın.</gray>"
+    - "<yellow>▶ Tıklayıp sohbete kelime yazın!</yellow>"
+  search-active: "<gradient:#FF8C00:#FFD700><b>🔍 Sonuç: \"{query}\"</b></gradient>"
+  search-active-lore:
+    - "<gray>Aramayı temizleyip tüm</gray>"
+    - "<gray>çıkartmaları görmek için</gray>"
+    - "<yellow>▶ Tıklayın (Filtreyi Kaldır)</yellow>"
+
+  tab-all-title: "Katalog"
+  tab-favorites-title: "Favoriler ⭐"
+  tab-recents-title: "Son Kullanılanlar ⏱"
+  category-unlocked-status: "<gray>Durum: <white>{unlocked}/{total} Açık</white></gray>"
+  lang-current: "<gray>Aktif Dil: <yellow>{name} [{code}]</yellow></gray>"
+  lang-change-prompt: "<yellow>▶ Dili Değiştirmek İçin Tıklayın</yellow>"
+  switch-emojis: "<gradient:#FFE000:#799F0C><b>✦ Emojiler Vitrini ➔</b></gradient>"
+  switch-emojis-lore:
+    - "<gray>Satır içi kompakt emojilere</gray>"
+    - "<gray>ve ifadelere göz at.</gray>"
+    - "<yellow>▶ Emojilere Geç!</yellow>"
+  quick-guide: "<gold><b>📖 Hızlı Rehber</b></gold>"
+  quick-guide-lore:
+    - "<gray>Sohbette rehberi görüntüle.</gray>"
+    - "<yellow>▶ Etkileşimli Yardım</yellow>"
+
+  # Kategori Sekmeleri
+  tab-all: "<gradient:#FF5555:#FFAA00><b>✦ Tüm Çıkartmalar ✦</b></gradient>"
+  tab-all-lore: "<gray>Tüm çıkartma koleksiyonunu listeler.</gray>"
+  tab-favorites: "<yellow><b>⭐ Favorilerim</b></yellow>"
+  tab-favorites-lore: "<gray>Yıldızladığınız özel çıkartmalar.</gray>"
+  tab-recents: "<aqua><b>🕒 Son Kullanılanlar</b></aqua>"
+  tab-recents-lore: "<gray>En son gönderdiğiniz çıkartmalar.</gray>"
+  tab-selected: "<green>✔ Seçili Sekme</green>"
+  tab-select-action: "<yellow>▶ Seçmek için tıklayın</yellow>"
+
+  # Çıkartma Öğeleri & Kilit Durumu
+  locked-title: "<red>🔒 Kilitli Çıkartma</red>"
+  locked-status: "<red>🔒 Kilitli ({permission} Gerekli)</red>"
+  unlocked-status: "<green>✔ Açık</green>"
+  left-click-send: "<green>▶ Sol Tık: Sohbete Gönder</green>"
+  shift-left-click-send: "<aqua>▶ Shift + Sol Tık: Gönder (Açık Tut)</aqua>"
+  right-click-fav-add: "<gold>▶ Sağ Tık: Favorilere Ekle</gold>"
+  right-click-fav-remove: "<gold>▶ Sağ Tık: Favorilerden Çıkar</gold>"
+  favorited-badge: "<yellow>⭐ Favorilerinizde kayıtlı</yellow>"
+  usage-count: "<gray>Kullanım: <white>{count}</white></gray>"
+  chat-code: "<gray>Chat Kodu: <aqua>{code}</aqua></gray>"
+  category-name: "<gray>Kategori: <yellow>{category}</yellow></gray>"
+  shop-price: "<gold>🛒 Fiyat: <yellow>{price}</yellow></gold>"
+  shop-buy-prompt: "<green>▶ Satın Almak İçin Tıkla</green>"
+
+# Yönetici Paneli GUI
+admin-gui:
+  title: "<gradient:#FF5555:#FFAA00><b>✦ VebaStickers Yönetici Paneli ✦</b></gradient>"
+  status-title: "<gradient:#4E65FF:#92EFFD><b>⚡ Sistem Durumu & Sağlık</b></gradient>"
+  status-lore:
+    - "<dark_gray>────────────────────</dark_gray>"
+    - "<gray>Aktif Dil: <white>{lang}</white></gray>"
+    - "<gray>Toplam Çıkartma: <gold>{stickers}</gold></gray>"
+    - "<gray>Toplam Kategori: <gold>{categories}</gold></gray>"
+    - "<gray>HTTP Sunucusu: <white>{http}</white></gray>"
+    - "<gray>SHA-1 Özeti: <yellow>{sha1}</yellow></gray>"
+    - "<gray>Paket Boyutu: <aqua>{size} KB</aqua></gray>"
+    - "<dark_gray>────────────────────</dark_gray>"
+  rebuild-title: "<green><b>🔄 Kaynak Paketini Yenile & Eşitle</b></green>"
+  rebuild-lore:
+    - "<gray>Java dokularını, 3x3 modelleri,</gray>"
+    - "<gray>Bedrock .mcpack paketini ve SHA-1'i günceller.</gray>"
+    - "<yellow>▶ Senkronizasyonu başlatmak için tıklayın</yellow>"
+  reload-title: "<gold><b>⚙ Yapılandırmaları Yenile</b></gold>"
+  reload-lore:
+    - "<gray>config.yml, stickers.yml ve dilleri yeniler.</gray>"
+    - "<yellow>▶ Tıklayın</yellow>"
+  lang-title: "<light_purple><b>🌐 Sunucu Dili Seçici</b></light_purple>"
+  lang-lore:
+    - "<gray>Şu anki: <white>{current}</white></gray>"
+    - "<yellow>▶ Dili değiştirmek için tıklayın</yellow>"
+  stats-title: "<yellow><b>📊 Canlı Kullanım İstatistikleri</b></yellow>"
+  stats-lore:
+    - "<gray>Sunucu genelinde en çok kullanılanları görün.</gray>"
+    - "<yellow>▶ Liderlik tablosu için tıklayın</yellow>"
+  moderation-title: "<red><b>🔨 Moderasyon & Yasaklılar</b></red>"
+  moderation-lore:
+    - "<gray>Yasaklanan oyuncuları görüntüleyin ve yasağı kaldırın.</gray>"
+    - "<yellow>▶ Yasaklı listesi için tıklayın</yellow>"
+
+# Çıkartma Bilgi Kartı & Favoriler
+info-card-header: "<dark_gray>───────────────────────────────</dark_gray>"
+info-card-title: "<gold><b>✦ {name} ✦</b></gold>"
+info-card-line1: "<gray>Kod: </gray><aqua>{code}</aqua> <dark_gray>|</dark_gray> <gray>Kategori: </gray><yellow>{category}</yellow>"
+info-card-line2: "<gray>Kullanım: </gray><white>{usages}</white> <dark_gray>|</dark_gray> <gray>Durum: </gray>{status}"
+info-card-send: "<green><click:run_command:'{code}'><b>[▶ Sohbete Gönder]</b></click></green>"
+fav-added: "<green>Çıkartma favorilere eklendi: <white>{name}</white></green>"
+fav-removed: "<yellow>Çıkartma favorilerden çıkarıldı: <white>{name}</white></yellow>"
+menu-mode-mega-label: "3x3 Mega Vitrin Modu"
+menu-mode-grid-label: "28-Slot WhatsApp Galeri Modu"
+help-cmd-info: "<yellow>/{label} info <çıkartma></yellow> <gray>- Çıkartma detaylarını ve önizlemesini görüntüler.</gray>"
+lang-list-header: "<gold><b>Mevcut Diller (16):</b></gold> <yellow>{langs}</yellow>"
+lang-list-current: "<gray>Şu anki diliniz: <white>{current}</white>. Değiştirmek için <yellow>/{label} lang <kod></yellow> kullanın.</gray>"
+
+# Etkileşimli Kullanım Rehberi
+guide:
+  header: "<dark_gray>========================================</dark_gray>"
+  title: "       <gradient:#FF8C00:#FFD700><b>✦ ÇIKARTMA KULLANIM REHBERİ ✦</b></gradient>"
+  step1-title: "<gold>1. Nasıl Gönderilir?</gold>"
+  step1-line1: "   <gray>• <yellow>/sticker</yellow> menüsünde çıkartmaya <green>Sol Tıklayın</green>.</gray>"
+  step1-line2: "   <gray>• Veya sohbete doğrudan <white>:kod:</white> yazın (örn: <white>:pepe_kek:</white>).</gray>"
+  step2-title: "<gold>2. Favoriler Sistemi ⭐</gold>"
+  step2-line1: "   <gray>• Menüdeki herhangi bir çıkartmaya <yellow>Sağ Tıklayarak</yellow> favorilere ekleyip çıkarın.</gray>"
+  step3-title: "<gold>3. Kilitli Çıkartmalar 🔒</gold>"
+  step3-line1: "   <gray>• Bazı çıkartmalar VIP veya özel yetki gerektirir.</gray>"
+  step4-title: "<gold>4. Sesler & Ayarlar 🔊</gold>"
+  step4-line1: "   <gray>• Bildirim seslerini açıp kapatmak için <yellow>/sticker toggle</yellow> kullanın.</gray>"
+
+# WhatsApp Kitap / Katalog Menüsü
+book:
+  title: " WhatsApp Çıkartmaları\n"
+  catalog: "<dark_gray>Mobil / Çıkartma Kataloğu</dark_gray>"
+  packs: "<gold><b>Paketler:</b></gold>"
+  open-pack: "» Paketi Aç: "
+  recents: "Son Kullanılanlar"
+  view-recents: "» Son kullanılan çıkartmaları gör"
+  nav-hint: "<dark_gray>Gezinmek için alttaki sekmelere tıklayın!</dark_gray>"
+  main-index: "Ana Dizin"
+  chat-code: "Sohbet Kodu: "
+  pack: "Paket: "
+  send-hint: "👉 Tıkla / Dokun: Sohbete Gönder"
+  locked-hint: "Bu çıkartma için yetkiniz yok!"
+  empty-recents: "<dark_gray>Henüz hiçbir çıkartma göndermediniz.</dark_gray>"
+  empty-recents-sub: "<gray>Sohbette paylaşmak için katalogdan bir çıkartmaya tıklayın!</gray>"
+
+# Bedrock / Mobil Dokunmatik Arayüz
+bedrock:
+  pack-prompt:
+    title: "§6✦ Veba Stickers - Doku Paketi ✦"
+    content: "§7Mobil & Bedrock Cihazı Algılandı!\n\n§fSohbetteki çıkartma ve emojileri kristal netliğinde görebilmek için sunucu doku paketini etkinleştirmek ister misiniz?\n\n{status}"
+    status-remembered: "§a✔ Tercih: Hatırlandı (tekrar sorulmayacak)"
+    status-ask-everytime: "§e⚠ Tercih: Her girişte sor"
+    btn-download: "§a✦ Doku Paketini İndir / Etkinleştir\n§8HD çıkartmalar ve emojiler aktif olur"
+    btn-skip: "§c✖ Packsiz Devam Et (Metin Modu)\n§8Klasik :kod: modu, veri tasarrufu"
+    btn-remember-active: "§e⚙ Tercihi Hatırla: [AKTİF]\n§8Her girişte tekrar sormak için dokunun"
+    btn-remember-inactive: "§7⚙ Tercihi Hatırla: [PASİF]\n§8Seçimi kalıcı kaydetmek için dokunun"
+    btn-close: "§8✖ Kapat / Sonra"
+  welcome:
+    title: "§6✦ Veba Çıkartmaları ✦"
+    content: "§7Mobil & Bedrock çıkartma paketi başarıyla yüklendi!\n\n§7Sohbette HD çıkartmaları, emojileri ve animasyonları görebilirsiniz.\n§eÇıkartma koleksiyonunu şimdi açmak ister misiniz?"
+    open: "§a✦ Çıkartma Menüsünü Aç\n§8Koleksiyonu şimdi keşfet"
+    close: "§c✖ Kapat / Oyuna Devam Et\n§8İstediğiniz zaman /sticker yazın"
+  main:
+    title: "§6✦ Veba Çıkartmaları ✦"
+    content: "§7Mobil dokunmatik çıkartma menüsü.\n§eLütfen bir işlem seçiniz:"
+    all-stickers: "§6✦ Tüm Çıkartmalar\n§8Tüm koleksiyonu görüntüle"
+    favorites: "§e★ Favoriler\n§8[{count} Çıkartma]"
+    recents: "§b⏱ Son Kullanılanlar\n§8Hızlı erişim"
+    search: "§d🔍 Çıkartma Ara\n§8İsim veya koda göre"
+    sound-on: "§a[AÇIK] Çıkartma Sesleri\n§8Susturmak için dokunun"
+    sound-off: "§c[KAPALI] Çıkartma Sesleri\n§8Açmak için dokunun"
+    unlocked-format: "[{unlocked}/{total} Açık]"
+  list:
+    content: "§7Detayları görmek veya sohbete göndermek için çıkartmaya dokunun:"
+    empty: "§cBu bölümde çıkartma bulunamadı."
+    back: "§c<< Ana Menüye Dön\n§8Geri"
+  detail:
+    header: "§8---------------------------------"
+    sticker: "  §7Çıkartma: §f{name}"
+    code: "  §7Sohbet Kodu: §e{code}"
+    pack: "  §7Paket: §f{category}"
+    status: "  §7Durum: {status}"
+    favorite: "  §7Favori: {fav}"
+    usages: "  §7Kullanım: §a{usages}"
+    unlocked: "§aAçık"
+    locked: "§cKilitli (VIP Gerekir)"
+    in-fav: "§e★ Favorilerde"
+    not-fav: "§7Favori Değil"
+    prompt: "§eLütfen bir işlem seçiniz:"
+    send: "§a▶ Sohbete Gönder\n§8{code}"
+    send-touch: "§a✦ Sohbete Gönder\n§8Dokunarak hızlıca gönder"
+    locked-touch: "§c🔒 Kilitli (Yetki Gerekir)\n§8Bu çıkartmayı kullanamazsınız"
+    fav-add: "§e★ Favorilere Ekle\n§8Hızlı erişim listene koy"
+    fav-remove: "§c✖ Favorilerden Kaldır\n§8Listeden çıkar"
+    back: "§c<< Listeye Dön\n§8Geri"
+    close: "§7◀ Geri / Çıkış\n§8Menüyü kapat"
+    modal-title: "§6✦ {name} ✦"
+  search:
+    title: "§6✦ Çıkartma Ara ✦"
+    label: "§7Aramak istediğiniz kelimeyi veya kodu girin:"
+    placeholder: "örn. pepe, kedi, köpek"
+
+# Discord Webhook & Olaylar
+discord-join-message: "🟢 **{player}** sunucuya katıldı!"
+discord-quit-message: "🔴 **{player}** sunucudan ayrıldı."
+discord-death-message: "☠️ {message}"
+discord-advancement-message: "🏆 **{player}** bir başarım kazandı: **[{title}]**"
+discord-bot-name: "Sunucu Bildirimi"
+discord-sticker-embed-title: "✦ Çıkartma: {name} ✦"
+discord-test-success: "<green>✔ Discord Webhook testi başarılı! (HTTP {code}, {time}ms)</green>"
+discord-test-failed: "<red>✖ Discord Webhook testi başarısız oldu! (HTTP {code}, {time}ms) - Webhook URL'sini kontrol edin.</red>"
+discord-settings-title: "<gradient:#5865F2:#57F287><b>✦ Discord Webhook Ayarları ✦</b></gradient>"
+discord-toggle-updated: "<green><b>✔ Discord ayarı güncellendi:</b> <yellow>{feature}</yellow> artık {status}!</green>"
+discord-url-updated: "<green><b>✔ Discord Webhook bağlantısı başarıyla güncellendi!</b></green>"
+discord-events-url-updated: "<green><b>✔ Discord Olay Webhook bağlantısı başarıyla güncellendi!</b></green>"
+discord-mode-updated: "<green><b>✔ Discord iletme modu ayarlandı: <yellow>{mode}</yellow></b></green>"
+discord-avatar-updated: "<green><b>✔ Discord avatar sağlayıcısı ayarlandı: <yellow>{provider}</yellow></b></green>"
+discord-status-header: "<gradient:#5865F2:#57F287><b>═════════ DISCORD WEBHOOK DURUMU ═════════</b></gradient>"
+discord-status-footer: "<gradient:#5865F2:#57F287><b>═══════════════════════════════════════════</b></gradient>"
+discord-role-ping-blocked: "<red><b>[!]</b> Güvenlik nedeniyle Discord rol etiketleri engellendi.</red>"
+discord-user-ping-blocked: "<red><b>[!]</b> Güvenlik nedeniyle Discord kullanıcı etiketleri engellendi.</red>"
+discord-rate-limited: "<yellow><b>[!]</b> Discord'a çok hızlı mesaj gönderiyorsunuz. Mesaj sadece oyun içi iletildi.</yellow>"
+admin-only-players-command: "<red>Bu komut yalnızca oyuncular tarafından çalıştırılabilir!</red>"
+admin-only-players-gui: "<red>Bu arayüz yalnızca oyuncular tarafından açılabilir!</red>"
+
+# Yönetici Karşılama & Kurulum Sihirbazı
+admin-welcome-prompt: "<gradient:#FF5555:#FFAA00><b>✦ VebaStickers Kurulum Sihirbazı ✦</b></gradient> <gray>Hoş geldiniz! Ayarları gözden geçirmek için </gray><gold><click:run_command:'/vsa setup'><b>[⚙ Kurulum Paneli]</b></click></gold> <gray>veya </gray><yellow><click:run_command:'/vsa welcome'><b>[📖 Kurulum Kitabı]</b></click></yellow><gray>'na tıklayın.</gray>"
+admin-setup-completed: "<green><b>✔ Kurulum sihirbazı başarıyla tamamlandı!</b> VebaStickers'a hoş geldiniz.</green>"
+admin-purge-defaults-success: "<green><b>✔ Varsayılan çıkartmalar ve emojiler temizlendi!</b> Yedekler kaydedildi.</green>"
+admin-restore-defaults-success: "<green><b>✔ Varsayılan çıkartmalar ve 60+ emoji başarıyla geri yüklendi!</b></green>"
+
+# ================================================================
+#              Kategoriler ve İçerik Yerelleştirmesi (Türkçe)
+# ================================================================
+categories:
+  smileys:
+    name: "<gradient:#FFE000:#799F0C><b>İfadeler & Yüzler</b></gradient>"
+    description: "<gray>Klasik duygu ve mimik emojileri</gray>"
+  essentials:
+    name: "<gradient:#FF416C:#FF4B2B><b>Temel & Tepkiler</b></gradient>"
+    description: "<gray>Ateş, kalp, kurukafa ve popüler tepkiler</gray>"
+  minecraft:
+    name: "<gradient:#56CCF2:#2F80ED><b>Minecraft & RPG</b></gradient>"
+    description: "<gray>Elmas, kılıç, kalkan ve oyun ikonları</gray>"
+  memes:
+    name: "<gradient:#11998E:#38EF7D><b>Memeler & Gaming</b></gradient>"
+    description: "<gray>Pepe, GigaChad, CatVibe ve popüler memeler</gray>"
+  ranks:
+    name: "<gradient:#F7971E:#FFD200><b>Rütbeler & Rozetler</b></gradient>"
+    description: "<gray>VIP, Admin, Taç ve vitrin rozetleri</gray>"
+  symbols:
+    name: "<gradient:#A18CD1:#FBC2EB><b>Semboller & Oklar</b></gradient>"
+    description: "<gray>Oklar, yıldızlar, müzik ve sistem simgeleri</gray>"
+  cats:
+    name: "<gradient:#FF9966:#FF5E62><b>✦ Kediler ✦</b></gradient>"
+    description: "<gray>Sevimli ve komik kedi çıkartmaları</gray>"
+  dogs:
+    name: "<gradient:#4E65FF:#92EFFD><b>✦ Köpekler ✦</b></gradient>"
+    description: "<gray>Eğlenceli ve oyuncu köpek çıkartmaları</gray>"
+  enik_enike:
+    name: "<gradient:#FF758C:#FF7EB3><b>✦ Enik & Enike ✦</b></gradient>"
+    description: "<gray>Enik ve Enike macerası ve sevimli aile serisi</gray>"
+  special_characters:
+    name: "<gradient:#FAD961:#F76B1C><b>✦ Özel & Karakterler ✦</b></gradient>"
+    description: "<gray>Özel animasyonlu ve ikonik karakter çıkartmaları</gray>"
+
+# Emoji Türkçe İsimleri
+emojis:
+  smile:
+    name: "<yellow>Gülümseme</yellow>"
+  grin:
+    name: "<yellow>Sırıtma</yellow>"
+  laugh:
+    name: "<yellow>Kahkaha</yellow>"
+  joy:
+    name: "<yellow>Sevinç Gözyaşları</yellow>"
+  sob:
+    name: "<aqua>Hıçkırarak Ağlama</aqua>"
+  thinking:
+    name: "<yellow>Düşünme</yellow>"
+  clown:
+    name: "<red>Palyaço</red>"
+  cool:
+    name: "<gold>Havalı Gözlük</gold>"
+  sunglasses:
+    name: "<gold>Güneş Gözlüğü</gold>"
+  angry:
+    name: "<red>Kızgın Yüz</red>"
+  wink:
+    name: "<yellow>Göz Kırpma</yellow>"
+  pleading:
+    name: "<yellow>Masum Gözler</yellow>"
+  flushed:
+    name: "<gold>Şaşkın Yüz</gold>"
+  sleepy:
+    name: "<blue>Uykulu Yüz</blue>"
+  screaming:
+    name: "<aqua>Korku Çığlığı</aqua>"
+  partying:
+    name: "<gradient:#FF416C:#8A2387>Parti Yüzü</gradient>"
+  fire:
+    name: "<gold>Ateş</gold>"
+  heart:
+    name: "<red>Kırmızı Kalp</red>"
+  broken_heart:
+    name: "<dark_red>Kırık Kalp</dark_red>"
+  sparkles:
+    name: "<yellow>Parıltılar</yellow>"
+  "100":
+    name: "<red>Yüz Puan</red>"
+  skull:
+    name: "<gray>Kurukafa</gray>"
+  check:
+    name: "<green>Onay İşareti</green>"
+  cross:
+    name: "<red>Çarpı İşareti</red>"
+  star:
+    name: "<yellow>Altın Yıldız</yellow>"
+  warning:
+    name: "<gold>Uyarı İşareti</gold>"
+  eyes:
+    name: "<white>Meraklı Gözler</white>"
+  thumbsup:
+    name: "<yellow>Beğeni</yellow>"
+  thumbsdown:
+    name: "<yellow>Beğenmeme</yellow>"
+  clap:
+    name: "<yellow>Alkış</yellow>"
+  pray:
+    name: "<gold>Teşekkür / Dua</gold>"
+  rocket:
+    name: "<red>Roket</red>"
+  diamond:
+    name: "<aqua>Elmas Cevheri</aqua>"
+  emerald:
+    name: "<green>Zümrüt</green>"
+  netherite:
+    name: "<dark_gray>Netherite Külçesi</dark_gray>"
+  gold:
+    name: "<gold>Altın Külçesi</gold>"
+  sword:
+    name: "<white>Elmas Kılıç</white>"
+  pickaxe:
+    name: "<aqua>Elmas Kazma</aqua>"
+  bow:
+    name: "<gold>Yay ve Ok</gold>"
+  shield:
+    name: "<yellow>Savaş Kalkanı</yellow>"
+  totem:
+    name: "<yellow>Ölümsüzlük Totemi</yellow>"
+  golden_apple:
+    name: "<gold>Altın Elma</gold>"
+  creeper:
+    name: "<green>Creeper Yüzü</green>"
+  heart_pixel:
+    name: "<red>Piksel Can</red>"
+  half_heart:
+    name: "<dark_red>Yarım Can</dark_red>"
+  xp_bottle:
+    name: "<green>Tecrübe Şişesi</green>"
+  ender_pearl:
+    name: "<dark_aqua>Ender İncisi</dark_aqua>"
+  pepe_kek:
+    name: "<green>Pepe Gülüşü</green>"
+  pepe_sad:
+    name: "<blue>Üzgün Pepe</blue>"
+  pepe_clap:
+    name: "<green>Alkışlayan Pepe</green>"
+  gigachad:
+    name: "<gray>GigaChad</gray>"
+  cat_vibe:
+    name: "<yellow>Kafa Sallayan Kedi</yellow>"
+  doge:
+    name: "<gold>Doge Köpek</gold>"
+  popcat:
+    name: "<white>Pop Cat</white>"
+  rip:
+    name: "<dark_gray>R.I.P. Tabutu</dark_gray>"
+  gg:
+    name: "<gold>İyi Oyun (GG)</gold>"
+  f:
+    name: "<red>Saygı Duruşu (F)</red>"
+  ez:
+    name: "<green>Kolay Galibiyet (EZ)</green>"
+  sus:
+    name: "<red>Şüpheli (SUS)</red>"
+  crown:
+    name: "<gold>Kraliyet Tacı</gold>"
+  vip:
+    name: "<green>VIP Rozeti</green>"
+  mod:
+    name: "<blue>Moderatör Kalkanı</blue>"
+  admin:
+    name: "<red>Yönetici Şimşeği</red>"
+  coin:
+    name: "<gold>Altın Para</gold>"
+  trophy:
+    name: "<yellow>Şampiyonluk Kupası</yellow>"
+  verified:
+    name: "<aqua>Onaylı Hesap</aqua>"
+  arrow_right:
+    name: "<yellow>Sağ Ok</yellow>"
+  arrow_left:
+    name: "<yellow>Sol Ok</yellow>"
+  arrow_up:
+    name: "<yellow>Yukarı Ok</yellow>"
+  lightning:
+    name: "<gold>Yıldırım Şimşeği</gold>"
+  music:
+    name: "<light_purple>Müzik Notası</light_purple>"
+  bell:
+    name: "<yellow>Bildirim Zili</yellow>"
+
+# Çıkartma Türkçe İsimleri
+stickers:
+  happy_cat:
+    name: "<gradient:#FF9966:#FF5E62>Mutlu Kedi</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Mutlu Kedi</b></gradient>"
+      - "<gray>Kod: </gray><aqua>:happy_cat:</aqua> <dark_gray>|</dark_gray> <gray>Kategori: </gray><yellow>Kediler</yellow>"
+      - "<yellow>⭐ Veba Özel Çıkartma</yellow> <gray>(Tıkla ve Gönder)</gray>"
+  happy_cat_2:
+    name: "<gradient:#FF9966:#FF5E62>Gülümseyen Kedi</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Gülümseyen Kedi</b></gradient>"
+      - "<gray>Kod: </gray><aqua>:happy_cat_2:</aqua> <dark_gray>|</dark_gray> <gray>Kategori: </gray><yellow>Kediler</yellow>"
+      - "<yellow>⭐ Veba Özel Çıkartma</yellow> <gray>(Tıkla ve Gönder)</gray>"
+  happy_cat_3:
+    name: "<gradient:#FF9966:#FF5E62>Sevinçli Kedi</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Sevinçli Kedi</b></gradient>"
+      - "<gray>Kod: </gray><aqua>:happy_cat_3:</aqua> <dark_gray>|</dark_gray> <gray>Kategori: </gray><yellow>Kediler</yellow>"
+      - "<yellow>⭐ Veba Özel Çıkartma</yellow> <gray>(Tıkla ve Gönder)</gray>"
+  happy_cat_4:
+    name: "<gradient:#FF9966:#FF5E62>Keyif Yapan Kedi</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Keyif Yapan Kedi</b></gradient>"
+      - "<gray>Kod: </gray><aqua>:happy_cat_4:</aqua> <dark_gray>|</dark_gray> <gray>Kategori: </gray><yellow>Kediler</yellow>"
+      - "<yellow>⭐ Veba Özel Çıkartma</yellow> <gray>(Tıkla ve Gönder)</gray>"
+  angry_cat:
+    name: "<gradient:#FF9966:#FF5E62>Kızgın Kedi</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Kızgın Kedi</b></gradient>"
+      - "<gray>Kod: </gray><aqua>:angry_cat:</aqua> <dark_gray>|</dark_gray> <gray>Kategori: </gray><yellow>Kediler</yellow>"
+      - "<yellow>⭐ Veba Özel Çıkartma</yellow> <gray>(Tıkla ve Gönder)</gray>"
+  angry_cat_2:
+    name: "<gradient:#FF9966:#FF5E62>Tıslayan Kedi</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Tıslayan Kedi</b></gradient>"
+      - "<gray>Kod: </gray><aqua>:angry_cat_2:</aqua> <dark_gray>|</dark_gray> <gray>Kategori: </gray><yellow>Kediler</yellow>"
+      - "<yellow>⭐ Veba Özel Çıkartma</yellow> <gray>(Tıkla ve Gönder)</gray>"
+  angry_cat_3:
+    name: "<gradient:#FF9966:#FF5E62>Öfkeden Kuduran Kedi</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Öfkeden Kuduran Kedi</b></gradient>"
+      - "<gray>Kod: </gray><aqua>:angry_cat_3:</aqua> <dark_gray>|</dark_gray> <gray>Kategori: </gray><yellow>Kediler</yellow>"
+      - "<yellow>⭐ Veba Özel Çıkartma</yellow> <gray>(Tıkla ve Gönder)</gray>"
+  angry_cat_4:
+    name: "<gradient:#FF9966:#FF5E62>Pençe Atan Kedi</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Pençe Atan Kedi</b></gradient>"
+      - "<gray>Kod: </gray><aqua>:angry_cat_4:</aqua> <dark_gray>|</dark_gray> <gray>Kategori: </gray><yellow>Kediler</yellow>"
+      - "<yellow>⭐ Veba Özel Çıkartma</yellow> <gray>(Tıkla ve Gönder)</gray>"
+  crying_cat_1:
+    name: "<gradient:#FF9966:#FF5E62>Ağlayan Yavru Kedi</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Ağlayan Yavru Kedi</b></gradient>"
+      - "<gray>Kod: </gray><aqua>:crying_cat_1:</aqua> <dark_gray>|</dark_gray> <gray>Kategori: </gray><yellow>Kediler</yellow>"
+      - "<yellow>⭐ Veba Özel Çıkartma</yellow> <gray>(Tıkla ve Gönder)</gray>"
+  crying_cat_2:
+    name: "<gradient:#FF9966:#FF5E62>Hıçkıran Kedi</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Hıçkıran Kedi</b></gradient>"
+      - "<gray>Kod: </gray><aqua>:crying_cat_2:</aqua> <dark_gray>|</dark_gray> <gray>Kategori: </gray><yellow>Kediler</yellow>"
+      - "<yellow>⭐ Veba Özel Çıkartma</yellow> <gray>(Tıkla ve Gönder)</gray>"
+  crying_cat_3:
+    name: "<gradient:#FF9966:#FF5E62>Gözü Yaşlı Kedi</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Gözü Yaşlı Kedi</b></gradient>"
+      - "<gray>Kod: </gray><aqua>:crying_cat_3:</aqua> <dark_gray>|</dark_gray> <gray>Kategori: </gray><yellow>Kediler</yellow>"
+      - "<yellow>⭐ Veba Özel Çıkartma</yellow> <gray>(Tıkla ve Gönder)</gray>"
+  love_cat_1:
+    name: "<gradient:#FF9966:#FF5E62>Kalp Gözlü Kedi</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Kalp Gözlü Kedi</b></gradient>"
+      - "<gray>Kod: </gray><aqua>:love_cat_1:</aqua> <dark_gray>|</dark_gray> <gray>Kategori: </gray><yellow>Kediler</yellow>"
+      - "<yellow>⭐ Veba Özel Çıkartma</yellow> <gray>(Tıkla ve Gönder)</gray>"
+  love_cat_2:
+    name: "<gradient:#FF9966:#FF5E62>Aşık Kedi</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Aşık Kedi</b></gradient>"
+      - "<gray>Kod: </gray><aqua>:love_cat_2:</aqua> <dark_gray>|</dark_gray> <gray>Kategori: </gray><yellow>Kediler</yellow>"
+      - "<yellow>⭐ Veba Özel Çıkartma</yellow> <gray>(Tıkla ve Gönder)</gray>"
+  love_cat_3:
+    name: "<gradient:#FF9966:#FF5E62>Sarılan Kedi</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Sarılan Kedi</b></gradient>"
+      - "<gray>Kod: </gray><aqua>:love_cat_3:</aqua> <dark_gray>|</dark_gray> <gray>Kategori: </gray><yellow>Kediler</yellow>"
+      - "<yellow>⭐ Veba Özel Çıkartma</yellow> <gray>(Tıkla ve Gönder)</gray>"
+  love_cat_4:
+    name: "<gradient:#FF9966:#FF5E62>Öpücük Atan Kedi</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Öpücük Atan Kedi</b></gradient>"
+      - "<gray>Kod: </gray><aqua>:love_cat_4:</aqua> <dark_gray>|</dark_gray> <gray>Kategori: </gray><yellow>Kediler</yellow>"
+      - "<yellow>⭐ Veba Özel Çıkartma</yellow> <gray>(Tıkla ve Gönder)</gray>"
+  love_cat_5:
+    name: "<gradient:#FF9966:#FF5E62>Romantik Kedi</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Romantik Kedi</b></gradient>"
+      - "<gray>Kod: </gray><aqua>:love_cat_5:</aqua> <dark_gray>|</dark_gray> <gray>Kategori: </gray><yellow>Kediler</yellow>"
+      - "<yellow>⭐ Veba Özel Çıkartma</yellow> <gray>(Tıkla ve Gönder)</gray>"
+  sad_cat_1:
+    name: "<gradient:#FF9966:#FF5E62>Yıkık Kedi</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Yıkık Kedi</b></gradient>"
+      - "<gray>Kod: </gray><aqua>:sad_cat_1:</aqua> <dark_gray>|</dark_gray> <gray>Kategori: </gray><yellow>Kediler</yellow>"
+      - "<yellow>⭐ Veba Özel Çıkartma</yellow> <gray>(Tıkla ve Gönder)</gray>"
+  sad_cat_2:
+    name: "<gradient:#FF9966:#FF5E62>Efkarlı Kedi</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Efkarlı Kedi</b></gradient>"
+      - "<gray>Kod: </gray><aqua>:sad_cat_2:</aqua> <dark_gray>|</dark_gray> <gray>Kategori: </gray><yellow>Kediler</yellow>"
+      - "<yellow>⭐ Veba Özel Çıkartma</yellow> <gray>(Tıkla ve Gönder)</gray>"
+  sad_cat_3:
+    name: "<gradient:#FF9966:#FF5E62>Yalnız Kedi</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Yalnız Kedi</b></gradient>"
+      - "<gray>Kod: </gray><aqua>:sad_cat_3:</aqua> <dark_gray>|</dark_gray> <gray>Kategori: </gray><yellow>Kediler</yellow>"
+      - "<yellow>⭐ Veba Özel Çıkartma</yellow> <gray>(Tıkla ve Gönder)</gray>"
+  sad_cat_4:
+    name: "<gradient:#FF9966:#FF5E62>Mahzun Kedi</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Mahzun Kedi</b></gradient>"
+      - "<gray>Kod: </gray><aqua>:sad_cat_4:</aqua> <dark_gray>|</dark_gray> <gray>Kategori: </gray><yellow>Kediler</yellow>"
+      - "<yellow>⭐ Veba Özel Çıkartma</yellow> <gray>(Tıkla ve Gönder)</gray>"
+  sad_cat_5:
+    name: "<gradient:#FF9966:#FF5E62>Karalar Bağlayan Kedi</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Karalar Bağlayan Kedi</b></gradient>"
+      - "<gray>Kod: </gray><aqua>:sad_cat_5:</aqua> <dark_gray>|</dark_gray> <gray>Kategori: </gray><yellow>Kediler</yellow>"
+      - "<yellow>⭐ Veba Özel Çıkartma</yellow> <gray>(Tıkla ve Gönder)</gray>"
+  sad_cat_6:
+    name: "<gradient:#FF9966:#FF5E62>Buğulu Gözlü Kedi</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Buğulu Gözlü Kedi</b></gradient>"
+      - "<gray>Kod: </gray><aqua>:sad_cat_6:</aqua> <dark_gray>|</dark_gray> <gray>Kategori: </gray><yellow>Kediler</yellow>"
+      - "<yellow>⭐ Veba Özel Çıkartma</yellow> <gray>(Tıkla ve Gönder)</gray>"
+  surprised_cat_1:
+    name: "<gradient:#FF9966:#FF5E62>Şok Olmuş Kedi</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Şok Olmuş Kedi</b></gradient>"
+      - "<gray>Kod: </gray><aqua>:surprised_cat_1:</aqua> <dark_gray>|</dark_gray> <gray>Kategori: </gray><yellow>Kediler</yellow>"
+      - "<yellow>⭐ Veba Özel Çıkartma</yellow> <gray>(Tıkla ve Gönder)</gray>"
+  surprised_cat_2:
+    name: "<gradient:#FF9966:#FF5E62>Gözleri Büyümüş Kedi</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Gözleri Büyümüş Kedi</b></gradient>"
+      - "<gray>Kod: </gray><aqua>:surprised_cat_2:</aqua> <dark_gray>|</dark_gray> <gray>Kategori: </gray><yellow>Kediler</yellow>"
+      - "<yellow>⭐ Veba Özel Çıkartma</yellow> <gray>(Tıkla ve Gönder)</gray>"
+  surprised_cat_3:
+    name: "<gradient:#FF9966:#FF5E62>Donup Kalan Kedi</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Donup Kalan Kedi</b></gradient>"
+      - "<gray>Kod: </gray><aqua>:surprised_cat_3:</aqua> <dark_gray>|</dark_gray> <gray>Kategori: </gray><yellow>Kediler</yellow>"
+      - "<yellow>⭐ Veba Özel Çıkartma</yellow> <gray>(Tıkla ve Gönder)</gray>"
+  surprised_cat_4:
+    name: "<gradient:#FF9966:#FF5E62>Hayret İçinde Kedi</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Hayret İçinde Kedi</b></gradient>"
+      - "<gray>Kod: </gray><aqua>:surprised_cat_4:</aqua> <dark_gray>|</dark_gray> <gray>Kategori: </gray><yellow>Kediler</yellow>"
+      - "<yellow>⭐ Veba Özel Çıkartma</yellow> <gray>(Tıkla ve Gönder)</gray>"
+  blushing_cat_1:
+    name: "<gradient:#FF9966:#FF5E62>Utangaç Yavru Kedi</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Utangaç Yavru Kedi</b></gradient>"
+      - "<gray>Kod: </gray><aqua>:blushing_cat_1:</aqua> <dark_gray>|</dark_gray> <gray>Kategori: </gray><yellow>Kediler</yellow>"
+      - "<yellow>⭐ Veba Özel Çıkartma</yellow> <gray>(Tıkla ve Gönder)</gray>"
+  blushing_cat_2:
+    name: "<gradient:#FF9966:#FF5E62>Mahcup Kedi</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Mahcup Kedi</b></gradient>"
+      - "<gray>Kod: </gray><aqua>:blushing_cat_2:</aqua> <dark_gray>|</dark_gray> <gray>Kategori: </gray><yellow>Kediler</yellow>"
+      - "<yellow>⭐ Veba Özel Çıkartma</yellow> <gray>(Tıkla ve Gönder)</gray>"
+  bouquet_cat:
+    name: "<gradient:#FF9966:#FF5E62>Çiçek Veren Kedi</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Çiçek Veren Kedi</b></gradient>"
+      - "<gray>Kod: </gray><aqua>:bouquet_cat:</aqua> <dark_gray>|</dark_gray> <gray>Kategori: </gray><yellow>Kediler</yellow>"
+      - "<yellow>⭐ Veba Özel Çıkartma</yellow> <gray>(Tıkla ve Gönder)</gray>"
+  peeking_cat:
+    name: "<gradient:#FF9966:#FF5E62>Köşeden Bakan Kedi</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Köşeden Bakan Kedi</b></gradient>"
+      - "<gray>Kod: </gray><aqua>:peeking_cat:</aqua> <dark_gray>|</dark_gray> <gray>Kategori: </gray><yellow>Kediler</yellow>"
+      - "<yellow>⭐ Veba Özel Çıkartma</yellow> <gray>(Tıkla ve Gönder)</gray>"
+  diplomat_cat:
+    name: "<gradient:#FF9966:#FF5E62>Beyefendi Diplomat Kedi</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Beyefendi Diplomat Kedi</b></gradient>"
+      - "<gray>Kod: </gray><aqua>:diplomat_cat:</aqua> <dark_gray>|</dark_gray> <gray>Kategori: </gray><yellow>Kediler</yellow>"
+      - "<yellow>⭐ Veba Özel Çıkartma</yellow> <gray>(Tıkla ve Gönder)</gray>"
+  thinking_cat:
+    name: "<gradient:#FF9966:#FF5E62>Düşünür Kedi</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Düşünür Kedi</b></gradient>"
+      - "<gray>Kod: </gray><aqua>:thinking_cat:</aqua> <dark_gray>|</dark_gray> <gray>Kategori: </gray><yellow>Kediler</yellow>"
+      - "<yellow>⭐ Veba Özel Çıkartma</yellow> <gray>(Tıkla ve Gönder)</gray>"
+  red_cat:
+    name: "<gradient:#FF9966:#FF5E62>Ateşli Kızıl Kedi</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Ateşli Kızıl Kedi</b></gradient>"
+      - "<gray>Kod: </gray><aqua>:red_cat:</aqua> <dark_gray>|</dark_gray> <gray>Kategori: </gray><yellow>Kediler</yellow>"
+      - "<yellow>⭐ Veba Özel Çıkartma</yellow> <gray>(Tıkla ve Gönder)</gray>"
+  glance_cat:
+    name: "<gradient:#FF9966:#FF5E62>Yan Bakış Kedi</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Yan Bakış Kedi</b></gradient>"
+      - "<gray>Kod: </gray><aqua>:glance_cat:</aqua> <dark_gray>|</dark_gray> <gray>Kategori: </gray><yellow>Kediler</yellow>"
+      - "<yellow>⭐ Veba Özel Çıkartma</yellow> <gray>(Tıkla ve Gönder)</gray>"
+  waking_cat:
+    name: "<gradient:#FF9966:#FF5E62>Uykucu Kedi</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Uykucu Kedi</b></gradient>"
+      - "<gray>Kod: </gray><aqua>:waking_cat:</aqua> <dark_gray>|</dark_gray> <gray>Kategori: </gray><yellow>Kediler</yellow>"
+      - "<yellow>⭐ Veba Özel Çıkartma</yellow> <gray>(Tıkla ve Gönder)</gray>"
+  xs_cat:
+    name: "<gradient:#FF9966:#FF5E62>Mini Minnak Kedi</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Mini Minnak Kedi</b></gradient>"
+      - "<gray>Kod: </gray><aqua>:xs_cat:</aqua> <dark_gray>|</dark_gray> <gray>Kategori: </gray><yellow>Kediler</yellow>"
+      - "<yellow>⭐ Veba Özel Çıkartma</yellow> <gray>(Tıkla ve Gönder)</gray>"
+  screaming_cat:
+    name: "<gradient:#FF9966:#FF5E62>Çığlık Atan Kedi</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>Çığlık Atan Kedi</b></gradient>"
+      - "<gray>Kod: </gray><aqua>:screaming_cat:</aqua> <dark_gray>|</dark_gray> <gray>Kategori: </gray><yellow>Kediler</yellow>"
+      - "<yellow>⭐ Veba Özel Çıkartma</yellow> <gray>(Tıkla ve Gönder)</gray>"
+  staring_dog:
+    name: "<gradient:#4E65FF:#92EFFD>Dik Dik Bakan Köpek</gradient>"
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>Dik Dik Bakan Köpek</b></gradient>"
+      - "<gray>Kod: </gray><aqua>:staring_dog:</aqua> <dark_gray>|</dark_gray> <gray>Kategori: </gray><yellow>Köpekler</yellow>"
+      - "<yellow>⭐ Veba Özel Çıkartma</yellow> <gray>(Tıkla ve Gönder)</gray>"
+  biting_dog:
+    name: "<gradient:#4E65FF:#92EFFD>Isıran Köpek</gradient>"
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>Isıran Köpek</b></gradient>"
+      - "<gray>Kod: </gray><aqua>:biting_dog:</aqua> <dark_gray>|</dark_gray> <gray>Kategori: </gray><yellow>Köpekler</yellow>"
+      - "<yellow>⭐ Veba Özel Çıkartma</yellow> <gray>(Tıkla ve Gönder)</gray>"
+  calling_dog:
+    name: "<gradient:#4E65FF:#92EFFD>Telefonda Konuşan Köpek</gradient>"
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>Telefonda Konuşan Köpek</b></gradient>"
+      - "<gray>Kod: </gray><aqua>:calling_dog:</aqua> <dark_gray>|</dark_gray> <gray>Kategori: </gray><yellow>Köpekler</yellow>"
+      - "<yellow>⭐ Veba Özel Çıkartma</yellow> <gray>(Tıkla ve Gönder)</gray>"
+  halay_dog:
+    name: "<gradient:#4E65FF:#92EFFD>Halay Çeken Köpek</gradient>"
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>Halay Çeken Köpek</b></gradient>"
+      - "<gray>Kod: </gray><aqua>:halay_dog:</aqua> <dark_gray>|</dark_gray> <gray>Kategori: </gray><yellow>Köpekler</yellow>"
+      - "<yellow>⭐ Veba Özel Çıkartma</yellow> <gray>(Tıkla ve Gönder)</gray>"
+  scared_dog:
+    name: "<gradient:#4E65FF:#92EFFD>Korkmuş Yavru Köpek</gradient>"
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>Korkmuş Yavru Köpek</b></gradient>"
+      - "<gray>Kod: </gray><aqua>:scared_dog:</aqua> <dark_gray>|</dark_gray> <gray>Kategori: </gray><yellow>Köpekler</yellow>"
+      - "<yellow>⭐ Veba Özel Çıkartma</yellow> <gray>(Tıkla ve Gönder)</gray>"
+  maddening_dog:
+    name: "<gradient:#4E65FF:#92EFFD>Çıldırtan Köpek</gradient>"
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>Çıldırtan Köpek</b></gradient>"
+      - "<gray>Kod: </gray><aqua>:maddening_dog:</aqua> <dark_gray>|</dark_gray> <gray>Kategori: </gray><yellow>Köpekler</yellow>"
+      - "<yellow>⭐ Veba Özel Çıkartma</yellow> <gray>(Tıkla ve Gönder)</gray>"
+  angry_dog_1:
+    name: "<gradient:#4E65FF:#92EFFD>Hırlayan Köpek</gradient>"
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>Hırlayan Köpek</b></gradient>"
+      - "<gray>Kod: </gray><aqua>:angry_dog_1:</aqua> <dark_gray>|</dark_gray> <gray>Kategori: </gray><yellow>Köpekler</yellow>"
+      - "<yellow>⭐ Veba Özel Çıkartma</yellow> <gray>(Tıkla ve Gönder)</gray>"
+  angry_dog_2:
+    name: "<gradient:#4E65FF:#92EFFD>Diş Gösteren Köpek</gradient>"
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>Diş Gösteren Köpek</b></gradient>"
+      - "<gray>Kod: </gray><aqua>:angry_dog_2:</aqua> <dark_gray>|</dark_gray> <gray>Kategori: </gray><yellow>Köpekler</yellow>"
+      - "<yellow>⭐ Veba Özel Çıkartma</yellow> <gray>(Tıkla ve Gönder)</gray>"
+  blushing_dog:
+    name: "<gradient:#4E65FF:#92EFFD>Yanakları Kızaran Köpek</gradient>"
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>Yanakları Kızaran Köpek</b></gradient>"
+      - "<gray>Kod: </gray><aqua>:blushing_dog:</aqua> <dark_gray>|</dark_gray> <gray>Kategori: </gray><yellow>Köpekler</yellow>"
+      - "<yellow>⭐ Veba Özel Çıkartma</yellow> <gray>(Tıkla ve Gönder)</gray>"
+  sad_dog_1:
+    name: "<gradient:#4E65FF:#92EFFD>Masum Bakan Üzgün Köpek</gradient>"
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>Masum Bakan Üzgün Köpek</b></gradient>"
+      - "<gray>Kod: </gray><aqua>:sad_dog_1:</aqua> <dark_gray>|</dark_gray> <gray>Kategori: </gray><yellow>Köpekler</yellow>"
+      - "<yellow>⭐ Veba Özel Çıkartma</yellow> <gray>(Tıkla ve Gönder)</gray>"
+  sad_dog_2:
+    name: "<gradient:#4E65FF:#92EFFD>Kalbi Kırık Köpek</gradient>"
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>Kalbi Kırık Köpek</b></gradient>"
+      - "<gray>Kod: </gray><aqua>:sad_dog_2:</aqua> <dark_gray>|</dark_gray> <gray>Kategori: </gray><yellow>Köpekler</yellow>"
+      - "<yellow>⭐ Veba Özel Çıkartma</yellow> <gray>(Tıkla ve Gönder)</gray>"
+  surprised_dog_1:
+    name: "<gradient:#4E65FF:#92EFFD>Anlam Veremeyen Köpek</gradient>"
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>Anlam Veremeyen Köpek</b></gradient>"
+      - "<gray>Kod: </gray><aqua>:surprised_dog_1:</aqua> <dark_gray>|</dark_gray> <gray>Kategori: </gray><yellow>Köpekler</yellow>"
+      - "<yellow>⭐ Veba Özel Çıkartma</yellow> <gray>(Tıkla ve Gönder)</gray>"
+  surprised_dog_2:
+    name: "<gradient:#4E65FF:#92EFFD>Donakalmış Köpek</gradient>"
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>Donakalmış Köpek</b></gradient>"
+      - "<gray>Kod: </gray><aqua>:surprised_dog_2:</aqua> <dark_gray>|</dark_gray> <gray>Kategori: </gray><yellow>Köpekler</yellow>"
+      - "<yellow>⭐ Veba Özel Çıkartma</yellow> <gray>(Tıkla ve Gönder)</gray>"
+  surprised_dog_3:
+    name: "<gradient:#4E65FF:#92EFFD>Gözleri Açılmış Köpek</gradient>"
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>Gözleri Açılmış Köpek</b></gradient>"
+      - "<gray>Kod: </gray><aqua>:surprised_dog_3:</aqua> <dark_gray>|</dark_gray> <gray>Kategori: </gray><yellow>Köpekler</yellow>"
+      - "<yellow>⭐ Veba Özel Çıkartma</yellow> <gray>(Tıkla ve Gönder)</gray>"
+  surprised_dog_4:
+    name: "<gradient:#4E65FF:#92EFFD>İrkilmiş Köpek</gradient>"
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>İrkilmiş Köpek</b></gradient>"
+      - "<gray>Kod: </gray><aqua>:surprised_dog_4:</aqua> <dark_gray>|</dark_gray> <gray>Kategori: </gray><yellow>Köpekler</yellow>"
+      - "<yellow>⭐ Veba Özel Çıkartma</yellow> <gray>(Tıkla ve Gönder)</gray>"
+  surprised_dog_5:
+    name: "<gradient:#4E65FF:#92EFFD>Ağzı Açık Kalan Köpek</gradient>"
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>Ağzı Açık Kalan Köpek</b></gradient>"
+      - "<gray>Kod: </gray><aqua>:surprised_dog_5:</aqua> <dark_gray>|</dark_gray> <gray>Kategori: </gray><yellow>Köpekler</yellow>"
+      - "<yellow>⭐ Veba Özel Çıkartma</yellow> <gray>(Tıkla ve Gönder)</gray>"
+  surprised_dog_6:
+    name: "<gradient:#4E65FF:#92EFFD>Afallamış Köpek</gradient>"
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>Afallamış Köpek</b></gradient>"
+      - "<gray>Kod: </gray><aqua>:surprised_dog_6:</aqua> <dark_gray>|</dark_gray> <gray>Kategori: </gray><yellow>Köpekler</yellow>"
+      - "<yellow>⭐ Veba Özel Çıkartma</yellow> <gray>(Tıkla ve Gönder)</gray>"
+  enik:
+    name: "<gradient:#FF758C:#FF7EB3>Sevimli Enik</gradient>"
+    hover-text:
+      - "<gradient:#FF758C:#FF7EB3><b>Sevimli Enik</b></gradient>"
+      - "<gray>Kod: </gray><aqua>:enik:</aqua> <dark_gray>|</dark_gray> <gray>Kategori: </gray><yellow>Enik & Enike</yellow>"
+      - "<yellow>⭐ Veba Özel Çıkartma</yellow> <gray>(Tıkla ve Gönder)</gray>"
+  enike:
+    name: "<gradient:#FF758C:#FF7EB3>Güzel Enike</gradient>"
+    hover-text:
+      - "<gradient:#FF758C:#FF7EB3><b>Güzel Enike</b></gradient>"
+      - "<gray>Kod: </gray><aqua>:enike:</aqua> <dark_gray>|</dark_gray> <gray>Kategori: </gray><yellow>Enik & Enike</yellow>"
+      - "<yellow>⭐ Veba Özel Çıkartma</yellow> <gray>(Tıkla ve Gönder)</gray>"
+  enik_ve_enike:
+    name: "<gradient:#FF758C:#FF7EB3>Enik ve Enike Aşkı</gradient>"
+    hover-text:
+      - "<gradient:#FF758C:#FF7EB3><b>Enik ve Enike Aşkı</b></gradient>"
+      - "<gray>Kod: </gray><aqua>:enik_ve_enike:</aqua> <dark_gray>|</dark_gray> <gray>Kategori: </gray><yellow>Enik & Enike</yellow>"
+      - "<yellow>⭐ Veba Özel Çıkartma</yellow> <gray>(Tıkla ve Gönder)</gray>"
+  enik_ve_enike_nisan:
+    name: "<gradient:#FF758C:#FF7EB3>Enik ve Enike Nişanı</gradient>"
+    hover-text:
+      - "<gradient:#FF758C:#FF7EB3><b>Enik ve Enike Nişanı</b></gradient>"
+      - "<gray>Kod: </gray><aqua>:enik_ve_enike_nisan:</aqua> <dark_gray>|</dark_gray> <gray>Kategori: </gray><yellow>Enik & Enike</yellow>"
+      - "<yellow>⭐ Veba Özel Çıkartma</yellow> <gray>(Tıkla ve Gönder)</gray>"
+  enik_ve_enike_cocuk:
+    name: "<gradient:#FF758C:#FF7EB3>Enik ve Enike Bebeği</gradient>"
+    hover-text:
+      - "<gradient:#FF758C:#FF7EB3><b>Enik ve Enike Bebeği</b></gradient>"
+      - "<gray>Kod: </gray><aqua>:enik_ve_enike_cocuk:</aqua> <dark_gray>|</dark_gray> <gray>Kategori: </gray><yellow>Enik & Enike</yellow>"
+      - "<yellow>⭐ Veba Özel Çıkartma</yellow> <gray>(Tıkla ve Gönder)</gray>"
+  enik_ve_enike_cocuklar:
+    name: "<gradient:#FF758C:#FF7EB3>Enik ve Enike Mutlu Ailesi</gradient>"
+    hover-text:
+      - "<gradient:#FF758C:#FF7EB3><b>Enik ve Enike Mutlu Ailesi</b></gradient>"
+      - "<gray>Kod: </gray><aqua>:enik_ve_enike_cocuklar:</aqua> <dark_gray>|</dark_gray> <gray>Kategori: </gray><yellow>Enik & Enike</yellow>"
+      - "<yellow>⭐ Veba Özel Çıkartma</yellow> <gray>(Tıkla ve Gönder)</gray>"
+  patrick:
+    name: "<gradient:#FAD961:#F76B1C>Patrick Yıldız</gradient>"
+    hover-text:
+      - "<gradient:#FAD961:#F76B1C><b>Patrick Yıldız</b></gradient>"
+      - "<gray>Kod: </gray><aqua>:patrick:</aqua> <dark_gray>|</dark_gray> <gray>Kategori: </gray><yellow>Özel & Memeler</yellow>"
+      - "<yellow>⭐ Veba Özel Çıkartma</yellow> <gray>(Tıkla ve Gönder)</gray>"
+  flirty_bee:
+    name: "<gradient:#FAD961:#F76B1C>İşveli Bal Arısı</gradient>"
+    hover-text:
+      - "<gradient:#FAD961:#F76B1C><b>İşveli Bal Arısı</b></gradient>"
+      - "<gray>Kod: </gray><aqua>:flirty_bee:</aqua> <dark_gray>|</dark_gray> <gray>Kategori: </gray><yellow>Özel & Memeler</yellow>"
+      - "<yellow>⭐ Veba Özel Çıkartma</yellow> <gray>(Tıkla ve Gönder)</gray>"
+  lashed_bee:
+    name: "<gradient:#FAD961:#F76B1C>Kirpikli Süslü Arı</gradient>"
+    hover-text:
+      - "<gradient:#FAD961:#F76B1C><b>Kirpikli Süslü Arı</b></gradient>"
+      - "<gray>Kod: </gray><aqua>:lashed_bee:</aqua> <dark_gray>|</dark_gray> <gray>Kategori: </gray><yellow>Özel & Memeler</yellow>"
+      - "<yellow>⭐ Veba Özel Çıkartma</yellow> <gray>(Tıkla ve Gönder)</gray>"
+  aykut_fan:
+    name: "<gradient:#FAD961:#F76B1C>Aykut Pervane Aşkı</gradient>"
+    hover-text:
+      - "<gradient:#FAD961:#F76B1C><b>Aykut Pervane Aşkı</b></gradient>"
+      - "<gray>Kod: </gray><aqua>:aykut_fan:</aqua> <dark_gray>|</dark_gray> <gray>Kategori: </gray><yellow>Özel & Memeler</yellow>"
+      - "<yellow>⭐ Veba Özel Çıkartma</yellow> <gray>(Tıkla ve Gönder)</gray>"
+  hamster_myshyla:
+    name: "<gradient:#FAD961:#F76B1C>Tombul Hamster Myshyla</gradient>"
+    hover-text:
+      - "<gradient:#FAD961:#F76B1C><b>Tombul Hamster Myshyla</b></gradient>"
+      - "<gray>Kod: </gray><aqua>:hamster_myshyla:</aqua> <dark_gray>|</dark_gray> <gray>Kategori: </gray><yellow>Özel & Memeler</yellow>"
+      - "<yellow>⭐ Veba Özel Çıkartma</yellow> <gray>(Tıkla ve Gönder)</gray>"
+  theodore:
+    name: "<gradient:#FAD961:#F76B1C>Bilge Theodore</gradient>"
+    hover-text:
+      - "<gradient:#FAD961:#F76B1C><b>Bilge Theodore</b></gradient>"
+      - "<gray>Kod: </gray><aqua>:theodore:</aqua> <dark_gray>|</dark_gray> <gray>Kategori: </gray><yellow>Özel & Memeler</yellow>"
+      - "<yellow>⭐ Veba Özel Çıkartma</yellow> <gray>(Tıkla ve Gönder)</gray>"
+  off_mood:
+    name: "<gradient:#FAD961:#F76B1C>Bıkkın Of Çeken Karakter</gradient>"
+    hover-text:
+      - "<gradient:#FAD961:#F76B1C><b>Bıkkın Of Çeken Karakter</b></gradient>"
+      - "<gray>Kod: </gray><aqua>:off_mood:</aqua> <dark_gray>|</dark_gray> <gray>Kategori: </gray><yellow>Özel & Memeler</yellow>"
+      - "<yellow>⭐ Veba Özel Çıkartma</yellow> <gray>(Tıkla ve Gönder)</gray>"
+  angry_rage:
+    name: "<gradient:#FAD961:#F76B1C>Kudurmuş Öfke Modu</gradient>"
+    hover-text:
+      - "<gradient:#FAD961:#F76B1C><b>Kudurmuş Öfke Modu</b></gradient>"
+      - "<gray>Kod: </gray><aqua>:angry_rage:</aqua> <dark_gray>|</dark_gray> <gray>Kategori: </gray><yellow>Özel & Memeler</yellow>"
+      - "<yellow>⭐ Veba Özel Çıkartma</yellow> <gray>(Tıkla ve Gönder)</gray>"
+  blushing_1:
+    name: "<gradient:#FAD961:#F76B1C>Utangaç Kızarma</gradient>"
+    hover-text:
+      - "<gradient:#FAD961:#F76B1C><b>Utangaç Kızarma</b></gradient>"
+      - "<gray>Kod: </gray><aqua>:blushing_1:</aqua> <dark_gray>|</dark_gray> <gray>Kategori: </gray><yellow>Özel & Memeler</yellow>"
+      - "<yellow>⭐ Veba Özel Çıkartma</yellow> <gray>(Tıkla ve Gönder)</gray>"
+  blushing_2:
+    name: "<gradient:#FAD961:#F76B1C>Mahcup Sevimli Kızarma</gradient>"
+    hover-text:
+      - "<gradient:#FAD961:#F76B1C><b>Mahcup Sevimli Kızarma</b></gradient>"
+      - "<gray>Kod: </gray><aqua>:blushing_2:</aqua> <dark_gray>|</dark_gray> <gray>Kategori: </gray><yellow>Özel & Memeler</yellow>"
+      - "<yellow>⭐ Veba Özel Çıkartma</yellow> <gray>(Tıkla ve Gönder)</gray>"
+  inci_osurdu:
+    name: "<gradient:#FAD961:#F76B1C>İnci Klasik Meme</gradient>"
+    hover-text:
+      - "<gradient:#FAD961:#F76B1C><b>İnci Klasik Meme</b></gradient>"
+      - "<gray>Kod: </gray><aqua>:inci_osurdu:</aqua> <dark_gray>|</dark_gray> <gray>Kategori: </gray><yellow>Özel & Memeler</yellow>"
+      - "<yellow>⭐ Veba Özel Çıkartma</yellow> <gray>(Tıkla ve Gönder)</gray>"
+
+# Emoji Seçim Menüsü Arayüz Metinleri
+emoji-gui:
+  title: "<gradient:#FFE000:#799F0C><b>✦ Emojiler Kataloğu ✦</b></gradient>"
+  tab-all: "<gold><b>✦ Tüm Emojiler</b></gold>"
+  cat-lore:
+    - "<dark_gray>Kategori: <white>{category}</white></dark_gray>"
+    - "<yellow>Bu kategoriye göre filtrelemek için tıkla.</yellow>"
+  switch-stickers: "<gradient:#FF5555:#FFAA00><b>Çıkartmalara Geç ➔</b></gradient>"
+  switch-lore:
+    - "<gray>Tam boyutlu HD sohbet çıkartmalarını</gray>"
+    - "<gray>vitrin galerisinde inceleyin.</gray>"
+    - "<yellow>Geçiş yapmak için tıkla!</yellow>"
+  available: "<green>✔ Kullanılabilir</green>"
+  locked: "<red>✖ Kilitli (Yetki Gerekir)</red>"
+  click-suggest: "<yellow>Sol Tık: <gray>Sohbete kopyala / öner</gray></yellow>"
+  click-send: "<green>▶ Sol Tık: Sohbete Gönder</green>"
+  shift-send: "<aqua>▶ Shift + Sol Tık: Gönder (Açık Tut)</aqua>"
+  right-suggest: "<yellow>▶ Sağ Tık: Sohbete Ekle</yellow>"
+  suggest-hint: "<gray>(Sohbete eklemek için tıkla): </gray>"
+  suggest-button: "<yellow><click:suggest_command:'{code} '>[✏ Ekle]</click></yellow>"
+  previous-page: "<yellow>« Önceki Sayfa</yellow>"
+  next-page: "<yellow>Sonraki Sayfa »</yellow>"
+  page-info: "<gold>Sayfa {current} / {total}</gold>"
+  total-emojis: "<gray>Toplam {count} Emoji</gray>"
+  close: "<red>Menüyü Kapat</red>"
+
+# Emoji Komut Mesajları
+emoji-cmd:
+  only-players: "<red>Bu komut sadece oyuncular içindir!</red>"
+  search-usage: "<red>Kullanım: </red><yellow>/emoji ara <kelime></yellow>"
+  send-usage: "<red>Kullanım: </red><yellow>/emoji send <kod/id></yellow>"
+  search-no-match: "<red>Eşleşen emoji bulunamadı: </red><yellow>{query}</yellow>"
+  search-header: "<gradient:#FFE000:#799F0C><b>✦ Eşleşen Emojiler ({count}) ✦</b></gradient>"
+  search-click-hint: "<yellow>Sohbete kopyalamak için tıkla</yellow>"
+  list-header: "<gradient:#FFE000:#799F0C><b>✦ Toplam {count} Emoji Mevcut ✦</b></gradient>"
+  help-header: "<gradient:#FFE000:#799F0C><b>✦ VebaStickers & Emojiler ✦</b></gradient>"
+  help-gui: "<yellow>/emoji</yellow> <gray>- Etkileşimli emoji seçim menüsünü açar</gray>"
+  help-send: "<yellow>/emoji send <kod/id></yellow> <gray>- Emojiyi doğrudan sohbete gönderir</gray>"
+  help-search: "<yellow>/emoji ara <kelime></yellow> <gray>- İsme veya koda göre emoji arar</gray>"
+  help-list: "<yellow>/emoji liste</yellow> <gray>- Tüm emojileri tıklanabilir liste olarak döker</gray>"
+  help-cat: "<yellow>/emoji <kategori></yellow> <gray>- Doğrudan belirli bir kategoriyi açar</gray>"
+
+
+

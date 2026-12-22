@@ -1,0 +1,47 @@
+# Gradle & Build Output
+.gradle/
+build/
+bin/
+out/
+target/
+
+# IDE & Editor settings
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+
+# Local Test Server, Logs & Deployment Scripts
+test_server/
+deploy_to_vps.sh
+rcon_send.py
+start_test_server.sh
+test_server_start.bat
+*.log
+server_console.log
+*.env
+
+# Compiled / Packaged Artifacts & Local Asset Sources
+*.jar
+!gradle/wrapper/gradle-wrapper.jar
+*.zip
+*.mcpack
+Stickerlar/
+sample_resource_pack/
+bedrock_pack/
+modrinth/
+tools/
+
+# Local Workspace / Notes / Nested Repo Mirrors
+.agent/
+plans/
+github/
+sticker_system_deep_analysis.md
+__pycache__/
+*.pyc
+
+# System Files
+.DS_Store
+Thumbs.db

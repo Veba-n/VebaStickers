@@ -1,0 +1,2191 @@
+{
+  "providers": [
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/happy_cat.png",
+      "ascent": 8,
+      "height": 10,
+      "chars": [
+        "î"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/happy_cat.png",
+      "ascent": 7,
+      "height": 56,
+      "chars": [
+        "ï"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/happy_cat_2.png",
+      "ascent": 8,
+      "height": 10,
+      "chars": [
+        "î"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/happy_cat_2.png",
+      "ascent": 7,
+      "height": 56,
+      "chars": [
+        "ï"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/happy_cat_3.png",
+      "ascent": 8,
+      "height": 10,
+      "chars": [
+        "î"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/happy_cat_3.png",
+      "ascent": 7,
+      "height": 56,
+      "chars": [
+        "ï"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/happy_cat_4.png",
+      "ascent": 8,
+      "height": 10,
+      "chars": [
+        "î"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/happy_cat_4.png",
+      "ascent": 7,
+      "height": 56,
+      "chars": [
+        "ï"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/angry_cat.png",
+      "ascent": 8,
+      "height": 10,
+      "chars": [
+        "î"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/angry_cat.png",
+      "ascent": 7,
+      "height": 56,
+      "chars": [
+        "ï"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/angry_cat_2.png",
+      "ascent": 8,
+      "height": 10,
+      "chars": [
+        "î"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/angry_cat_2.png",
+      "ascent": 7,
+      "height": 56,
+      "chars": [
+        "ï"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/angry_cat_3.png",
+      "ascent": 8,
+      "height": 10,
+      "chars": [
+        "î"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/angry_cat_3.png",
+      "ascent": 7,
+      "height": 56,
+      "chars": [
+        "ï"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/angry_cat_4.png",
+      "ascent": 8,
+      "height": 10,
+      "chars": [
+        "î"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/angry_cat_4.png",
+      "ascent": 7,
+      "height": 56,
+      "chars": [
+        "ï"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/crying_cat_1.png",
+      "ascent": 8,
+      "height": 10,
+      "chars": [
+        "î"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/crying_cat_1.png",
+      "ascent": 7,
+      "height": 56,
+      "chars": [
+        "ï"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/crying_cat_2.png",
+      "ascent": 8,
+      "height": 10,
+      "chars": [
+        "î"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/crying_cat_2.png",
+      "ascent": 7,
+      "height": 56,
+      "chars": [
+        "ï"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/crying_cat_3.png",
+      "ascent": 8,
+      "height": 10,
+      "chars": [
+        "î"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/crying_cat_3.png",
+      "ascent": 7,
+      "height": 56,
+      "chars": [
+        "ï"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/love_cat_1.png",
+      "ascent": 8,
+      "height": 10,
+      "chars": [
+        "î"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/love_cat_1.png",
+      "ascent": 7,
+      "height": 56,
+      "chars": [
+        "ï"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/love_cat_2.png",
+      "ascent": 8,
+      "height": 10,
+      "chars": [
+        "î"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/love_cat_2.png",
+      "ascent": 7,
+      "height": 56,
+      "chars": [
+        "ï"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/love_cat_3.png",
+      "ascent": 8,
+      "height": 10,
+      "chars": [
+        "î"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/love_cat_3.png",
+      "ascent": 7,
+      "height": 56,
+      "chars": [
+        "ï"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/love_cat_4.png",
+      "ascent": 8,
+      "height": 10,
+      "chars": [
+        "î"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/love_cat_4.png",
+      "ascent": 7,
+      "height": 56,
+      "chars": [
+        "ï"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/love_cat_5.png",
+      "ascent": 8,
+      "height": 10,
+      "chars": [
+        "î"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/love_cat_5.png",
+      "ascent": 7,
+      "height": 56,
+      "chars": [
+        "ï"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/sad_cat_1.png",
+      "ascent": 8,
+      "height": 10,
+      "chars": [
+        "î"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/sad_cat_1.png",
+      "ascent": 7,
+      "height": 56,
+      "chars": [
+        "ï"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/sad_cat_2.png",
+      "ascent": 8,
+      "height": 10,
+      "chars": [
+        "î"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/sad_cat_2.png",
+      "ascent": 7,
+      "height": 56,
+      "chars": [
+        "ï"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/sad_cat_3.png",
+      "ascent": 8,
+      "height": 10,
+      "chars": [
+        "î"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/sad_cat_3.png",
+      "ascent": 7,
+      "height": 56,
+      "chars": [
+        "ï"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/sad_cat_4.png",
+      "ascent": 8,
+      "height": 10,
+      "chars": [
+        "î"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/sad_cat_4.png",
+      "ascent": 7,
+      "height": 56,
+      "chars": [
+        "ï"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/sad_cat_5.png",
+      "ascent": 8,
+      "height": 10,
+      "chars": [
+        "î"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/sad_cat_5.png",
+      "ascent": 7,
+      "height": 56,
+      "chars": [
+        "ï"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/sad_cat_6.png",
+      "ascent": 8,
+      "height": 10,
+      "chars": [
+        "î"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/sad_cat_6.png",
+      "ascent": 7,
+      "height": 56,
+      "chars": [
+        "ï"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/surprised_cat_1.png",
+      "ascent": 8,
+      "height": 10,
+      "chars": [
+        "î"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/surprised_cat_1.png",
+      "ascent": 7,
+      "height": 56,
+      "chars": [
+        "ï"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/surprised_cat_2.png",
+      "ascent": 8,
+      "height": 10,
+      "chars": [
+        "î"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/surprised_cat_2.png",
+      "ascent": 7,
+      "height": 56,
+      "chars": [
+        "ï"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/surprised_cat_3.png",
+      "ascent": 8,
+      "height": 10,
+      "chars": [
+        "î"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/surprised_cat_3.png",
+      "ascent": 7,
+      "height": 56,
+      "chars": [
+        "ï"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/surprised_cat_4.png",
+      "ascent": 8,
+      "height": 10,
+      "chars": [
+        "î"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/surprised_cat_4.png",
+      "ascent": 7,
+      "height": 56,
+      "chars": [
+        "ï"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/blushing_cat_1.png",
+      "ascent": 8,
+      "height": 10,
+      "chars": [
+        "î"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/blushing_cat_1.png",
+      "ascent": 7,
+      "height": 56,
+      "chars": [
+        "ï"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/blushing_cat_2.png",
+      "ascent": 8,
+      "height": 10,
+      "chars": [
+        "î "
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/blushing_cat_2.png",
+      "ascent": 7,
+      "height": 56,
+      "chars": [
+        "ï "
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/bouquet_cat.png",
+      "ascent": 8,
+      "height": 10,
+      "chars": [
+        "î¡"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/bouquet_cat.png",
+      "ascent": 7,
+      "height": 56,
+      "chars": [
+        "ï¡"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/peeking_cat.png",
+      "ascent": 8,
+      "height": 10,
+      "chars": [
+        "î¢"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/peeking_cat.png",
+      "ascent": 7,
+      "height": 56,
+      "chars": [
+        "ï¢"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/diplomat_cat.png",
+      "ascent": 8,
+      "height": 10,
+      "chars": [
+        "î£"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/diplomat_cat.png",
+      "ascent": 7,
+      "height": 56,
+      "chars": [
+        "ï£"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/thinking_cat.png",
+      "ascent": 8,
+      "height": 10,
+      "chars": [
+        "î¤"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/thinking_cat.png",
+      "ascent": 7,
+      "height": 56,
+      "chars": [
+        "ï¤"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/red_cat.png",
+      "ascent": 8,
+      "height": 10,
+      "chars": [
+        "î¦"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/red_cat.png",
+      "ascent": 7,
+      "height": 56,
+      "chars": [
+        "ï¦"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/glance_cat.png",
+      "ascent": 8,
+      "height": 10,
+      "chars": [
+        "î§"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/glance_cat.png",
+      "ascent": 7,
+      "height": 56,
+      "chars": [
+        "ï§"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/waking_cat.png",
+      "ascent": 8,
+      "height": 10,
+      "chars": [
+        "î¨"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/waking_cat.png",
+      "ascent": 7,
+      "height": 56,
+      "chars": [
+        "ï¨"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/xs_cat.png",
+      "ascent": 8,
+      "height": 10,
+      "chars": [
+        "î©"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/xs_cat.png",
+      "ascent": 7,
+      "height": 56,
+      "chars": [
+        "ï©"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/screaming_cat.png",
+      "ascent": 8,
+      "height": 10,
+      "chars": [
+        "îª"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/screaming_cat.png",
+      "ascent": 7,
+      "height": 56,
+      "chars": [
+        "ïª"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/staring_dog.png",
+      "ascent": 8,
+      "height": 10,
+      "chars": [
+        "î"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/staring_dog.png",
+      "ascent": 7,
+      "height": 56,
+      "chars": [
+        "ï"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/biting_dog.png",
+      "ascent": 8,
+      "height": 10,
+      "chars": [
+        "î"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/biting_dog.png",
+      "ascent": 7,
+      "height": 56,
+      "chars": [
+        "ï"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/calling_dog.png",
+      "ascent": 8,
+      "height": 10,
+      "chars": [
+        "î«"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/calling_dog.png",
+      "ascent": 7,
+      "height": 56,
+      "chars": [
+        "ï«"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/halay_dog.png",
+      "ascent": 8,
+      "height": 10,
+      "chars": [
+        "î¬"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/halay_dog.png",
+      "ascent": 7,
+      "height": 56,
+      "chars": [
+        "ï¬"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/scared_dog.png",
+      "ascent": 8,
+      "height": 10,
+      "chars": [
+        "î­"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/scared_dog.png",
+      "ascent": 7,
+      "height": 56,
+      "chars": [
+        "ï­"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/maddening_dog.png",
+      "ascent": 8,
+      "height": 10,
+      "chars": [
+        "î®"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/maddening_dog.png",
+      "ascent": 7,
+      "height": 56,
+      "chars": [
+        "ï®"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/angry_dog_1.png",
+      "ascent": 8,
+      "height": 10,
+      "chars": [
+        "î¯"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/angry_dog_1.png",
+      "ascent": 7,
+      "height": 56,
+      "chars": [
+        "ï¯"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/angry_dog_2.png",
+      "ascent": 8,
+      "height": 10,
+      "chars": [
+        "î°"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/angry_dog_2.png",
+      "ascent": 7,
+      "height": 56,
+      "chars": [
+        "ï°"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/blushing_dog.png",
+      "ascent": 8,
+      "height": 10,
+      "chars": [
+        "î±"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/blushing_dog.png",
+      "ascent": 7,
+      "height": 56,
+      "chars": [
+        "ï±"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/sad_dog_1.png",
+      "ascent": 8,
+      "height": 10,
+      "chars": [
+        "î²"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/sad_dog_1.png",
+      "ascent": 7,
+      "height": 56,
+      "chars": [
+        "ï²"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/sad_dog_2.png",
+      "ascent": 8,
+      "height": 10,
+      "chars": [
+        "î³"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/sad_dog_2.png",
+      "ascent": 7,
+      "height": 56,
+      "chars": [
+        "ï³"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/surprised_dog_1.png",
+      "ascent": 8,
+      "height": 10,
+      "chars": [
+        "î´"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/surprised_dog_1.png",
+      "ascent": 7,
+      "height": 56,
+      "chars": [
+        "ï´"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/surprised_dog_2.png",
+      "ascent": 8,
+      "height": 10,
+      "chars": [
+        "îµ"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/surprised_dog_2.png",
+      "ascent": 7,
+      "height": 56,
+      "chars": [
+        "ïµ"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/surprised_dog_3.png",
+      "ascent": 8,
+      "height": 10,
+      "chars": [
+        "î¶"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/surprised_dog_3.png",
+      "ascent": 7,
+      "height": 56,
+      "chars": [
+        "ï¶"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/surprised_dog_4.png",
+      "ascent": 8,
+      "height": 10,
+      "chars": [
+        "î·"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/surprised_dog_4.png",
+      "ascent": 7,
+      "height": 56,
+      "chars": [
+        "ï·"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/surprised_dog_5.png",
+      "ascent": 8,
+      "height": 10,
+      "chars": [
+        "î¸"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/surprised_dog_5.png",
+      "ascent": 7,
+      "height": 56,
+      "chars": [
+        "ï¸"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/surprised_dog_6.png",
+      "ascent": 8,
+      "height": 10,
+      "chars": [
+        "î¹"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/surprised_dog_6.png",
+      "ascent": 7,
+      "height": 56,
+      "chars": [
+        "ï¹"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/enik.png",
+      "ascent": 8,
+      "height": 10,
+      "chars": [
+        "îº"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/enik.png",
+      "ascent": 7,
+      "height": 56,
+      "chars": [
+        "ïº"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/enike.png",
+      "ascent": 8,
+      "height": 10,
+      "chars": [
+        "î»"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/enike.png",
+      "ascent": 7,
+      "height": 56,
+      "chars": [
+        "ï»"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/enik_ve_enike.png",
+      "ascent": 8,
+      "height": 10,
+      "chars": [
+        "î¼"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/enik_ve_enike.png",
+      "ascent": 7,
+      "height": 56,
+      "chars": [
+        "ï¼"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/enik_ve_enike_nisan.png",
+      "ascent": 8,
+      "height": 10,
+      "chars": [
+        "î½"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/enik_ve_enike_nisan.png",
+      "ascent": 7,
+      "height": 56,
+      "chars": [
+        "ï½"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/enik_ve_enike_cocuk.png",
+      "ascent": 8,
+      "height": 10,
+      "chars": [
+        "î¾"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/enik_ve_enike_cocuk.png",
+      "ascent": 7,
+      "height": 56,
+      "chars": [
+        "ï¾"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/enik_ve_enike_cocuklar.png",
+      "ascent": 8,
+      "height": 10,
+      "chars": [
+        "î¿"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/enik_ve_enike_cocuklar.png",
+      "ascent": 7,
+      "height": 56,
+      "chars": [
+        "ï¿"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/patrick.png",
+      "ascent": 8,
+      "height": 10,
+      "chars": [
+        "î"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/patrick.png",
+      "ascent": 7,
+      "height": 56,
+      "chars": [
+        "ï"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/flirty_bee.png",
+      "ascent": 8,
+      "height": 10,
+      "chars": [
+        "î"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/flirty_bee.png",
+      "ascent": 7,
+      "height": 56,
+      "chars": [
+        "ï"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/lashed_bee.png",
+      "ascent": 8,
+      "height": 10,
+      "chars": [
+        "î"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/lashed_bee.png",
+      "ascent": 7,
+      "height": 56,
+      "chars": [
+        "ï"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/aykut_fan.png",
+      "ascent": 8,
+      "height": 10,
+      "chars": [
+        "î"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/aykut_fan.png",
+      "ascent": 7,
+      "height": 56,
+      "chars": [
+        "ï"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/hamster_myshyla.png",
+      "ascent": 8,
+      "height": 10,
+      "chars": [
+        "î"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/hamster_myshyla.png",
+      "ascent": 7,
+      "height": 56,
+      "chars": [
+        "ï"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/theodore.png",
+      "ascent": 8,
+      "height": 10,
+      "chars": [
+        "î"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/theodore.png",
+      "ascent": 7,
+      "height": 56,
+      "chars": [
+        "ï"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/off_mood.png",
+      "ascent": 8,
+      "height": 10,
+      "chars": [
+        "î"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/off_mood.png",
+      "ascent": 7,
+      "height": 56,
+      "chars": [
+        "ï"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/angry_rage.png",
+      "ascent": 8,
+      "height": 10,
+      "chars": [
+        "î"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/angry_rage.png",
+      "ascent": 7,
+      "height": 56,
+      "chars": [
+        "ï"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/blushing_1.png",
+      "ascent": 8,
+      "height": 10,
+      "chars": [
+        "î"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/blushing_1.png",
+      "ascent": 7,
+      "height": 56,
+      "chars": [
+        "ï"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/blushing_2.png",
+      "ascent": 8,
+      "height": 10,
+      "chars": [
+        "î"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/blushing_2.png",
+      "ascent": 7,
+      "height": 56,
+      "chars": [
+        "ï"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/inci_osurdu.png",
+      "ascent": 8,
+      "height": 10,
+      "chars": [
+        "î"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/inci_osurdu.png",
+      "ascent": 7,
+      "height": 56,
+      "chars": [
+        "ï"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/smile.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/grin.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/laugh.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/joy.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/sob.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/thinking.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/clown.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/cool.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/sunglasses.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/angry.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/wink.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/pleading.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/flushed.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/sleepy.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/screaming.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/partying.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/fire.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/heart.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/broken_heart.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/sparkles.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/100.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/skull.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/check.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/cross.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/star.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/warning.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/eyes.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/thumbsup.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/thumbsdown.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/clap.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/pray.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/rocket.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/diamond.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/emerald.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/netherite.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/gold.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/sword.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/pickaxe.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/bow.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/shield.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/totem.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/golden_apple.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/creeper.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/heart_pixel.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/half_heart.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/xp_bottle.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/ender_pearl.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/pepe_kek.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/pepe_sad.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/pepe_clap.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/gigachad.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/cat_vibe.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/doge.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/popcat.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/rip.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/gg.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/f.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/ez.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/sus.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/crown.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/vip.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/mod.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/admin.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/coin.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/trophy.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/verified.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/arrow_right.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/arrow_left.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/arrow_up.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/lightning.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/music.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/bell.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/pog.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/hype.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/amogus.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/stonks.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/notstonks.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/salute.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/toxic.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/lmao.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/elytra.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/mace.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/tnt.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/dragon.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/shulker.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/bed.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/owner.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/mvp.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/media.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/gem.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/shield_badge.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/coffee.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/tada.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/money.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/target.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/ping.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/checkmark_double.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/infinity.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/question.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/exclamation.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stickers/loading.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": [
+        ""
+      ]
+    }
+  ]
+}

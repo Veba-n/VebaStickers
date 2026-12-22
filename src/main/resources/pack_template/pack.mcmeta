@@ -1,0 +1,12 @@
+{
+  "pack": {
+    "pack_format": 64,
+    "supported_formats": {
+      "min_inclusive": 3,
+      "max_inclusive": 64
+    },
+    "min_format": [3, 0],
+    "max_format": [99, 0],
+    "description": "§d§lVebaStickers §7- Universal HD Pack (1.12.x - 26.x+)"
+  }
+}

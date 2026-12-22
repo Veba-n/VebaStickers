@@ -1,0 +1,448 @@
+# ================================================================
+#               VebaStickers - Configuration File
+#                          v2.0.0
+# ================================================================
+
+# Plugin chat prefix (Supports MiniMessage gradient & hex colors)
+prefix: "<gradient:#FF5555:#FFAA00><b>[VebaSticker]</b></gradient> <gray>»</gray> "
+
+# Language & Internationalization (i18n Multi-Language)
+# Server default language code (en, tr, zh, ja, ko, ru, de, es, fr, it, pt)
+language: "en"
+# Allow players to select their own language via /sticker lang or client locale auto-detection?
+per-player-language: true
+
+# Chat & Sticker Gameplay Settings
+settings:
+  # Maximum number of stickers permitted in a single chat message (Spam prevention)
+  max-stickers-per-message: 3
+  
+  # Maximum number of inline emojis permitted in a single chat message
+  max-emojis-per-message: 10
+  
+  # Cooldown between sending stickers (in seconds)
+  # Players with 'sticker.bypass.cooldown' permission bypass this restriction.
+  cooldown-seconds: 3.0
+  
+  # Automatically convert :sticker_code: syntax in chat into stickers?
+  inline-stickers-enabled: true
+  
+  # Enable dynamic tab completion for :emoji: and :sticker: codes in chat and commands?
+  # When true, typing ':' triggers instant client suggestions with icon & name previews.
+  tab-completion-enabled: true
+  
+  # Show detailed rich tooltip information when hovering over stickers in chat?
+  hover-tooltip-enabled: true
+  
+  # Action triggered when clicking a sticker in chat (SUGGEST_COMMAND, RUN_COMMAND, NONE)
+  click-action: "SUGGEST_COMMAND"
+
+# Automatic Emoji & Quick Code Replacements
+# Automatically translates standard text emoticons into their corresponding emoji/sticker codes.
+auto-replacements:
+  enabled: true
+  map:
+    ":)": ":smile:"
+    ":D": ":laugh:"
+    "<3": ":heart:"
+    "</3": ":broken_heart:"
+    ";)": ":wink:"
+    ":(": ":sob:"
+    "B)": ":cool:"
+    "xD": ":laugh:"
+    ":fire:": ":fire:"
+    ":skull:": ":skull:"
+    ":star:": ":star:"
+    ":gg:": ":gg:"
+    ":rip:": ":rip:"
+
+# Audio Feedback Effects
+sound:
+  enabled: true
+  # Minecraft sound effect identifier (e.g., block.note_block.chime, entity.player.levelup, ui.button.click)
+  name: "block.note_block.chime"
+  volume: 1.0
+  pitch: 1.6
+
+# ================================================================
+#        Built-in Micro Web Server & Pack Delivery
+# ================================================================
+# The plugin includes an embedded HTTP server to serve the resource
+# pack directly to connecting clients without external web servers.
+#
+# DEPLOYMENT SCENARIOS:
+#
+#   1. DIRECT (default) — Plugin opens port 8085 on the server:
+#      http-server.enabled: true
+#      http-server.host: auto
+#      → Players get: http://YOUR_IP:8085/pack.zip
+#
+#   2. CUSTOM DOMAIN (no proxy) — Use your domain with the port:
+#      http-server.host: mc.myserver.com
+#      → Players get: http://mc.myserver.com:8085/pack.zip
+#
+#   3. NGINX REVERSE PROXY — Serve on port 80/443 via nginx:
+#      http-server.public-url: https://pack.myserver.com
+#      → Players get: https://pack.myserver.com/pack.zip
+#      → Nginx config: proxy_pass http://localhost:8085;
+#
+#   4. PORT UNAVAILABLE — Can't open extra ports (shared hosting):
+#      The plugin automatically falls back to writing the pack URL
+#      into server.properties so Minecraft handles it natively.
+#      Set pack-delivery.fallback-url to your pack hosted elsewhere.
+#
+#   5. EXTERNAL CDN — Pack hosted on GitHub/CloudFlare/etc:
+#      http-server.enabled: false
+#      pack-delivery.fallback-url: https://cdn.example.com/pack.zip
+#
+http-server:
+  enabled: true
+  port: 8085
+  # IP or hostname of the server. Set to 'auto' to detect automatically.
+  # For domain access: set to your domain (e.g. "mc.myserver.com")
+  host: "auto"
+  # Full public base URL (for nginx/caddy reverse proxy with SSL).
+  # When set, this overrides host+port for all pack URL generation.
+  # Example: "https://pack.myserver.com" or "https://mc.myserver.com/stickers"
+  # Leave empty to use host:port directly.
+  public-url: ""
+  # Rate limiting — max requests per IP per minute (DDoS protection)
+  rate-limit: 30
+  # HTTP Range request support (allows resuming interrupted downloads)
+  range-requests: true
+
+# Pack Delivery Strategy
+# Controls how the resource pack reaches players when the internal
+# HTTP server cannot start (e.g. port blocked by hosting provider).
+pack-delivery:
+  # AUTO: Try HTTP → server.properties → external URL (recommended)
+  # HTTP: Only use internal HTTP server
+  # SERVER_PROPERTIES: Only use server.properties native mechanism
+  # EXTERNAL: Only use fallback-url
+  strategy: "AUTO"
+  # When HTTP server fails, write pack URL into server.properties?
+  # Requires a server restart to take effect.
+  fallback-to-server-properties: true
+  # External fallback URL (CDN, GitHub Releases, or any direct download link)
+  # Used when both HTTP server and server.properties fallback are unavailable.
+  fallback-url: ""
+
+# Resource Pack Management
+# Prompts players upon login to download and apply the custom sticker resource pack.
+resource-pack:
+  # Send resource pack prompt automatically when player joins?
+  send-on-join: true
+  # Direct download URL. When internal http-server is enabled, leave empty for auto-generation.
+  url: ""
+  # SHA-1 hash of the resource pack. Leave empty to automatically calculate on startup.
+  sha1-hash: ""
+  # Screen prompt message displayed to joining players
+  prompt-message: "<gold><b>✦ Veba Stickers Pack ✦</b></gold><newline><gray>Please accept the resource pack to view HD animated chat stickers and emojis.</gray>"
+  # Enforce mandatory pack? (If true, players who decline may be disconnected)
+  force-pack: false
+
+# GUI (Inventory Menu) Settings
+gui:
+  title: "<gold><b>✦ Sticker Collection ✦</b></gold>"
+  size: 54 # 6 rows
+  show-locked-stickers: true
+  locked-item-material: "GRAY_DYE"
+
+# ================================================================
+#                    Menu Shortcut Settings
+# ================================================================
+shortcuts:
+  # Enable interactive menu shortcuts?
+  enabled: true
+  # Java Edition: Open sticker catalog when double-tapping 'F' (Swap Hand) with empty hands?
+  java-double-f: true
+  # Java Edition: Open sticker catalog when Shift + F is pressed with empty hand?
+  java-shift-f: true
+  # Bedrock / Mobile: Open touch menu when tapping the Emote button at the top of the screen?
+  bedrock-emote-button: true
+
+# ================================================================
+#               Floating Hologram Head Stickers (3D Visual)
+# ================================================================
+floating-stickers:
+  # Spawn a smooth floating hologram sticker above player's head when sending in chat?
+  enabled: true
+  # Hologram engine type:
+  #   ARMOR_STAND  - (Recommended) Ultra-stable, 100% universal from 1.12 to 1.21.4+.
+  #                  Equips custom sticker model on an invisible marker armor stand.
+  #                  Visible to BOTH Java and Bedrock (Geyser) players!
+  #   TEXT_DISPLAY - Modern 1.19.4+ Java display entity (Java-only).
+  #   AUTO         - Uses ARMOR_STAND for universal Java+Bedrock support.
+  type: "ARMOR_STAND"
+  # Display duration in ticks (20 ticks = 1 second, 70 ticks = 3.5s)
+  duration-ticks: 70
+  # Hologram scale for TextDisplay mode
+  scale: 2.2
+  # Vertical height offset above player feet (2.15m = just above helmet)
+  height-offset: 2.15
+  # Hide the hologram from the player who sent the sticker? (prevents obstructing own view)
+  hide-from-sender: true
+  # Enable Bedrock chat tap inspection (opens rich sticker modal form on touch/click)
+  bedrock-click-inspect: true
+
+# ================================================================
+#                  Sticker Economy & Shop Settings
+# ================================================================
+economy:
+  # Enable Vault and PlayerPoints economy shop integration?
+  enabled: true
+  # Default fallback price if a sticker does not specify its own price (0 = not purchasable by default)
+  default-sticker-price: 0.0
+  # Default pack unlock price (0 = free / permission-based)
+  default-pack-price: 0.0
+  # Built-in fallback balance & points for servers without Vault/PlayerPoints
+  starting-balance: 0.0
+  starting-points: 0
+
+# ================================================================
+#                      Performance Settings
+# ================================================================
+performance:
+  # Generate pack assets on a background thread? (prevents server lag)
+  async-pack-generation: true
+  # Only rebuild changed textures? (much faster for large sticker sets)
+  incremental-build: true
+
+# ================================================================
+#                      bStats Metrics
+# ================================================================
+metrics:
+  # Enable anonymous plugin usage statistics via bStats?
+  # Public dashboard: https://bstats.org/plugin/bukkit/VebaStickers/34438
+  enabled: true
+
+# ================================================================
+#             Auto-Update Checker & 1-Click Downloader
+# ================================================================
+updates:
+  # Check for new releases on GitHub automatically?
+  check-updates: true
+  # Target GitHub repository in format "owner/repo"
+  github-repo: "Veba-n/VebaStickers"
+  # Notify operators and admins in chat upon server join when an update is available?
+  notify-admins: true
+
+# ================================================================
+#                 Discord Webhook Integration (No Bots!)
+# ================================================================
+# Live Discord Chat, Sticker & Emoji Mirroring:
+# Mirrors in-game chat, stickers, and emojis directly to your Discord channel
+# using realistic 3D player head avatars and high-resolution sticker embeds.
+# No bot tokens required! Zero TPS impact (fully asynchronous background worker).
+discord:
+  webhook:
+    # Master switch to enable/disable all Discord Webhook features
+    enabled: false
+    # Primary Discord Webhook URL for chat and stickers (Discord Channel -> Integrations -> Webhooks)
+    url: ""
+    # Optional secondary Webhook URL for server events (joins, quits, deaths, advancements, server start/stop).
+    # If left empty, all messages will use the primary 'url'.
+    events-url: ""
+    # Default bot username when sending system/server announcements
+    bot-name: "Server Notification"
+    # Bot avatar URL for system/server announcements (if left empty, Steve avatar is used)
+    bot-avatar-url: ""
+    # Player 3D Head Avatar provider: MC_HEADS, CRAVATAR, MINOTAR, VISAGE, or CUSTOM
+    avatar-provider: "MC_HEADS"
+    # Custom avatar URL template (if avatar-provider is CUSTOM or default template is overridden)
+    # Supported placeholders: {uuid} (dashless UUID), {name} (player username)
+    avatar-url: "https://mc-heads.net/avatar/{uuid}/128.png"
+    # Forwarding mode: ALL_CHAT, STICKERS_AND_EMOJIS, or STICKERS_ONLY
+    mode: "ALL_CHAT"
+
+    # Network, Queue & Rate-Limit Performance Guard
+    performance:
+      # Worker dispatch delay in milliseconds (prevents Discord HTTP 429 Too Many Requests)
+      rate-limit-delay-ms: 250
+      # Maximum pending message queue capacity
+      queue-capacity: 500
+      # HTTP connection timeout in milliseconds
+      connect-timeout-ms: 5000
+      # HTTP read timeout in milliseconds
+      read-timeout-ms: 5000
+      # User-Agent header sent to Discord
+      user-agent: "VebaStickers-DiscordBridge/2.0"
+
+    # Embed Global Styling & Branding
+    embeds:
+      # Add an ISO-8601 timestamp to the bottom of all embeds?
+      include-timestamp: true
+      # Optional footer branding text shown across event & sticker embeds ({server_name}, {online}, {max})
+      footer-text: "VebaStickers Bridge"
+      # Optional footer icon URL (small icon next to the footer text)
+      footer-icon-url: ""
+
+    # In-game chat mirroring settings
+    chat:
+      enabled: true
+      # Include player prefix/rank in discord username (e.g., [VIP] PlayerName)
+      include-prefix: false
+      # Template for the player username in Discord. Placeholders: {player}, {prefix}, {suffix}
+      username-format: "{prefix}{player}"
+      # Template for message content. Placeholders: {player}, {message}
+      message-format: "{message}"
+      # Filter out @everyone and @here mentions so players cannot mass-ping in Discord
+      filter-mentions: true
+      # Replacement string when a mention is filtered
+      mention-replacement: "@\u200beveryone"
+      # Filter out Discord role mentions (<@&role_id>) so players cannot ping server roles
+      filter-role-mentions: true
+      # Replacement text for blocked role mentions
+      role-mention-replacement: "[Role Ping Blocked]"
+      # Filter out Discord user mentions (<@user_id>) so players cannot ping individual users
+      filter-user-mentions: true
+      # Replacement text for blocked user mentions
+      user-mention-replacement: "[User Ping Blocked]"
+      # Rate limiting: Maximum chat messages forwarded to Discord per player within window (prevents webhook flood)
+      max-messages-per-player-window: 5
+      # Time window in seconds for the per-player rate limiter
+      rate-limit-window-seconds: 5
+      # Filter out discord invite links (discord.gg/...) from chat messages
+      filter-discord-invites: false
+      # Replacement text for blocked invite links
+      discord-invite-replacement: "[Blocked Invite]"
+      # Filter out external HTTP/HTTPS web links
+      filter-web-links: false
+      # Replacement text for blocked web links
+      web-link-replacement: "[Link Removed]"
+
+    # Sticker & Emoji mirroring settings
+    stickers:
+      enabled: true
+      # Attach high-definition sticker image embed/file when a sticker is sent?
+      send-embed: true
+      # Color of sticker embeds in hexadecimal (0xFFAA00 = Orange/Gold)
+      embed-color: 0xFFAA00
+      # Title template for sticker embeds. Placeholders: {name}, {id}, {code}, {player}
+      embed-title: "✦ Sticker: {name} ✦"
+      # Show player name and avatar head as author of the sticker embed?
+      show-player-author: true
+      # Footer text for sticker embeds. Placeholders: {player}, {code}, {id}
+      embed-footer: "Sent in chat by {player}"
+
+    emojis:
+      # Enable converting in-game :emoji: codes to Discord emojis?
+      enabled: true
+
+    # Individual Server Event Toggles & Formatting
+    events:
+      # Player Join Notifications
+      join:
+        enabled: true
+        # Send as a Discord Embed (true) or plain text message (false)?
+        use-embed: true
+        # Embed accent color (0x2ECC71 = Green)
+        embed-color: 0x2ECC71
+        # Title of the join embed. Placeholders: {player}, {online}, {max}
+        embed-title: "🟢 Player Joined"
+        # Description of the join embed. Placeholders: {player}, {online}, {max}
+        embed-description: "**{player}** connected to the server. `({online}/{max} online)`"
+        # Show player's 3D head avatar thumbnail in the embed?
+        show-avatar: true
+        # Plain text format (used when use-embed is false)
+        format: "🟢 **{player}** joined the server! `({online}/{max})`"
+
+      # Player Quit / Leave Notifications
+      quit:
+        enabled: true
+        use-embed: true
+        embed-color: 0xE74C3C
+        embed-title: "🔴 Player Left"
+        embed-description: "**{player}** disconnected from the server. `({online}/{max} online)`"
+        show-avatar: true
+        format: "🔴 **{player}** left the server. `({online}/{max})`"
+
+      # Player Death Notifications
+      death:
+        enabled: true
+        use-embed: true
+        embed-color: 0x992D22
+        embed-title: "☠️ Player Death"
+        embed-description: "{death_message}"
+        show-avatar: true
+        format: "☠️ {death_message}"
+
+      # Player Advancements & Achievements
+      advancement:
+        enabled: true
+        use-embed: true
+        embed-color: 0xF1C40F
+        embed-title: "🏆 Achievement Unlocked!"
+        embed-description: "**{player}** has achieved **[{title}]**!"
+        # Footer text in achievement embed. Placeholders: {description}, {frame}
+        embed-footer: "{description}"
+        show-avatar: true
+        # Ignore recipe discovery advancements? (recommended: true to avoid spam)
+        filter-recipes: true
+        # Plain text format (used when use-embed is false)
+        format: "🏆 **{player}** earned achievement: **[{title}]**"
+
+      # Server Lifecycle Notifications (Start & Stop)
+      server-lifecycle:
+        enabled: true
+        use-embed: true
+        start-title: "🟢 Server Online"
+        stop-title: "🔴 Server Offline"
+        color-start: 0x2ECC71
+        color-stop: 0xE67E22
+        start-message: "🟢 **Server Online** (VebaStickers & Emojis Suite v{version})"
+        stop-message: "🔴 **Server Stopped / Offline**"
+
+    # Custom Discord Emoji Mapping (Minecraft code -> Discord emoji)
+    # When players type these codes, they are replaced with native or custom Discord emojis.
+    # Custom Discord server emojis are supported: <:name:ID>
+    custom-emoji-mapping:
+      fire: "🔥"
+      heart: "❤️"
+      skull: "💀"
+      star: "⭐"
+      check: "✅"
+      cross: "❌"
+      crown: "👑"
+      pepe_kek: "🐸"
+      diamond: "💎"
+      smile: "😊"
+      grin: "😁"
+      laugh: "😂"
+      cry: "😢"
+      sob: "😭"
+      sunglasses: "😎"
+      thinking: "🤔"
+      clown: "🤡"
+      sword: "⚔️"
+      shield: "🛡️"
+      gold: "🪙"
+
+# ================================================================
+#          In-Game Emoji Integrations (Signs, Anvils, Books, Cmds)
+# ================================================================
+integrations:
+  signs:
+    enabled: true
+    # If true, writes native Unicode fallback character instead of private font glyph on signs
+    use-fallback-char: false
+  anvils:
+    enabled: true
+  books:
+    enabled: true
+  commands:
+    enabled: true
+    monitored-commands:
+      - "msg"
+      - "tell"
+      - "whisper"
+      - "w"
+      - "r"
+      - "reply"
+      - "broadcast"
+      - "bc"
+      - "shout"
+      - "me"
+  discordsrv:
+    custom-emoji-mapping: {}
+

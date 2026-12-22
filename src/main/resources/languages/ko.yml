@@ -1,0 +1,1030 @@
+# ================================================================
+#               VebaStickers - 한국어 언어 팩 (ko.yml)
+# ================================================================
+# MiniMessage 태그 및 플레이스홀더를 지원합니다.
+
+prefix: "<gradient:#FF5555:#FFAA00><b>[✦ VebaStickers ✦]</b></gradient> "
+
+# 플레이어 및 채팅 메시지
+no-permission: "<red>이 명령어를 실행하거나 기능을 사용할 권한이 없습니다!</red>"
+sticker-no-permission: "<red><b>[!]</b> <yellow>{sticker}</yellow> 스티커를 사용하려면 <gold>{permission}</gold> 권한이 필요합니다!</red>"
+cooldown-active: "<red><b>[!]</b> 다음 스티커를 보내기까지 <yellow>{time}</yellow>초 기다려 주세요.</red>"
+max-limit-reached: "<red><b>[!]</b> 한 메시지당 최대 <yellow>{max}</yellow>개의 스티커만 전송할 수 있습니다!</red>"
+sticker-sent: "<green>스티커 전송됨: <white>{sticker}</white></green>"
+sticker-not-found: "<red>스티커를 찾을 수 없습니다: <yellow>{name}</yellow></red>"
+category-not-found: "<red>카테고리를 찾을 수 없습니다: <yellow>{category}</yellow></red>"
+toggle-enabled: "<green>스티커 효과음 및 시각 효과가 <b>활성화</b>되었습니다.</green>"
+toggle-disabled: "<yellow>스티커 효과음 및 시각 효과가 <b>비활성화</b>되었습니다.</yellow>"
+language-changed: "<green>언어가 <white>{lang}</white>(으)로 변경되었습니다!</green>"
+player-lang-set: "<green>언어 설정이 <white>{lang}</white>(으)로 업데이트되었습니다!</green>"
+player-not-found: "<red>플레이어를 찾을 수 없습니다!</red>"
+only-players: "<red>이 명령어는 게임 내 플레이어만 실행할 수 있습니다!</red>"
+banned-message: "<red>스티커 사용 권한이 정지되었습니다!</red> <gray>(사유: {reason} | 남은 시간: {time})</gray>"
+ban-time-minutes: "{minutes}분"
+ban-time-permanent: "영구"
+ban-time-expired: "만료됨"
+ban-default-reason: "부적절한 사용"
+
+# 리소스팩 흐름
+pack-download-sent: "<gold>⏳ 스티커 리소스팩 다운로드 요청을 전송했습니다.</gold>"
+pack-manual-info: " <gray>화면에 다운로드 확인창이 뜨지 않는 경우:</gray>\n <gray>▶</gray> <aqua><click:open_url:'{url}'><b>[🌐 수동 다운로드 (.zip)]</b></click></aqua> <gray>후 <i>.minecraft/resourcepacks</i> 폴더에 넣어주세요.</gray>"
+pack-bedrock-synced: "<green>✔ Geyser를 통해 모바일/베드락 스티커팩이 동기화되었습니다! <gold><b>/sticker</b></gold> 명령어로 카탈로그를 여세요.</green>"
+pack-bedrock-declined: "<yellow>⚠ 리소스팩을 건너뛰었습니다. 스티커가 :코드: 텍스트로 표시됩니다. 언제든지 <gold>/sticker pack</gold>을(를) 입력하여 HD 텍스처를 활성화하세요.</yellow>"
+pack-loading-actionbar: "<gold>⏳ Veba 스티커팩 다운로드 중...</gold>"
+pack-loaded-success: "<green>✔ 스티커팩이 성공적으로 로드되었습니다! <b>/sticker</b> 명령어로 메뉴를 여세요.</green>"
+pack-declined-warning: "<yellow>⚠ 스티커팩 다운로드를 거부하셨습니다. 언제든지 </yellow><gold><click:run_command:'/sticker pack'><b>[📥 /sticker pack]</b></click></gold><yellow> 명령어로 다시 다운로드할 수 있습니다.</yellow>"
+pack-failed-error: "<red>❌ 스티커팩을 자동으로 다운로드하지 못했습니다.</red>\n <gray>▶</gray> <gold><click:run_command:'/sticker pack'><b>[🔄 재시도]</b></click></gold> <gray>|</gray> <aqua><click:open_url:'{url}'><b>[🌐 수동 다운로드 (.zip)]</b></click></aqua>"
+pack-fallback-badge-hover: "<gold><b>{name}</b></gold><newline><gray>이 스티커를 고화질로 보려면 리소스팩을 다운로드하세요:</gray><newline><yellow>▶ <b>/sticker pack</b></yellow>"
+pack-choice-full-success: "<green>✔ <b>풀 HD 및 현대적인 GUI 모드</b>가 선택되었습니다! 리소스팩을 불러오는 중...</green>"
+pack-choice-stickers-success: "<green>✔ <b>스티커 전용 모드</b>가 선택되었습니다! 리소스팩을 불러오는 중...</green>"
+pack-prompt-gui-title: "<gradient:#FF5555:#FFAA00><b>✦ VebaStickers 설정 ✦</b></gradient>"
+pack-prompt-full-title: "<gradient:#00FF87:#60EFFF><b>✦ 풀 HD + 현대적인 GUI ✦</b></gradient> <yellow>★</yellow>"
+pack-prompt-stickers-title: "<gradient:#FFD700:#FFA500><b>✦ 스티커 전용 (기본 GUI) ✦</b></gradient>"
+pack-prompt-skip-title: "<gradient:#FF416C:#FF4B2B><b>✖ 다운로드 건너뛰기 (텍스트 모드)</b></gradient>"
+pack-prompt-remember-title: "<gold><b>선택 사항 기억하기</b></gold>"
+pack-prompt-full-lore:
+  - "<dark_gray>──────────────────────────────</dark_gray>"
+  - "<gray>완벽한 풀 HD 환경을 다운로드하세요:</gray>"
+  - "<white>• 채팅용 HD 애니메이션 스티커 & 이모지</white>"
+  - "<white>• 모던 네온 스타일 GUI 메뉴 및 창 테두리</white>"
+  - "<white>• 선명한 맞춤형 아이콘 및 배지</white>"
+  - ""
+  - "<green>✔ 용량: 약 7MB | 한 번 다운로드 후 캐시에 저장!</green>"
+  - "<dark_gray>──────────────────────────────</dark_gray>"
+  - "<gold><b>▶ 풀 팩 다운로드 클릭 (권장)</b></gold>"
+pack-prompt-stickers-lore:
+  - "<dark_gray>──────────────────────────────</dark_gray>"
+  - "<gray>스티커만 다운로드합니다:</gray>"
+  - "<white>• 채팅용 HD 애니메이션 스티커</white>"
+  - "<white>• 클래식 기본 상자 GUI 유지</white>"
+  - ""
+  - "<green>✔ 용량: 약 7MB | 한 번 다운로드 후 캐시에 저장!</green>"
+  - "<dark_gray>──────────────────────────────</dark_gray>"
+  - "<yellow><b>▶ 스티커 전용 다운로드 클릭</b></yellow>"
+pack-prompt-skip-lore:
+  - "<dark_gray>──────────────────────────────</dark_gray>"
+  - "<gray>리소스팩을 다운로드하지 않습니다.</gray>"
+  - "<white>• 채팅에서 스티커가 :pepe: 텍스트로 표시됩니다</white>"
+  - "<white>• 다운로드 지연 및 렉이 전혀 없음</white>"
+  - ""
+  - "<gray>언제든지 </gray><yellow>/s pack</yellow><gray> 명령어로 다운로드 가능</gray>"
+  - "<dark_gray>──────────────────────────────</dark_gray>"
+  - "<red><b>▶ 건너뛰기 클릭 (클래식 텍스트 모드)</b></red>"
+
+# 메뉴 모드 및 단축키
+menu-mode-set: "<green>메뉴 표시 모드가 설정되었습니다: <yellow>{mode}</yellow></green>"
+menu-mode-mobile-notice: "<yellow>터치 폼은 베드락 플레이어 전용입니다. 상자 메뉴를 엽니다...</yellow>"
+quick-access-item-name: "<gradient:#FF5555:#FFAA00><b>✦ 스티커 메뉴 ✦</b></gradient>"
+quick-access-item-lore:
+  - "<gray>손에 든 상태에서 우클릭하거나 탭하여</gray>"
+  - "<gray>즉시 스티커 메뉴를 열어보세요!</gray>"
+  - ""
+  - "<yellow>▶ 클릭 / 탭: 메뉴 열기</yellow>"
+
+# 대화형 검색 모드
+search-header: "<dark_gray>========================================</dark_gray>"
+search-title: "       <gradient:#FF8C00:#FFD700><b>✦ 스티커 검색 모드 ✦</b></gradient>"
+search-prompt: "<yellow>스티커 이름이나 코드를 채팅창에 입력하세요:</yellow>"
+search-examples: "<gray>검색 예시: <white>pepe</white>, <white>cat</white>, <white>dog</white>, <white>heart</white></gray>"
+search-cancel-button: "<dark_gray>• </dark_gray><click:run_command:'/sticker cancelsearch'><hover:show_text:'<gray>검색을 취소하고 메뉴로 돌아갑니다.</gray>'><red><b>[❌ 검색 취소]</b></red></hover></click>"
+search-canceled: "<gray>스티커 검색 모드가 취소되었습니다.</gray>"
+search-no-results: "<red>'<yellow>{query}</yellow>'와(과) 일치하는 스티커를 찾을 수 없습니다.</red>"
+search-results-found: "<green>🔍 '<yellow>{query}</yellow>' 검색 결과 <white>{count}</white>개의 스티커를 찾았습니다!</green>"
+
+# 명령어 도움말
+help-header: "<gold><b>스티커 명령어 목록:</b></gold>"
+help-cmd-main: "<yellow>/{label}</yellow> <gray>- 스티커 메뉴 열기 (또는 빈손으로 F키 더블탭!).</gray>"
+help-cmd-book: "<yellow>/{label} book</yellow> <gray>- 인터랙티브 책 카탈로그 열기.</gray>"
+help-cmd-mode: "<yellow>/{label} mode</yellow> <gray>- 메뉴 모드 전환 (상자 / 쇼케이스).</gray>"
+help-cmd-lang: "<yellow>/{label} lang <코드></yellow> <gray>- 개인 언어 설정 변경.</gray>"
+help-cmd-search: "<yellow>/{label} search <단어></yellow> <gray>- 스티커 검색.</gray>"
+help-cmd-fav: "<yellow>/{label} fav</yellow> <gray>- 즐겨찾기 스티커 열기.</gray>"
+help-cmd-recent: "<yellow>/{label} recent</yellow> <gray>- 최근 보낸 스티커 보기.</gray>"
+help-cmd-send: "<yellow>/{label} send <id></yellow> <gray>- 채팅창에 직접 스티커 보내기.</gray>"
+help-cmd-pack: "<yellow>/{label} pack</yellow> <gray>- 스티커 리소스팩 다운로드.</gray>"
+help-cmd-toggle: "<yellow>/{label} toggle</yellow> <gray>- 스티커 효과음 켜기/끄기.</gray>"
+
+# 관리자 명령어 및 대시보드
+admin-help-header: "<gold><b>관리자 스티커 명령어:</b></gold>"
+admin-only-players-gui: "<red>관리자 GUI는 게임 내 관리자만 열 수 있습니다!</red>"
+admin-reload-success: "<green>VebaStickers 구성, 스티커 및 언어 파일이 성공적으로 다시 로드되었습니다!</green>"
+admin-give-success: "<green><yellow>{player}</yellow>님에게 <gold>{sticker}</gold> 권한을 부여했습니다!</green>"
+admin-take-success: "<yellow><yellow>{player}</yellow>님의 <gold>{sticker}</gold> 권한을 회수했습니다!</yellow>"
+admin-lang-set: "<green>서버 기본 언어가 <white>{lang}</white>(으)로 설정되었습니다!</green>"
+admin-lang-invalid: "<red>유효하지 않은 언어 코드입니다! 사용 가능: <yellow>{langs}</yellow></red>"
+admin-import-started: "<aqua><white>{source}</white>에서 비동기 다운로드 및 추출을 시작합니다...</aqua>"
+admin-import-success: "<green><gold>{category}</gold> 팩에 스티커 <white>{count}</white>개를 {time}ms 만에 가져왔습니다! 리소스팩이 업데이트되었습니다.</green>"
+admin-import-failed: "<red>팩 가져오기 실패: <white>{error}</white></red>"
+admin-import-dryrun-success: "<aqua>[미리보기]</aqua> <green><yellow>{source}</yellow> 분석 완료: 스티커 <white>{stickers}</white>개, 이모지 <white>{emojis}</white>개, 건너뜀 <gray>{skipped}</gray>개, 누락된 텍스처 <red>{missing}</red>개 ({time}ms).</green>"
+admin-import-migration-success: "<green><yellow>{source}</yellow>에서 <white>{count}</white>개 항목(<gold>{stickers}</gold> 스티커, <aqua>{emojis}</aqua> 이모지)을 <gold>{category}</gold>(으)로 {time}ms 만에 가져왔습니다! 백업: <white>{backup}</white></green>"
+admin-import-rollback-started: "<yellow>가져오기 스냅샷 <white>{backup}</white> 롤백 중...</yellow>"
+admin-import-rollback-success: "<green>가져오기 <white>{backup}</white> 롤백 및 팩 재동기화 완료 ({time}ms)!</green>"
+admin-import-rollback-failed: "<red>가져오기 롤백 실패: <white>{error}</white></red>"
+admin-import-no-sources: "<yellow>ItemsAdder, Oraxen, Nexo 또는 로컬 가져오기 팩이 감지되지 않았습니다.</yellow>"
+admin-ban-success: "<green><yellow>{player}</yellow>님이 <gold>{duration}</gold>분 동안 스티커 사용이 금지되었습니다.</green>"
+admin-unban-success: "<green><yellow>{player}</yellow>님의 스티커 사용 금지가 해제되었습니다.</green>"
+admin-sync-success: "<green>동적 리소스팩이 재생성되었으며 SHA-1이 업데이트되었습니다!</green>"
+admin-pack-granted: "<green><yellow>{player}</yellow>님에게 <gold>{pack}</gold> 팩 권한을 부여했습니다!</green>"
+admin-pack-unlocked-notify: "<gold>축하합니다! <b>{pack}</b> 스티커 팩이 잠금 해제되었습니다! ⭐</gold>"
+admin-pack-revoked: "<yellow><white>{player}</white>님의 <gold>{pack}</gold> 팩 권한을 회수했습니다.</yellow>"
+admin-add-processing: "<yellow>HD 이미지 ({res}x{res}) 처리 및 리소스팩 컴파일 중...</yellow>"
+admin-add-success: "<green><b>성공!</b> <yellow>{id}</yellow> 스티커가 HD 프로필({profile})로 추가되었으며 팩이 업데이트되었습니다!</green>"
+admin-remove-processing: "<yellow><white>{id}</white> 스티커 삭제 및 리소스팩 업데이트 중...</yellow>"
+admin-remove-success: "<green><b>성공!</b> <yellow>{id}</yellow> 스티커가 삭제되었으며 팩이 다시 컴파일되었습니다.</green>"
+admin-remove-failed: "<red>스티커 삭제 중 오류가 발생했거나 스티커를 찾을 수 없습니다.</red>"
+admin-sendpack-target: "<green><yellow>{player}</yellow>님에게 리소스팩 다운로드 요청을 보냈습니다.</green>"
+admin-sendpack-all: "<green>접속 중인 모든 <yellow>{count}</yellow>명의 플레이어에게 리소스팩 다운로드 요청을 보냈습니다.</green>"
+admin-test-preview: "<green>테스트 미리보기 전송 중: {name}</green>"
+admin-test-item-added: "<aqua>스티커 모델 아이템이 인벤토리에 지급되었습니다.</aqua>"
+admin-stats-header: "<gradient:#FF8C00:#FFD700><b>✦ 인기 스티커 순위 ✦</b></gradient>"
+admin-stats-empty: "<gray>아직 사용 통계가 기록되지 않았습니다.</gray>"
+admin-info-header: "<gradient:#9900EF:#4300FF><b>═════════ 스티커 세부 정보 ═════════</b></gradient>"
+admin-info-footer: "<gradient:#9900EF:#4300FF><b>═══════════════════════════════════════</b></gradient>"
+admin-list-header: "<gold><b>설치된 스티커 목록 ({count}):</b></gold>"
+
+# GUI 구성요소 및 내비게이션
+gui:
+  title: "<gradient:#FF5555:#FFAA00><b>✦ Veba 스티커 카탈로그 ✦</b></gradient>"
+  previous-page: "<yellow><b>◀ 이전 페이지</b></yellow>"
+  next-page: "<yellow><b>다음 페이지 ▶</b></yellow>"
+  page-info: "<gold><b>{current} / {total} 페이지</b></gold>"
+  page-info-lore: "<gray>총 {count}개의 스티커</gray>"
+  close: "<red><b>닫기</b></red>"
+  close-lore: "<gray>메뉴를 닫으려면 클릭하세요.</gray>"
+  view-gallery: "<gold><b>🖼️ 보기: 갤러리 (28칸)</b></gold>"
+  view-gallery-lore:
+    - "<gray>현재 모드: <aqua>컴팩트 갤러리</aqua></gray>"
+    - "<yellow>▶ 3x3 메가 쇼케이스로 전환하려면 클릭!</yellow>"
+  view-mega: "<gold><b>✨ 보기: 3x3 메가 쇼케이스</b></gold>"
+  view-mega-lore:
+    - "<gray>현재 모드: <yellow>대형 쇼케이스</yellow></gray>"
+    - "<yellow>▶ 컴팩트 갤러리로 전환하려면 클릭!</yellow>"
+  sound-enabled: "<green><b>🔊 스티커 효과음: 켜짐</b></green>"
+  sound-disabled: "<red><b>🔇 스티커 효과음: 꺼짐</b></red>"
+  sound-lore: "<gray>스티커 효과음을 켜거나 끕니다.</gray>"
+  search-button: "<light_purple><b>🔍 스티커 검색</b></light_purple>"
+  search-lore:
+    - "<gray>이름 또는 코드로 검색합니다.</gray>"
+    - "<yellow>▶ 클릭 후 채팅창에 입력하세요!</yellow>"
+  search-active: "<gradient:#FF8C00:#FFD700><b>🔍 검색 결과: \"{query}\"</b></gradient>"
+  search-active-lore:
+    - "<gray>검색을 초기화하고</gray>"
+    - "<gray>모든 스티커를 봅니다.</gray>"
+    - "<yellow>▶ 필터 해제 클릭</yellow>"
+
+  # 카테고리 탭
+  tab-all-title: "카탈로그"
+  tab-favorites-title: "즐겨찾기 ⭐"
+  tab-recents-title: "최근 사용 ⏱"
+  category-unlocked-status: "<gray>상태: <white>{unlocked}/{total} 잠금 해제됨</white></gray>"
+  lang-current: "<gray>현재 언어: <yellow>{name} [{code}]</yellow></gray>"
+  lang-change-prompt: "<yellow>▶ 클릭하여 언어 변경</yellow>"
+  switch-emojis: "<gradient:#FFE000:#799F0C><b>✦ 이모지 카탈로그 ➔</b></gradient>"
+  switch-emojis-lore:
+    - "<gray>채팅용 컴팩트 이모지 및</gray>"
+    - "<gray>다양한 표현을 확인하세요.</gray>"
+    - "<yellow>▶ 이모지로 전환하기!</yellow>"
+  quick-guide: "<gold><b>📖 빠른 가이드</b></gold>"
+  quick-guide-lore:
+    - "<gray>채팅 가이드를 확인하려면 클릭하세요.</gray>"
+    - "<yellow>▶ 대화형 도움말</yellow>"
+
+  tab-all: "<gradient:#FF5555:#FFAA00><b>✦ 전체 스티커 ✦</b></gradient>"
+  tab-all-lore: "<gray>전체 스티커 컬렉션을 탐색합니다.</gray>"
+  tab-favorites: "<yellow><b>⭐ 즐겨찾기</b></yellow>"
+  tab-favorites-lore: "<gray>별표로 표시한 나만의 스티커.</gray>"
+  tab-recents: "<aqua><b>🕒 최근 사용</b></aqua>"
+  tab-recents-lore: "<gray>최근에 전송한 스티커 목록.</gray>"
+  tab-selected: "<green>✔ 선택된 탭</green>"
+  tab-select-action: "<yellow>▶ 선택하려면 클릭</yellow>"
+
+  # 스티커 아이템 및 잠금 상태
+  locked-title: "<red>🔒 잠긴 스티커</red>"
+  locked-status: "<red>🔒 잠김 ({permission} 필요)</red>"
+  unlocked-status: "<green>✔ 해금됨</green>"
+  left-click-send: "<green>▶ 좌클릭: 채팅으로 전송</green>"
+  shift-left-click-send: "<aqua>▶ Shift + 좌클릭: 전송 (창 유지)</aqua>"
+  right-click-fav-add: "<gold>▶ 우클릭: 즐겨찾기에 추가</gold>"
+  right-click-fav-remove: "<gold>▶ 우클릭: 즐겨찾기에서 제거</gold>"
+  favorited-badge: "<yellow>⭐ 즐겨찾기에 저장됨</yellow>"
+  usage-count: "<gray>사용 횟수: <white>{count}</white></gray>"
+  chat-code: "<gray>채팅 코드: <aqua>{code}</aqua></gray>"
+  category-name: "<gray>카테고리: <yellow>{category}</yellow></gray>"
+  shop-price: "<gold>🛒 가격: <yellow>{price}</yellow></gold>"
+  shop-buy-prompt: "<green>▶ 클릭하여 구매</green>"
+
+# 관리자 GUI
+admin-gui:
+  title: "<gradient:#FF5555:#FFAA00><b>✦ VebaStickers 관리 대시보드 ✦</b></gradient>"
+  status-title: "<gradient:#4E65FF:#92EFFD><b>⚡ 시스템 상태 및 모니터링</b></gradient>"
+  status-lore:
+    - "<dark_gray>────────────────────</dark_gray>"
+    - "<gray>현재 언어: <white>{lang}</white></gray>"
+    - "<gray>총 스티커: <gold>{stickers}</gold></gray>"
+    - "<gray>총 카테고리: <gold>{categories}</gold></gray>"
+    - "<gray>HTTP 서버: <white>{http}</white></gray>"
+    - "<gray>SHA-1 해시: <yellow>{sha1}</yellow></gray>"
+    - "<gray>팩 크기: <aqua>{size} KB</aqua></gray>"
+    - "<dark_gray>────────────────────</dark_gray>"
+  rebuild-title: "<green><b>🔄 리소스팩 재구성 및 동기화</b></green>"
+  rebuild-lore:
+    - "<gray>Java 텍스처, 3x3 모델,</gray>"
+    - "<gray>베드락 .mcpack 및 SHA-1을 업데이트합니다.</gray>"
+    - "<yellow>▶ 클릭하여 동기화 실행</yellow>"
+  reload-title: "<gold><b>⚙ 구성 파일 다시 불러오기</b></gold>"
+  reload-lore:
+    - "<gray>config.yml, stickers.yml 및 언어를 갱신합니다.</gray>"
+    - "<yellow>▶ 클릭하여 다시 로드</yellow>"
+  lang-title: "<light_purple><b>🌐 서버 언어 선택기</b></light_purple>"
+  lang-lore:
+    - "<gray>현재: <white>{current}</white></gray>"
+    - "<yellow>▶ 클릭하여 서버 언어 변경</yellow>"
+  stats-title: "<yellow><b>📊 실시간 사용 통계</b></yellow>"
+  stats-lore:
+    - "<gray>서버 내 최다 사용 스티커 확인.</gray>"
+    - "<yellow>▶ 랭킹 보기 클릭</yellow>"
+  moderation-title: "<red><b>🔨 제재 및 차단 목록</b></red>"
+  moderation-lore:
+    - "<gray>제한된 플레이어를 확인하고 제재를 해제합니다.</gray>"
+    - "<yellow>▶ 차단 목록 보기 클릭</yellow>"
+
+# Sticker Info Card & Favorites
+info-card-header: "<dark_gray>───────────────────────────────</dark_gray>"
+info-card-title: "<gold><b>✦ {name} ✦</b></gold>"
+info-card-line1: "<gray>코드: </gray><aqua>{code}</aqua> <dark_gray>|</dark_gray> <gray>카테고리: </gray><yellow>{category}</yellow>"
+info-card-line2: "<gray>사용 횟수: </gray><white>{usages}</white> <dark_gray>|</dark_gray> <gray>상태: </gray>{status}"
+info-card-send: "<green><click:run_command:'{code}'><b>[▶ 클릭하여 채팅에 전송]</b></click></green>"
+fav-added: "<green>스티커를 즐겨찾기에 추가했습니다: <white>{name}</white></green>"
+fav-removed: "<yellow>스티커를 즐겨찾기에서 제거했습니다: <white>{name}</white></yellow>"
+menu-mode-mega-label: "3x3 메가 쇼케이스 모드"
+menu-mode-grid-label: "28슬롯 컴팩트 갤러리 모드"
+help-cmd-info: "<yellow>/{label} info <스티커></yellow> <gray>- 스티커 세부 정보 및 대화형 미리보기.</gray>"
+lang-list-header: "<gold><b>사용 가능한 언어 (16):</b></gold> <yellow>{langs}</yellow>"
+lang-list-current: "<gray>현재 언어: <white>{current}</white>. 변경하려면 <yellow>/{label} lang <code></yellow> 입력.</gray>"
+
+# Interactive Usage Guide
+guide:
+  header: "<dark_gray>========================================</dark_gray>"
+  title: "       <gradient:#FF8C00:#FFD700><b>✦ 스티커 사용 가이드 ✦</b></gradient>"
+  step1-title: "<gold>1. 스티커 전송 방법</gold>"
+  step1-line1: "   <gray>• <yellow>/sticker</yellow> 메뉴에서 원하는 스티커를 <green>좌클릭</green>하세요.</gray>"
+  step1-line2: "   <gray>• 또는 채팅창에 <white>:코드:</white>를 직접 입력하세요 (예: <white>:pepe_kek:</white>).</gray>"
+  step2-title: "<gold>2. 즐겨찾기 시스템 ⭐</gold>"
+  step2-line1: "   <gray>• 메뉴에서 스티커를 <yellow>우클릭</yellow>하여 즐겨찾기를 관리하세요.</gray>"
+  step3-title: "<gold>3. 잠긴 스티커 🔒</gold>"
+  step3-line1: "   <gray>• 일부 스티커는 VIP 등급이나 특별 권한이 필요합니다.</gray>"
+  step4-title: "<gold>4. 사운드 및 설정 🔊</gold>"
+  step4-line1: "   <gray>• <yellow>/sticker toggle</yellow> 명령어로 알림 효과음을 켜거나 끕니다.</gray>"
+
+# WhatsApp Flippable Book Catalog
+book:
+  title: " 카카오톡 스타일 스티커북\n"
+  catalog: "<dark_gray>모바일 / 스티커 도감</dark_gray>"
+  packs: "<gold><b>팩 목록:</b></gold>"
+  open-pack: "» 팩 열기: "
+  recents: "최근 사용"
+  view-recents: "» 최근 사용한 스티커 보기"
+  nav-hint: "<dark_gray>하단 탭이나 버튼을 눌러 이동하세요!</dark_gray>"
+  main-index: "메인 인덱스"
+  chat-code: "채팅 코드: "
+  pack: "팩: "
+  send-hint: "👉 터치 / 클릭: 채팅으로 전송"
+  locked-hint: "이 스티커에 대한 사용 권한이 없습니다!"
+  empty-recents: "<dark_gray>아직 사용한 스티커가 없습니다.</dark_gray>"
+  empty-recents-sub: "<gray>도감에서 스티커를 선택하여 채팅에 공유하세요!</gray>"
+
+# Bedrock / Mobile Touch UI
+bedrock:
+  pack-prompt:
+    title: "§6✦ Veba Stickers - 팩 ✦"
+    content: "§7모바일 및 베드락 기기가 감지되었습니다!\n\n§f채팅창에서 선명한 HD 스티커와 이모지를 표시할 수 있도록 리소스팩을 활성화하시겠습니까?\n\n{status}"
+    status-remembered: "§a✔ 설정: 기억됨 (다시 묻지 않음)"
+    status-ask-everytime: "§e⚠ 설정: 로그인할 때마다 묻기"
+    btn-download: "§a✦ 팩 다운로드 및 활성화 (권장)\n§8채팅 HD 스티커 & 이모지 활성화"
+    btn-skip: "§c✖ 팩 건너뛰기 (텍스트 모드)\n§8텍스트 :코드: 모드 유지, 데이터 절약"
+    btn-remember-active: "§e⚙ 선택 기억: [활성]\n§8터치하여 매 접속마다 묻기"
+    btn-remember-inactive: "§7⚙ 선택 기억: [비활성]\n§8터치하여 현재 선택 영구 저장"
+    btn-close: "§8✖ 닫기 / 나중에"
+  welcome:
+    title: "§6✦ Veba Stickers ✦"
+    content: "§7베드락 스티커팩을 성공적으로 불러왔습니다!\n\n§7이제 채팅에서 HD 스티커, 이모지, 애니메이션을 즐길 수 있습니다.\n§e지금 스티커 메뉴를 여시겠습니까?"
+    open: "§a✦ 스티커 메뉴 열기\n§8지금 스티커 둘러보기"
+    close: "§c✖ 닫기 / 계속 게임하기\n§8언제든지 /sticker 를 입력하세요"
+  main:
+    title: "§6✦ Veba Stickers ✦"
+    content: "§7모바일 터치 스티커 메뉴입니다.\n§e원하는 작업을 선택하세요:"
+    all-stickers: "§6✦ 모든 스티커\n§8전체 컬렉션 보기"
+    favorites: "§e★ 즐겨찾기\n§8[{count}개 스티커]"
+    recents: "§b⏱ 최근 사용\n§8빠른 접근"
+    search: "§d🔍 스티커 검색\n§8이름 또는 코드로 검색"
+    sound-on: "§a[켜짐] 스티커 효과음\n§8터치하여 음소거"
+    sound-off: "§c[꺼짐] 스티커 효과음\n§8터치하여 켜기"
+    unlocked-format: "[{unlocked}/{total}개 잠금 해제됨]"
+  list:
+    content: "§7스티커를 터치하여 상세 정보를 확인하거나 채팅으로 전송하세요:"
+    empty: "§c이 항목에는 스티커가 없습니다."
+    back: "§c<< 메인 메뉴로 돌아가기\n§8돌아가기"
+  detail:
+    header: "§8---------------------------------"
+    sticker: "  §7스티커: §f{name}"
+    code: "  §7채팅 코드: §e{code}"
+    pack: "  §7카테고리: §f{category}"
+    status: "  §7상태: {status}"
+    favorite: "  §7즐겨찾기: {fav}"
+    usages: "  §7사용 횟수: §a{usages}"
+    unlocked: "§a잠금 해제됨"
+    locked: "§c잠김 (VIP 권한 필요)"
+    in-fav: "§e★ 즐겨찾기에 있음"
+    not-fav: "§7즐겨찾기 아님"
+    prompt: "§e원하는 작업을 선택하세요:"
+    send: "§a▶ 채팅으로 전송\n§8{code}"
+    send-touch: "§a✦ 채팅으로 전송\n§8터치하여 빠르게 전송"
+    locked-touch: "§c🔒 잠김 (권한 필요)\n§8이 스티커를 사용할 수 없습니다"
+    fav-add: "§e★ 즐겨찾기에 추가\n§8빠른 사용을 위해 저장"
+    fav-remove: "§c✖ 즐겨찾기에서 제거\n§8목록에서 제외"
+    back: "§c<< 목록으로 돌아가기\n§8돌아가기"
+    close: "§7◀ 뒤로 / 닫기\n§8메뉴 닫기"
+    modal-title: "§6✦ {name} ✦"
+  search:
+    title: "§6✦ 스티커 검색 ✦"
+    label: "§7스티커 이름이나 코드를 입력하세요:"
+    placeholder: "예: pepe, cat, dog"
+
+# Discord Integration & Webhooks
+discord-join-message: "🟢 **{player}** 님이 서버에 접속했습니다!"
+discord-quit-message: "🔴 **{player}** 님이 서버에서 퇴장했습니다."
+discord-death-message: "☠️ {message}"
+discord-advancement-message: "🏆 **{player}** 님이 발전 과제를 달성했습니다: **[{title}]**"
+discord-bot-name: "서버 알림"
+discord-sticker-embed-title: "✦ 스티커: {name} ✦"
+discord-test-success: "<green>✔ Discord 웹후크 테스트 성공! (HTTP {code}, {time}ms)</green>"
+discord-test-failed: "<red>✖ Discord 웹후크 테스트 실패! (HTTP {code}, {time}ms) - 웹후크 URL을 확인하세요.</red>"
+discord-settings-title: "<gradient:#5865F2:#57F287><b>✦ Discord 웹후크 설정 ✦</b></gradient>"
+discord-toggle-updated: "<green><b>✔ Discord 설정 업데이트:</b> <yellow>{feature}</yellow> 기능이 이제 {status} 상태입니다!</green>"
+discord-url-updated: "<green><b>✔ Discord 웹후크 URL이 성공적으로 업데이트되었습니다!</b></green>"
+discord-events-url-updated: "<green><b>✔ Discord 이벤트 웹후크 URL이 성공적으로 업데이트되었습니다!</b></green>"
+discord-mode-updated: "<green><b>✔ Discord 전송 모드가 <yellow>{mode}</yellow>(으)로 설정되었습니다</b></green>"
+discord-avatar-updated: "<green><b>✔ Discord 아바타 제공자가 <yellow>{provider}</yellow>(으)로 설정되었습니다</b></green>"
+discord-status-header: "<gradient:#5865F2:#57F287><b>═════════ DISCORD 웹후크 상태 ═════════</b></gradient>"
+discord-status-footer: "<gradient:#5865F2:#57F287><b>═══════════════════════════════════════</b></gradient>"
+discord-role-ping-blocked: "<red><b>[!]</b> 보안을 위해 Discord 역할 멘션이 차단되었습니다.</red>"
+discord-user-ping-blocked: "<red><b>[!]</b> 보안을 위해 Discord 사용자 멘션이 차단되었습니다.</red>"
+discord-rate-limited: "<yellow><b>[!]</b> Discord로 메시지를 너무 빠르게 전송하고 있습니다. 인게임에만 전송되었습니다.</yellow>"
+
+# Admin Setup & Maintenance
+admin-only-players-command: "<red>이 명령어는 플레이어만 실행할 수 있습니다!</red>"
+admin-welcome-prompt: "<gradient:#FF5555:#FFAA00><b>✦ VebaStickers 설정 마법사 ✦</b></gradient> <gray>환영합니다! 설정을 검토하려면 </gray><gold><click:run_command:'/vsa setup'><b>[⚙ 설정 패널]</b></click></gold> <gray>또는 </gray><yellow><click:run_command:'/vsa welcome'><b>[📖 설정 가이드북]</b></click></yellow> <gray>을(를) 클릭하세요.</gray>"
+admin-setup-completed: "<green><b>✔ 설정 마법사가 성공적으로 완료되었습니다!</b> VebaStickers에 오신 것을 환영합니다.</green>"
+admin-purge-defaults-success: "<green><b>✔ 기본 스티커 및 이모지가 초기화되었습니다!</b> 백업 파일이 저장되었습니다.</green>"
+admin-restore-defaults-success: "<green><b>✔ 기본 스티커 및 60개 이상의 이모지가 성공적으로 복구되었습니다!</b></green>"
+
+# Categories
+categories:
+  smileys:
+    name: "<gradient:#FFE000:#799F0C><b>스마일리 & 표정</b></gradient>"
+    description: "<gray>클래식한 감정과 다양한 얼굴 표정</gray>"
+  essentials:
+    name: "<gradient:#FF416C:#FF4B2B><b>필수 & 리액션</b></gradient>"
+    description: "<gray>불, 하트, 해골 & 반응 아이콘</gray>"
+  minecraft:
+    name: "<gradient:#56CCF2:#2F80ED><b>마인크래프트 & RPG</b></gradient>"
+    description: "<gray>다이아몬드, 검, 방패 & 게임 배지</gray>"
+  memes:
+    name: "<gradient:#11998E:#38EF7D><b>밈 & 게이밍</b></gradient>"
+    description: "<gray>페페, 기가채드, 캣바이브 & 인기 밈</gray>"
+  ranks:
+    name: "<gradient:#F7971E:#FFD200><b>등급 & 배지</b></gradient>"
+    description: "<gray>VIP, 관리자, 왕관 & 유저 칭호</gray>"
+  symbols:
+    name: "<gradient:#A18CD1:#FBC2EB><b>기호 & 화살표</b></gradient>"
+    description: "<gray>화살표, 별, 음표 & 장식 기호</gray>"
+  cats:
+    name: "<gradient:#FF9966:#FF5E62><b>✦ 고양이 ✦</b></gradient>"
+    description: "<gray>귀엽고 유쾌한 고양이 스티커</gray>"
+  dogs:
+    name: "<gradient:#4E65FF:#92EFFD><b>✦ 강아지 ✦</b></gradient>"
+    description: "<gray>활발하고 사랑스러운 강아지 스티커</gray>"
+  enik_enike:
+    name: "<gradient:#FF758C:#FF7EB3><b>✦ 에닉 & 에니케 ✦</b></gradient>"
+    description: "<gray>사랑스러운 에닉과 에니케의 모험</gray>"
+  special_characters:
+    name: "<gradient:#FAD961:#F76B1C><b>✦ 스페셜 & 캐릭터 ✦</b></gradient>"
+    description: "<gray>움직이는 특별 캐릭터 스티커</gray>"
+
+# Chat Emojis (72 items)
+emojis:
+  smile:
+    name: "<yellow>미소</yellow>"
+  grin:
+    name: "<yellow>활짝 웃음</yellow>"
+  laugh:
+    name: "<yellow>웃음</yellow>"
+  joy:
+    name: "<yellow>기쁨의 눈물</yellow>"
+  sob:
+    name: "<aqua>오열</aqua>"
+  thinking:
+    name: "<yellow>생각 중</yellow>"
+  clown:
+    name: "<red>광대</red>"
+  cool:
+    name: "<gold>멋진 선글라스</gold>"
+  sunglasses:
+    name: "<gold>선글라스</gold>"
+  angry:
+    name: "<red>화난 얼굴</red>"
+  wink:
+    name: "<yellow>윙크</yellow>"
+  pleading:
+    name: "<yellow>애원하는 눈</yellow>"
+  flushed:
+    name: "<gold>부끄러운 얼굴</gold>"
+  sleepy:
+    name: "<blue>졸린 얼굴</blue>"
+  screaming:
+    name: "<aqua>비명</aqua>"
+  partying:
+    name: "<gradient:#FF416C:#8A2387>파티 얼굴</gradient>"
+  fire:
+    name: "<gold>불꽃</gold>"
+  heart:
+    name: "<red>빨간 하트</red>"
+  broken_heart:
+    name: "<dark_red>깨진 하트</dark_red>"
+  sparkles:
+    name: "<yellow>반짝임</yellow>"
+  "100":
+    name: "<red>100점</red>"
+  skull:
+    name: "<gray>해골</gray>"
+  check:
+    name: "<green>체크 표시</green>"
+  cross:
+    name: "<red>가위표</red>"
+  star:
+    name: "<yellow>황금 별</yellow>"
+  warning:
+    name: "<gold>경고 표지</gold>"
+  eyes:
+    name: "<white>눈동자</white>"
+  thumbsup:
+    name: "<yellow>좋아요</yellow>"
+  thumbsdown:
+    name: "<yellow>싫어요</yellow>"
+  clap:
+    name: "<yellow>박수</yellow>"
+  pray:
+    name: "<gold>기도</gold>"
+  rocket:
+    name: "<red>로켓</red>"
+  diamond:
+    name: "<aqua>다이아몬드</aqua>"
+  emerald:
+    name: "<green>에메랄드</green>"
+  netherite:
+    name: "<dark_gray>네더라이트 주괴</dark_gray>"
+  gold:
+    name: "<gold>금 주괴</gold>"
+  sword:
+    name: "<white>다이아몬드 검</white>"
+  pickaxe:
+    name: "<aqua>다이아몬드 곡괭이</aqua>"
+  bow:
+    name: "<gold>활과 화살</gold>"
+  shield:
+    name: "<yellow>전투 방패</yellow>"
+  totem:
+    name: "<yellow>불사의 토템</yellow>"
+  golden_apple:
+    name: "<gold>황금 사과</gold>"
+  creeper:
+    name: "<green>크리퍼 얼굴</green>"
+  heart_pixel:
+    name: "<red>픽셀 하트</red>"
+  half_heart:
+    name: "<dark_red>반쪽 하트</dark_red>"
+  xp_bottle:
+    name: "<green>경험치 병</green>"
+  ender_pearl:
+    name: "<dark_aqua>엔더 진주</dark_aqua>"
+  pepe_kek:
+    name: "<green>페페 켁</green>"
+  pepe_sad:
+    name: "<blue>슬픈 페페</blue>"
+  pepe_clap:
+    name: "<green>박수치는 페페</green>"
+  gigachad:
+    name: "<gray>기가채드</gray>"
+  cat_vibe:
+    name: "<yellow>캣 바이브</yellow>"
+  doge:
+    name: "<gold>도지 와우</gold>"
+  popcat:
+    name: "<white>팝캣</white>"
+  rip:
+    name: "<dark_gray>R.I.P.</dark_gray>"
+  gg:
+    name: "<gold>좋은 승부 (GG)</gold>"
+  f:
+    name: "<red>F를 눌러 조의를</red>"
+  ez:
+    name: "<green>쉬웠다 (EZ)</green>"
+  sus:
+    name: "<red>수상함 (SUS)</red>"
+  crown:
+    name: "<gold>왕관</gold>"
+  vip:
+    name: "<green>VIP 배지</green>"
+  mod:
+    name: "<blue>관리자 방패</blue>"
+  admin:
+    name: "<red>최고 관리자</red>"
+  coin:
+    name: "<gold>금화</gold>"
+  trophy:
+    name: "<yellow>우승 트로피</yellow>"
+  verified:
+    name: "<aqua>인증 배지</aqua>"
+  arrow_right:
+    name: "<yellow>오른쪽 화살표</yellow>"
+  arrow_left:
+    name: "<yellow>왼쪽 화살표</yellow>"
+  arrow_up:
+    name: "<yellow>위쪽 화살표</yellow>"
+  lightning:
+    name: "<gold>번개</gold>"
+  music:
+    name: "<light_purple>음표</light_purple>"
+  bell:
+    name: "<yellow>알림 종</yellow>"
+
+# Sticker Display Names (71 items)
+stickers:
+  happy_cat:
+    name: "<gradient:#FF9966:#FF5E62>행복한 고양이</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>행복한 고양이</b></gradient>"
+      - "<gray>코드: </gray><aqua>:happy_cat:</aqua> <dark_gray>|</dark_gray> <gray>카테고리: </gray><yellow>고양이</yellow>"
+      - "<yellow>⭐ Veba 스티커</yellow> <gray>(클릭하여 전송)</gray>"
+  happy_cat_2:
+    name: "<gradient:#FF9966:#FF5E62>싱글벙글 고양이</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>싱글벙글 고양이</b></gradient>"
+      - "<gray>코드: </gray><aqua>:happy_cat_2:</aqua> <dark_gray>|</dark_gray> <gray>카테고리: </gray><yellow>고양이</yellow>"
+      - "<yellow>⭐ Veba 스티커</yellow> <gray>(클릭하여 전송)</gray>"
+  happy_cat_3:
+    name: "<gradient:#FF9966:#FF5E62>기쁨 넘치는 고양이</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>기쁨 넘치는 고양이</b></gradient>"
+      - "<gray>코드: </gray><aqua>:happy_cat_3:</aqua> <dark_gray>|</dark_gray> <gray>카테고리: </gray><yellow>고양이</yellow>"
+      - "<yellow>⭐ Veba 스티커</yellow> <gray>(클릭하여 전송)</gray>"
+  happy_cat_4:
+    name: "<gradient:#FF9966:#FF5E62>여유로운 고양이</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>여유로운 고양이</b></gradient>"
+      - "<gray>코드: </gray><aqua>:happy_cat_4:</aqua> <dark_gray>|</dark_gray> <gray>카테고리: </gray><yellow>고양이</yellow>"
+      - "<yellow>⭐ Veba 스티커</yellow> <gray>(클릭하여 전송)</gray>"
+  angry_cat:
+    name: "<gradient:#FF9966:#FF5E62>화난 고양이</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>화난 고양이</b></gradient>"
+      - "<gray>코드: </gray><aqua>:angry_cat:</aqua> <dark_gray>|</dark_gray> <gray>카테고리: </gray><yellow>고양이</yellow>"
+      - "<yellow>⭐ Veba 스티커</yellow> <gray>(클릭하여 전송)</gray>"
+  angry_cat_2:
+    name: "<gradient:#FF9966:#FF5E62>하악질 고양이</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>하악질 고양이</b></gradient>"
+      - "<gray>코드: </gray><aqua>:angry_cat_2:</aqua> <dark_gray>|</dark_gray> <gray>카테고리: </gray><yellow>고양이</yellow>"
+      - "<yellow>⭐ Veba 스티커</yellow> <gray>(클릭하여 전송)</gray>"
+  angry_cat_3:
+    name: "<gradient:#FF9966:#FF5E62>격노한 고양이</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>격노한 고양이</b></gradient>"
+      - "<gray>코드: </gray><aqua>:angry_cat_3:</aqua> <dark_gray>|</dark_gray> <gray>카테고리: </gray><yellow>고양이</yellow>"
+      - "<yellow>⭐ Veba 스티커</yellow> <gray>(클릭하여 전송)</gray>"
+  angry_cat_4:
+    name: "<gradient:#FF9966:#FF5E62>발톱 세운 고양이</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>발톱 세운 고양이</b></gradient>"
+      - "<gray>코드: </gray><aqua>:angry_cat_4:</aqua> <dark_gray>|</dark_gray> <gray>카테고리: </gray><yellow>고양이</yellow>"
+      - "<yellow>⭐ Veba 스티커</yellow> <gray>(클릭하여 전송)</gray>"
+  crying_cat_1:
+    name: "<gradient:#FF9966:#FF5E62>우는 아기 고양이</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>우는 아기 고양이</b></gradient>"
+      - "<gray>코드: </gray><aqua>:crying_cat_1:</aqua> <dark_gray>|</dark_gray> <gray>카테고리: </gray><yellow>고양이</yellow>"
+      - "<yellow>⭐ Veba 스티커</yellow> <gray>(클릭하여 전송)</gray>"
+  crying_cat_2:
+    name: "<gradient:#FF9966:#FF5E62>훌쩍이는 고양이</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>훌쩍이는 고양이</b></gradient>"
+      - "<gray>코드: </gray><aqua>:crying_cat_2:</aqua> <dark_gray>|</dark_gray> <gray>카테고리: </gray><yellow>고양이</yellow>"
+      - "<yellow>⭐ Veba 스티커</yellow> <gray>(클릭하여 전송)</gray>"
+  crying_cat_3:
+    name: "<gradient:#FF9966:#FF5E62>눈물 젖은 고양이</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>눈물 젖은 고양이</b></gradient>"
+      - "<gray>코드: </gray><aqua>:crying_cat_3:</aqua> <dark_gray>|</dark_gray> <gray>카테고리: </gray><yellow>고양이</yellow>"
+      - "<yellow>⭐ Veba 스티커</yellow> <gray>(클릭하여 전송)</gray>"
+  love_cat_1:
+    name: "<gradient:#FF9966:#FF5E62>하트 눈 고양이</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>하트 눈 고양이</b></gradient>"
+      - "<gray>코드: </gray><aqua>:love_cat_1:</aqua> <dark_gray>|</dark_gray> <gray>카테고리: </gray><yellow>고양이</yellow>"
+      - "<yellow>⭐ Veba 스티커</yellow> <gray>(클릭하여 전송)</gray>"
+  love_cat_2:
+    name: "<gradient:#FF9966:#FF5E62>사랑에 빠진 고양이</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>사랑에 빠진 고양이</b></gradient>"
+      - "<gray>코드: </gray><aqua>:love_cat_2:</aqua> <dark_gray>|</dark_gray> <gray>카테고리: </gray><yellow>고양이</yellow>"
+      - "<yellow>⭐ Veba 스티커</yellow> <gray>(클릭하여 전송)</gray>"
+  love_cat_3:
+    name: "<gradient:#FF9966:#FF5E62>껴안는 고양이</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>껴안는 고양이</b></gradient>"
+      - "<gray>코드: </gray><aqua>:love_cat_3:</aqua> <dark_gray>|</dark_gray> <gray>카테고리: </gray><yellow>고양이</yellow>"
+      - "<yellow>⭐ Veba 스티커</yellow> <gray>(클릭하여 전송)</gray>"
+  love_cat_4:
+    name: "<gradient:#FF9966:#FF5E62>뽀뽀 날리는 고양이</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>뽀뽀 날리는 고양이</b></gradient>"
+      - "<gray>코드: </gray><aqua>:love_cat_4:</aqua> <dark_gray>|</dark_gray> <gray>카테고리: </gray><yellow>고양이</yellow>"
+      - "<yellow>⭐ Veba 스티커</yellow> <gray>(클릭하여 전송)</gray>"
+  love_cat_5:
+    name: "<gradient:#FF9966:#FF5E62>로맨틱 고양이</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>로맨틱 고양이</b></gradient>"
+      - "<gray>코드: </gray><aqua>:love_cat_5:</aqua> <dark_gray>|</dark_gray> <gray>카테고리: </gray><yellow>고양이</yellow>"
+      - "<yellow>⭐ Veba 스티커</yellow> <gray>(클릭하여 전송)</gray>"
+  sad_cat_1:
+    name: "<gradient:#FF9966:#FF5E62>절망한 고양이</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>절망한 고양이</b></gradient>"
+      - "<gray>코드: </gray><aqua>:sad_cat_1:</aqua> <dark_gray>|</dark_gray> <gray>카테고리: </gray><yellow>고양이</yellow>"
+      - "<yellow>⭐ Veba 스티커</yellow> <gray>(클릭하여 전송)</gray>"
+  sad_cat_2:
+    name: "<gradient:#FF9966:#FF5E62>우울한 고양이</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>우울한 고양이</b></gradient>"
+      - "<gray>코드: </gray><aqua>:sad_cat_2:</aqua> <dark_gray>|</dark_gray> <gray>카테고리: </gray><yellow>고양이</yellow>"
+      - "<yellow>⭐ Veba 스티커</yellow> <gray>(클릭하여 전송)</gray>"
+  sad_cat_3:
+    name: "<gradient:#FF9966:#FF5E62>외로운 고양이</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>외로운 고양이</b></gradient>"
+      - "<gray>코드: </gray><aqua>:sad_cat_3:</aqua> <dark_gray>|</dark_gray> <gray>카테고리: </gray><yellow>고양이</yellow>"
+      - "<yellow>⭐ Veba 스티커</yellow> <gray>(클릭하여 전송)</gray>"
+  sad_cat_4:
+    name: "<gradient:#FF9966:#FF5E62>아련한 고양이</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>아련한 고양이</b></gradient>"
+      - "<gray>코드: </gray><aqua>:sad_cat_4:</aqua> <dark_gray>|</dark_gray> <gray>카테고리: </gray><yellow>고양이</yellow>"
+      - "<yellow>⭐ Veba 스티커</yellow> <gray>(클릭하여 전송)</gray>"
+  sad_cat_5:
+    name: "<gradient:#FF9966:#FF5E62>고뇌하는 고양이</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>고뇌하는 고양이</b></gradient>"
+      - "<gray>코드: </gray><aqua>:sad_cat_5:</aqua> <dark_gray>|</dark_gray> <gray>카테고리: </gray><yellow>고양이</yellow>"
+      - "<yellow>⭐ Veba 스티커</yellow> <gray>(클릭하여 전송)</gray>"
+  sad_cat_6:
+    name: "<gradient:#FF9966:#FF5E62>글썽이는 고양이</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>글썽이는 고양이</b></gradient>"
+      - "<gray>코드: </gray><aqua>:sad_cat_6:</aqua> <dark_gray>|</dark_gray> <gray>카테고리: </gray><yellow>고양이</yellow>"
+      - "<yellow>⭐ Veba 스티커</yellow> <gray>(클릭하여 전송)</gray>"
+  surprised_cat_1:
+    name: "<gradient:#FF9966:#FF5E62>충격받은 고양이</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>충격받은 고양이</b></gradient>"
+      - "<gray>코드: </gray><aqua>:surprised_cat_1:</aqua> <dark_gray>|</dark_gray> <gray>카테고리: </gray><yellow>고양이</yellow>"
+      - "<yellow>⭐ Veba 스티커</yellow> <gray>(클릭하여 전송)</gray>"
+  surprised_cat_2:
+    name: "<gradient:#FF9966:#FF5E62>눈 커진 고양이</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>눈 커진 고양이</b></gradient>"
+      - "<gray>코드: </gray><aqua>:surprised_cat_2:</aqua> <dark_gray>|</dark_gray> <gray>카테고리: </gray><yellow>고양이</yellow>"
+      - "<yellow>⭐ Veba 스티커</yellow> <gray>(클릭하여 전송)</gray>"
+  surprised_cat_3:
+    name: "<gradient:#FF9966:#FF5E62>말문 막힌 고양이</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>말문 막힌 고양이</b></gradient>"
+      - "<gray>코드: </gray><aqua>:surprised_cat_3:</aqua> <dark_gray>|</dark_gray> <gray>카테고리: </gray><yellow>고양이</yellow>"
+      - "<yellow>⭐ Veba 스티커</yellow> <gray>(클릭하여 전송)</gray>"
+  surprised_cat_4:
+    name: "<gradient:#FF9966:#FF5E62>기겁한 고양이</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>기겁한 고양이</b></gradient>"
+      - "<gray>코드: </gray><aqua>:surprised_cat_4:</aqua> <dark_gray>|</dark_gray> <gray>카테고리: </gray><yellow>고양이</yellow>"
+      - "<yellow>⭐ Veba 스티커</yellow> <gray>(클릭하여 전송)</gray>"
+  blushing_cat_1:
+    name: "<gradient:#FF9966:#FF5E62>수줍은 아기 고양이</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>수줍은 아기 고양이</b></gradient>"
+      - "<gray>코드: </gray><aqua>:blushing_cat_1:</aqua> <dark_gray>|</dark_gray> <gray>카테고리: </gray><yellow>고양이</yellow>"
+      - "<yellow>⭐ Veba 스티커</yellow> <gray>(클릭하여 전송)</gray>"
+  blushing_cat_2:
+    name: "<gradient:#FF9966:#FF5E62>부끄럼 타는 고양이</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>부끄럼 타는 고양이</b></gradient>"
+      - "<gray>코드: </gray><aqua>:blushing_cat_2:</aqua> <dark_gray>|</dark_gray> <gray>카테고리: </gray><yellow>고양이</yellow>"
+      - "<yellow>⭐ Veba 스티커</yellow> <gray>(클릭하여 전송)</gray>"
+  bouquet_cat:
+    name: "<gradient:#FF9966:#FF5E62>꽃다발 고양이</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>꽃다발 고양이</b></gradient>"
+      - "<gray>코드: </gray><aqua>:bouquet_cat:</aqua> <dark_gray>|</dark_gray> <gray>카테고리: </gray><yellow>고양이</yellow>"
+      - "<yellow>⭐ Veba 스티커</yellow> <gray>(클릭하여 전송)</gray>"
+  peeking_cat:
+    name: "<gradient:#FF9966:#FF5E62>빼꼼 고양이</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>빼꼼 고양이</b></gradient>"
+      - "<gray>코드: </gray><aqua>:peeking_cat:</aqua> <dark_gray>|</dark_gray> <gray>카테고리: </gray><yellow>고양이</yellow>"
+      - "<yellow>⭐ Veba 스티커</yellow> <gray>(클릭하여 전송)</gray>"
+  diplomat_cat:
+    name: "<gradient:#FF9966:#FF5E62>신사 외교관 고양이</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>신사 외교관 고양이</b></gradient>"
+      - "<gray>코드: </gray><aqua>:diplomat_cat:</aqua> <dark_gray>|</dark_gray> <gray>카테고리: </gray><yellow>고양이</yellow>"
+      - "<yellow>⭐ Veba 스티커</yellow> <gray>(클릭하여 전송)</gray>"
+  thinking_cat:
+    name: "<gradient:#FF9966:#FF5E62>철학자 고양이</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>철학자 고양이</b></gradient>"
+      - "<gray>코드: </gray><aqua>:thinking_cat:</aqua> <dark_gray>|</dark_gray> <gray>카테고리: </gray><yellow>고양이</yellow>"
+      - "<yellow>⭐ Veba 스티커</yellow> <gray>(클릭하여 전송)</gray>"
+  red_cat:
+    name: "<gradient:#FF9966:#FF5E62>불꽃 적색 고양이</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>불꽃 적색 고양이</b></gradient>"
+      - "<gray>코드: </gray><aqua>:red_cat:</aqua> <dark_gray>|</dark_gray> <gray>카테고리: </gray><yellow>고양이</yellow>"
+      - "<yellow>⭐ Veba 스티커</yellow> <gray>(클릭하여 전송)</gray>"
+  glance_cat:
+    name: "<gradient:#FF9966:#FF5E62>곁눈질 고양이</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>곁눈질 고양이</b></gradient>"
+      - "<gray>코드: </gray><aqua>:glance_cat:</aqua> <dark_gray>|</dark_gray> <gray>카테고리: </gray><yellow>고양이</yellow>"
+      - "<yellow>⭐ Veba 스티커</yellow> <gray>(클릭하여 전송)</gray>"
+  waking_cat:
+    name: "<gradient:#FF9966:#FF5E62>아침 잠투정 고양이</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>아침 잠투정 고양이</b></gradient>"
+      - "<gray>코드: </gray><aqua>:waking_cat:</aqua> <dark_gray>|</dark_gray> <gray>카테고리: </gray><yellow>고양이</yellow>"
+      - "<yellow>⭐ Veba 스티커</yellow> <gray>(클릭하여 전송)</gray>"
+  xs_cat:
+    name: "<gradient:#FF9966:#FF5E62>주머니 속 아기 고양이</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>주머니 속 아기 고양이</b></gradient>"
+      - "<gray>코드: </gray><aqua>:xs_cat:</aqua> <dark_gray>|</dark_gray> <gray>카테고리: </gray><yellow>고양이</yellow>"
+      - "<yellow>⭐ Veba 스티커</yellow> <gray>(클릭하여 전송)</gray>"
+  screaming_cat:
+    name: "<gradient:#FF9966:#FF5E62>비명 지르는 멘붕 고양이</gradient>"
+    hover-text:
+      - "<gradient:#FF9966:#FF5E62><b>비명 지르는 멘붕 고양이</b></gradient>"
+      - "<gray>코드: </gray><aqua>:screaming_cat:</aqua> <dark_gray>|</dark_gray> <gray>카테고리: </gray><yellow>고양이</yellow>"
+      - "<yellow>⭐ Veba 스티커</yellow> <gray>(클릭하여 전송)</gray>"
+  staring_dog:
+    name: "<gradient:#4E65FF:#92EFFD>빤히 보는 강아지</gradient>"
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>빤히 보는 강아지</b></gradient>"
+      - "<gray>코드: </gray><aqua>:staring_dog:</aqua> <dark_gray>|</dark_gray> <gray>카테고리: </gray><yellow>강아지</yellow>"
+      - "<yellow>⭐ Veba 스티커</yellow> <gray>(클릭하여 전송)</gray>"
+  biting_dog:
+    name: "<gradient:#4E65FF:#92EFFD>깨무는 강아지</gradient>"
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>깨무는 강아지</b></gradient>"
+      - "<gray>코드: </gray><aqua>:biting_dog:</aqua> <dark_gray>|</dark_gray> <gray>카테고리: </gray><yellow>강아지</yellow>"
+      - "<yellow>⭐ Veba 스티커</yellow> <gray>(클릭하여 전송)</gray>"
+  calling_dog:
+    name: "<gradient:#4E65FF:#92EFFD>통화하는 강아지</gradient>"
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>통화하는 강아지</b></gradient>"
+      - "<gray>코드: </gray><aqua>:calling_dog:</aqua> <dark_gray>|</dark_gray> <gray>카테고리: </gray><yellow>강아지</yellow>"
+      - "<yellow>⭐ Veba 스티커</yellow> <gray>(클릭하여 전송)</gray>"
+  halay_dog:
+    name: "<gradient:#4E65FF:#92EFFD>신나게 춤추는 강아지</gradient>"
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>신나게 춤추는 강아지</b></gradient>"
+      - "<gray>코드: </gray><aqua>:halay_dog:</aqua> <dark_gray>|</dark_gray> <gray>카테고리: </gray><yellow>강아지</yellow>"
+      - "<yellow>⭐ Veba 스티커</yellow> <gray>(클릭하여 전송)</gray>"
+  scared_dog:
+    name: "<gradient:#4E65FF:#92EFFD>겁먹은 강아지</gradient>"
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>겁먹은 강아지</b></gradient>"
+      - "<gray>코드: </gray><aqua>:scared_dog:</aqua> <dark_gray>|</dark_gray> <gray>카테고리: </gray><yellow>강아지</yellow>"
+      - "<yellow>⭐ Veba 스티커</yellow> <gray>(클릭하여 전송)</gray>"
+  maddening_dog:
+    name: "<gradient:#4E65FF:#92EFFD>약올리는 강아지</gradient>"
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>약올리는 강아지</b></gradient>"
+      - "<gray>코드: </gray><aqua>:maddening_dog:</aqua> <dark_gray>|</dark_gray> <gray>카테고리: </gray><yellow>강아지</yellow>"
+      - "<yellow>⭐ Veba 스티커</yellow> <gray>(클릭하여 전송)</gray>"
+  angry_dog_1:
+    name: "<gradient:#4E65FF:#92EFFD>으르렁거리는 강아지</gradient>"
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>으르렁거리는 강아지</b></gradient>"
+      - "<gray>코드: </gray><aqua>:angry_dog_1:</aqua> <dark_gray>|</dark_gray> <gray>카테고리: </gray><yellow>강아지</yellow>"
+      - "<yellow>⭐ Veba 스티커</yellow> <gray>(클릭하여 전송)</gray>"
+  angry_dog_2:
+    name: "<gradient:#4E65FF:#92EFFD>이빨 드러낸 강아지</gradient>"
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>이빨 드러낸 강아지</b></gradient>"
+      - "<gray>코드: </gray><aqua>:angry_dog_2:</aqua> <dark_gray>|</dark_gray> <gray>카테고리: </gray><yellow>강아지</yellow>"
+      - "<yellow>⭐ Veba 스티커</yellow> <gray>(클릭하여 전송)</gray>"
+  blushing_dog:
+    name: "<gradient:#4E65FF:#92EFFD>볼 붉어진 강아지</gradient>"
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>볼 붉어진 강아지</b></gradient>"
+      - "<gray>코드: </gray><aqua>:blushing_dog:</aqua> <dark_gray>|</dark_gray> <gray>카테고리: </gray><yellow>강아지</yellow>"
+      - "<yellow>⭐ Veba 스티커</yellow> <gray>(클릭하여 전송)</gray>"
+  sad_dog_1:
+    name: "<gradient:#4E65FF:#92EFFD>슬픈 눈망울 강아지</gradient>"
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>슬픈 눈망울 강아지</b></gradient>"
+      - "<gray>코드: </gray><aqua>:sad_dog_1:</aqua> <dark_gray>|</dark_gray> <gray>카테고리: </gray><yellow>강아지</yellow>"
+      - "<yellow>⭐ Veba 스티커</yellow> <gray>(클릭하여 전송)</gray>"
+  sad_dog_2:
+    name: "<gradient:#4E65FF:#92EFFD>상심한 강아지</gradient>"
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>상심한 강아지</b></gradient>"
+      - "<gray>코드: </gray><aqua>:sad_dog_2:</aqua> <dark_gray>|</dark_gray> <gray>카테고리: </gray><yellow>강아지</yellow>"
+      - "<yellow>⭐ Veba 스티커</yellow> <gray>(클릭하여 전송)</gray>"
+  surprised_dog_1:
+    name: "<gradient:#4E65FF:#92EFFD>아리송한 강아지</gradient>"
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>아리송한 강아지</b></gradient>"
+      - "<gray>코드: </gray><aqua>:surprised_dog_1:</aqua> <dark_gray>|</dark_gray> <gray>카테고리: </gray><yellow>강아지</yellow>"
+      - "<yellow>⭐ Veba 스티커</yellow> <gray>(클릭하여 전송)</gray>"
+  surprised_dog_2:
+    name: "<gradient:#4E65FF:#92EFFD>얼어붙은 충격 강아지</gradient>"
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>얼어붙은 충격 강아지</b></gradient>"
+      - "<gray>코드: </gray><aqua>:surprised_dog_2:</aqua> <dark_gray>|</dark_gray> <gray>카테고리: </gray><yellow>강아지</yellow>"
+      - "<yellow>⭐ Veba 스티커</yellow> <gray>(클릭하여 전송)</gray>"
+  surprised_dog_3:
+    name: "<gradient:#4E65FF:#92EFFD>눈 똥그래진 강아지</gradient>"
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>눈 똥그래진 강아지</b></gradient>"
+      - "<gray>코드: </gray><aqua>:surprised_dog_3:</aqua> <dark_gray>|</dark_gray> <gray>카테고리: </gray><yellow>강아지</yellow>"
+      - "<yellow>⭐ Veba 스티커</yellow> <gray>(클릭하여 전송)</gray>"
+  surprised_dog_4:
+    name: "<gradient:#4E65FF:#92EFFD>화들짝 놀란 강아지</gradient>"
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>화들짝 놀란 강아지</b></gradient>"
+      - "<gray>코드: </gray><aqua>:surprised_dog_4:</aqua> <dark_gray>|</dark_gray> <gray>카테고리: </gray><yellow>강아지</yellow>"
+      - "<yellow>⭐ Veba 스티커</yellow> <gray>(클릭하여 전송)</gray>"
+  surprised_dog_5:
+    name: "<gradient:#4E65FF:#92EFFD>깜짝 놀란 강아지</gradient>"
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>깜짝 놀란 강아지</b></gradient>"
+      - "<gray>코드: </gray><aqua>:surprised_dog_5:</aqua> <dark_gray>|</dark_gray> <gray>카테고리: </gray><yellow>강아지</yellow>"
+      - "<yellow>⭐ Veba 스티커</yellow> <gray>(클릭하여 전송)</gray>"
+  surprised_dog_6:
+    name: "<gradient:#4E65FF:#92EFFD>멍때리는 강아지</gradient>"
+    hover-text:
+      - "<gradient:#4E65FF:#92EFFD><b>멍때리는 강아지</b></gradient>"
+      - "<gray>코드: </gray><aqua>:surprised_dog_6:</aqua> <dark_gray>|</dark_gray> <gray>카테고리: </gray><yellow>강아지</yellow>"
+      - "<yellow>⭐ Veba 스티커</yellow> <gray>(클릭하여 전송)</gray>"
+  enik:
+    name: "<gradient:#FF758C:#FF7EB3>사랑스러운 에닉</gradient>"
+    hover-text:
+      - "<gradient:#FF758C:#FF7EB3><b>사랑스러운 에닉</b></gradient>"
+      - "<gray>코드: </gray><aqua>:enik:</aqua> <dark_gray>|</dark_gray> <gray>카테고리: </gray><yellow>에닉 & 에니케</yellow>"
+      - "<yellow>⭐ Veba 스티커</yellow> <gray>(클릭하여 전송)</gray>"
+  enike:
+    name: "<gradient:#FF758C:#FF7EB3>상냥한 에니케</gradient>"
+    hover-text:
+      - "<gradient:#FF758C:#FF7EB3><b>상냥한 에니케</b></gradient>"
+      - "<gray>코드: </gray><aqua>:enike:</aqua> <dark_gray>|</dark_gray> <gray>카테고리: </gray><yellow>에닉 & 에니케</yellow>"
+      - "<yellow>⭐ Veba 스티커</yellow> <gray>(클릭하여 전송)</gray>"
+  enik_ve_enike:
+    name: "<gradient:#FF758C:#FF7EB3>에닉과 에니케의 진실한 사랑</gradient>"
+    hover-text:
+      - "<gradient:#FF758C:#FF7EB3><b>에닉과 에니케의 진실한 사랑</b></gradient>"
+      - "<gray>코드: </gray><aqua>:enik_ve_enike:</aqua> <dark_gray>|</dark_gray> <gray>카테고리: </gray><yellow>에닉 & 에니케</yellow>"
+      - "<yellow>⭐ Veba 스티커</yellow> <gray>(클릭하여 전송)</gray>"
+  enik_ve_enike_nisan:
+    name: "<gradient:#FF758C:#FF7EB3>에닉과 에니케의 약혼</gradient>"
+    hover-text:
+      - "<gradient:#FF758C:#FF7EB3><b>에닉과 에니케의 약혼</b></gradient>"
+      - "<gray>코드: </gray><aqua>:enik_ve_enike_nisan:</aqua> <dark_gray>|</dark_gray> <gray>카테고리: </gray><yellow>에닉 & 에니케</yellow>"
+      - "<yellow>⭐ Veba 스티커</yellow> <gray>(클릭하여 전송)</gray>"
+  enik_ve_enike_cocuk:
+    name: "<gradient:#FF758C:#FF7EB3>에닉과 에니케의 아기 탄생</gradient>"
+    hover-text:
+      - "<gradient:#FF758C:#FF7EB3><b>에닉과 에니케의 아기 탄생</b></gradient>"
+      - "<gray>코드: </gray><aqua>:enik_ve_enike_cocuk:</aqua> <dark_gray>|</dark_gray> <gray>카테고리: </gray><yellow>에닉 & 에니케</yellow>"
+      - "<yellow>⭐ Veba 스티커</yellow> <gray>(클릭하여 전송)</gray>"
+  enik_ve_enike_cocuklar:
+    name: "<gradient:#FF758C:#FF7EB3>에닉과 에니케 행복한 가족</gradient>"
+    hover-text:
+      - "<gradient:#FF758C:#FF7EB3><b>에닉과 에니케 행복한 가족</b></gradient>"
+      - "<gray>코드: </gray><aqua>:enik_ve_enike_cocuklar:</aqua> <dark_gray>|</dark_gray> <gray>카테고리: </gray><yellow>에닉 & 에니케</yellow>"
+      - "<yellow>⭐ Veba 스티커</yellow> <gray>(클릭하여 전송)</gray>"
+  patrick:
+    name: "<gradient:#FAD961:#F76B1C>뚱이</gradient>"
+    hover-text:
+      - "<gradient:#FAD961:#F76B1C><b>뚱이</b></gradient>"
+      - "<gray>코드: </gray><aqua>:patrick:</aqua> <dark_gray>|</dark_gray> <gray>카테고리: </gray><yellow>스페셜 & 밈</yellow>"
+      - "<yellow>⭐ Veba 스티커</yellow> <gray>(클릭하여 전송)</gray>"
+  flirty_bee:
+    name: "<gradient:#FAD961:#F76B1C>매력 넘치는 꿀벌</gradient>"
+    hover-text:
+      - "<gradient:#FAD961:#F76B1C><b>매력 넘치는 꿀벌</b></gradient>"
+      - "<gray>코드: </gray><aqua>:flirty_bee:</aqua> <dark_gray>|</dark_gray> <gray>카테고리: </gray><yellow>스페셜 & 밈</yellow>"
+      - "<yellow>⭐ Veba 스티커</yellow> <gray>(클릭하여 전송)</gray>"
+  lashed_bee:
+    name: "<gradient:#FAD961:#F76B1C>속눈썹 뽐내는 꿀벌</gradient>"
+    hover-text:
+      - "<gradient:#FAD961:#F76B1C><b>속눈썹 뽐내는 꿀벌</b></gradient>"
+      - "<gray>코드: </gray><aqua>:lashed_bee:</aqua> <dark_gray>|</dark_gray> <gray>카테고리: </gray><yellow>스페셜 & 밈</yellow>"
+      - "<yellow>⭐ Veba 스티커</yellow> <gray>(클릭하여 전송)</gray>"
+  aykut_fan:
+    name: "<gradient:#FAD961:#F76B1C>아이쿠트 선풍기 사랑</gradient>"
+    hover-text:
+      - "<gradient:#FAD961:#F76B1C><b>아이쿠트 선풍기 사랑</b></gradient>"
+      - "<gray>코드: </gray><aqua>:aykut_fan:</aqua> <dark_gray>|</dark_gray> <gray>카테고리: </gray><yellow>스페셜 & 밈</yellow>"
+      - "<yellow>⭐ Veba 스티커</yellow> <gray>(클릭하여 전송)</gray>"
+  hamster_myshyla:
+    name: "<gradient:#FAD961:#F76B1C>통통한 햄스터 미실라</gradient>"
+    hover-text:
+      - "<gradient:#FAD961:#F76B1C><b>통통한 햄스터 미실라</b></gradient>"
+      - "<gray>코드: </gray><aqua>:hamster_myshyla:</aqua> <dark_gray>|</dark_gray> <gray>카테고리: </gray><yellow>스페셜 & 밈</yellow>"
+      - "<yellow>⭐ Veba 스티커</yellow> <gray>(클릭하여 전송)</gray>"
+  theodore:
+    name: "<gradient:#FAD961:#F76B1C>지혜로운 테오도르</gradient>"
+    hover-text:
+      - "<gradient:#FAD961:#F76B1C><b>지혜로운 테오도르</b></gradient>"
+      - "<gray>코드: </gray><aqua>:theodore:</aqua> <dark_gray>|</dark_gray> <gray>카테고리: </gray><yellow>스페셜 & 밈</yellow>"
+      - "<yellow>⭐ Veba 스티커</yellow> <gray>(클릭하여 전송)</gray>"
+  off_mood:
+    name: "<gradient:#FAD961:#F76B1C>지친 한숨</gradient>"
+    hover-text:
+      - "<gradient:#FAD961:#F76B1C><b>지친 한숨</b></gradient>"
+      - "<gray>코드: </gray><aqua>:off_mood:</aqua> <dark_gray>|</dark_gray> <gray>카테고리: </gray><yellow>스페셜 & 밈</yellow>"
+      - "<yellow>⭐ Veba 스티커</yellow> <gray>(클릭하여 전송)</gray>"
+  angry_rage:
+    name: "<gradient:#FAD961:#F76B1C>분노 폭발 모드</gradient>"
+    hover-text:
+      - "<gradient:#FAD961:#F76B1C><b>분노 폭발 모드</b></gradient>"
+      - "<gray>코드: </gray><aqua>:angry_rage:</aqua> <dark_gray>|</dark_gray> <gray>카테고리: </gray><yellow>스페셜 & 밈</yellow>"
+      - "<yellow>⭐ Veba 스티커</yellow> <gray>(클릭하여 전송)</gray>"
+  blushing_1:
+    name: "<gradient:#FAD961:#F76B1C>소심한 붉힘</gradient>"
+    hover-text:
+      - "<gradient:#FAD961:#F76B1C><b>소심한 붉힘</b></gradient>"
+      - "<gray>코드: </gray><aqua>:blushing_1:</aqua> <dark_gray>|</dark_gray> <gray>카테고리: </gray><yellow>스페셜 & 밈</yellow>"
+      - "<yellow>⭐ Veba 스티커</yellow> <gray>(클릭하여 전송)</gray>"
+  blushing_2:
+    name: "<gradient:#FAD961:#F76B1C>수줍은 미소 붉힘</gradient>"
+    hover-text:
+      - "<gradient:#FAD961:#F76B1C><b>수줍은 미소 붉힘</b></gradient>"
+      - "<gray>코드: </gray><aqua>:blushing_2:</aqua> <dark_gray>|</dark_gray> <gray>카테고리: </gray><yellow>스페셜 & 밈</yellow>"
+      - "<yellow>⭐ Veba 스티커</yellow> <gray>(클릭하여 전송)</gray>"
+  inci_osurdu:
+    name: "<gradient:#FAD961:#F76B1C>Inci 클래식 밈</gradient>"
+    hover-text:
+      - "<gradient:#FAD961:#F76B1C><b>Inci 클래식 밈</b></gradient>"
+      - "<gray>코드: </gray><aqua>:inci_osurdu:</aqua> <dark_gray>|</dark_gray> <gray>카테고리: </gray><yellow>스페셜 & 밈</yellow>"
+      - "<yellow>⭐ Veba 스티커</yellow> <gray>(클릭하여 전송)</gray>"
+
+# Emoji Picker GUI Components
+emoji-gui:
+  title: "<gradient:#FFE000:#799F0C><b>✦ 이모지 카탈로그 ✦</b></gradient>"
+  tab-all: "<gold><b>✦ 모든 이모지</b></gold>"
+  cat-lore:
+    - "<dark_gray>카테고리: <white>{category}</white></dark_gray>"
+    - "<yellow>이 카테고리만 보려면 클릭하세요.</yellow>"
+  switch-stickers: "<gradient:#FF5555:#FFAA00><b>스티커로 전환 ➔</b></gradient>"
+  switch-lore:
+    - "<gray>갤러리 쇼케이스 모드에서</gray>"
+    - "<gray>풀사이즈 HD 스티커 둘러보기.</gray>"
+    - "<yellow>클릭하여 전환!</yellow>"
+  available: "<green>✔ 사용 가능</green>"
+  locked: "<red>✖ 잠김 (권한 필요)</red>"
+  click-suggest: "<yellow>좌클릭: <gray>채팅창에 코드 복사</gray></yellow>"
+  click-send: "<green>▶ 좌클릭: 채팅으로 전송</green>"
+  shift-send: "<aqua>▶ Shift + 좌클릭: 전송 (창 유지)</aqua>"
+  right-suggest: "<yellow>▶ 우클릭: 채팅창에 추가</yellow>"
+  suggest-hint: "<gray>(채팅에 추가하려면 클릭): </gray>"
+  suggest-button: "<yellow><click:suggest_command:'{code} '>[✏ 추가]</click></yellow>"
+  previous-page: "<yellow>« 이전 페이지</yellow>"
+  next-page: "<yellow>다음 페이지 »</yellow>"
+  page-info: "<gold>페이지 {current} / {total}</gold>"
+  total-emojis: "<gray>총 {count}개 이모지</gray>"
+  close: "<red>메뉴 닫기</red>"
+
+# Emoji Command Messages
+emoji-cmd:
+  only-players: "<red>이 명령어는 플레이어만 사용할 수 있습니다!</red>"
+  search-usage: "<red>사용법: </red><yellow>/emoji search <검색어></yellow>"
+  send-usage: "<red>사용법: </red><yellow>/emoji send <코드/ID></yellow>"
+  search-no-match: "<red>일치하는 이모지가 없습니다: </red><yellow>{query}</yellow>"
+  search-header: "<gradient:#FFE000:#799F0C><b>✦ 일치하는 이모지 ({count}개) ✦</b></gradient>"
+  search-click-hint: "<yellow>클릭하여 채팅창에 코드 복사</yellow>"
+  list-header: "<gradient:#FFE000:#799F0C><b>✦ 총 {count}개 이모지 사용 가능 ✦</b></gradient>"
+  help-header: "<gradient:#FFE000:#799F0C><b>✦ VebaStickers & 이모지 ✦</b></gradient>"
+  help-gui: "<yellow>/emoji</yellow> <gray>- 인터랙티브 이모지 선택창 열기</gray>"
+  help-send: "<yellow>/emoji send <코드/ID></yellow> <gray>- 채팅으로 이모지 직접 전송</gray>"
+  help-search: "<yellow>/emoji search <검색어></yellow> <gray>- 이름 또는 코드로 이모지 검색</gray>"
+  help-list: "<yellow>/emoji list</yellow> <gray>- 클릭 가능한 이모지 목록 출력</gray>"
+  help-cat: "<yellow>/emoji <카테고리></yellow> <gray>- 특정 카테고리 바로 열기</gray>"
