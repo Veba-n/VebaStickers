@@ -273,7 +273,7 @@ Players can reopen the pack prompt anytime via `/sticker pack` or clear their sa
 </p>
 
 - **28-Slot Grid Mode (default)**: Shows 28 stickers per page (`GRID_SLOTS`: rows 2–5, columns 2–8) for fast browsing, with category tabs, **Favorites**, **Recents**, chat search prompt (`/sticker search <query>`), sound toggle, and language selector.
-- **3x3 Enlarged Showcase Mode (`MEGA`)**: Shows **2 enlarged stickers per page**, where each sticker occupies a **3x3 slot block** as a unified clickable hitbox:
+- **3x3 Enlarged Preview Mode (`MEGA`)**: Shows **2 enlarged stickers per page**, where each sticker occupies a **3x3 slot block** as a unified clickable hitbox:
   - Left sticker block: slots `10, 11, 12 / 19, 20, 21 / 28, 29, 30`
   - Right sticker block: slots `14, 15, 16 / 23, 24, 25 / 32, 33, 34`
   - Clicking any of the 9 slots inside a block immediately sends that sticker.
@@ -359,9 +359,9 @@ Toggle holograms globally or per-setup via `/vsa toggleholo` or `/vsa hologram`.
 
 All shortcuts live under `shortcuts:` in `config.yml`:
 
-- `shortcuts.java-double-f: true` — Double-tap `F` (Swap Hand) with empty hands to open `/sticker`.
-- `shortcuts.java-shift-f: true` — Press `Shift + F` with an empty hand to open `/sticker`.
-- `shortcuts.bedrock-emote-button: true` — Tap the Emote button on Bedrock/mobile clients to open the Form sticker picker.
+- `shortcuts.java-double-f: true`: Double-tap `F` (Swap Hand) with empty hands to open `/sticker`.
+- `shortcuts.java-shift-f: true`: Press `Shift + F` with an empty hand to open `/sticker`.
+- `shortcuts.bedrock-emote-button: true`: Tap the Emote button on Bedrock/mobile clients to open the Form sticker picker.
 
 ---
 
