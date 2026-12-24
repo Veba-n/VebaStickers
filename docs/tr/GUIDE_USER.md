@@ -8,7 +8,7 @@ Bu kılavuz, sunucudaki **HD Çıkartma (Sticker)** ve **Kompakt Emoji** sistemi
 
 Çıkartmaları ve emojileri sohbette göndermenin **üç kolay yolu** vardır:
 
-### Yöntem A: Emoji Menüsü (`/emoji` veya `/e`) — Yeni v2.0!
+### Yöntem A: Emoji Menüsü (`/emoji` veya `/e`, v2.0)
 1. Sohbete `/emoji` (veya kısaca `/e`) yazın.
 2. 54 slotluk, 6 kategorili hazır emoji kütüphanesi açılır.
 3. Göndermek istediğiniz emojiye **Sol Tık** yaparak sohbete ekleyin veya gönderin.
