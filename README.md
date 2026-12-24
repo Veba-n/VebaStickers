@@ -61,7 +61,7 @@ Works on vanilla clients without Forge, Fabric, or custom launchers, with automa
 |:---:|:---:|
 | <img src="https://cdn.modrinth.com/data/cached_images/10b225cc6b6986abea4365b538329d29225445e2_0.webp" width="420" alt="Java chat stickers and emojis" /> | <img src="https://cdn.modrinth.com/data/cached_images/5cd95a19e936a7bb62b6c16e6ad33924a2d93b7c.jpeg" width="420" alt="Bedrock chat stickers and emojis" /> |
 
-| Sticker Gallery (`/sticker` — 28-Slot Grid) | 3D Floating Hologram Above Player |
+| Sticker Gallery (`/sticker`, 28-Slot Grid) | 3D Floating Hologram Above Player |
 |:---:|:---:|
 | <img src="https://cdn.modrinth.com/data/cached_images/5a36704f3a3a7925b603140364b6cd8e1864a94b.png" width="420" alt="28-slot sticker gallery GUI" /> | <img src="https://cdn.modrinth.com/data/cached_images/913636a8fa6af0b70ed7965837fc83188da0f084_0.webp" width="420" alt="3D floating sticker hologram above player" /> |
 
@@ -69,7 +69,7 @@ Works on vanilla clients without Forge, Fabric, or custom launchers, with automa
 
 ## How VebaStickers Works
 
-VebaStickers keeps **stickers** (`VisualItemType.STICKER`) and **emojis** (`VisualItemType.EMOJI`) separated end-to-end — in YAML config, GUI menus, per-message limits, and chat rendering:
+VebaStickers keeps **stickers** (`VisualItemType.STICKER`) and **emojis** (`VisualItemType.EMOJI`) separated end-to-end: in YAML config, GUI menus, per-message limits, and chat rendering:
 
 - **Stickers** are large chat graphics (meant to stand out like Telegram/WhatsApp stickers) with vertical line padding so consecutive messages do not overlap, optional floating holograms above the sender's head, and a dedicated catalog browser (`/sticker`).
 - **Emojis** are compact inline glyphs designed to blend naturally into sentences, signs, renamed items, books, private messages, TAB lists, and scoreboards (`/emoji`).
@@ -160,7 +160,7 @@ It prints the detected server version, active chat engine (`AsyncChatEvent` vs `
 
 The built-in micro HTTP server (`PackHttpServer`) serves the pack directly with IP rate limiting (`30 req/min` default) and HTTP Range request resume support. When `pack-delivery.strategy` is `"AUTO"`, VebaStickers falls back in order: **Embedded HTTP Server → `server.properties` → `fallback-url`**.
 
-### Scenario 1 — Direct IP & Port (Default, VPS / Dedicated)
+### Scenario 1: Direct IP & Port (Default, VPS / Dedicated)
 
 Open TCP port `8085` (or your chosen port) in your firewall:
 
@@ -174,7 +174,7 @@ http-server:
 
 Players receive `http://<SERVER_IP>:8085/pack.zip`.
 
-### Scenario 2 — Custom Domain Without Reverse Proxy
+### Scenario 2: Custom Domain Without Reverse Proxy
 
 ```yaml
 http-server:
@@ -186,7 +186,7 @@ http-server:
 
 Players receive `http://mc.myserver.com:8085/pack.zip`.
 
-### Scenario 3 — Nginx / Caddy Reverse Proxy with HTTPS (Recommended for Production)
+### Scenario 3: Nginx / Caddy Reverse Proxy with HTTPS (Recommended for Production)
 
 Configure `config.yml`:
 
@@ -215,7 +215,7 @@ server {
 
 Players receive `https://pack.myserver.com/pack.zip` over TLS without exposing port `8085`.
 
-### Scenario 4 — Shared Hosting (No Extra Open Ports)
+### Scenario 4: Shared Hosting (No Extra Open Ports)
 
 If your host blocks extra ports, VebaStickers can write the pack URL into `server.properties` (requires a restart to apply) or serve from an external CDN:
 
@@ -272,13 +272,13 @@ Players can reopen the pack prompt anytime via `/sticker pack` or clear their sa
   <img src="https://cdn.modrinth.com/data/cached_images/fda6d4df3a3a7925b603140364b6cd8e1864a94b.png" width="420" alt="3x3 enlarged sticker showcase" />
 </p>
 
-- **28-Slot Grid Mode (default)** — Shows 28 stickers per page (`GRID_SLOTS`: rows 2–5, columns 2–8) for fast browsing, with category tabs, **Favorites**, **Recents**, chat search prompt (`/sticker search <query>`), sound toggle, and language selector.
-- **3x3 Enlarged Showcase Mode (`MEGA`)** — Shows **2 enlarged stickers per page**, where each sticker genuinely occupies a **3x3 slot block** as a unified clickable hitbox:
+- **28-Slot Grid Mode (default)**: Shows 28 stickers per page (`GRID_SLOTS`: rows 2–5, columns 2–8) for fast browsing, with category tabs, **Favorites**, **Recents**, chat search prompt (`/sticker search <query>`), sound toggle, and language selector.
+- **3x3 Enlarged Showcase Mode (`MEGA`)**: Shows **2 enlarged stickers per page**, where each sticker occupies a **3x3 slot block** as a unified clickable hitbox:
   - Left sticker block: slots `10, 11, 12 / 19, 20, 21 / 28, 29, 30`
   - Right sticker block: slots `14, 15, 16 / 23, 24, 25 / 32, 33, 34`
   - Clicking any of the 9 slots inside a block immediately sends that sticker.
   - The 54-slot title prepends the negative-space backdrop glyph `<white>\uF808\uEE01\uF8F0</white>` so standard chests are never affected.
-- **Sticker Catalog Book (`/sbook`)** — Opens a written-book-style interactive catalog where clicking entries triggers stickers directly.
+- **Sticker Catalog Book (`/sbook`)**: Opens a written-book-style interactive catalog where clicking entries triggers stickers directly.
 
 ---
 
@@ -291,7 +291,7 @@ Beyond main chat, dedicated listeners inject emojis into four additional areas (
 | Surface | Listener Class | Config Key | Permission | Notes |
 |---|---|---|---|---|
 | **Signs** | `SignEmojiListener` | `integrations.signs.enabled` | `vebastickers.emoji.sign` | Set `use-fallback-char: true` if you want native Unicode characters written onto signs instead of PUA glyphs |
-| **Anvils** | `AnvilEmojiListener` | `integrations.anvils.enabled` | `vebastickers.emoji.anvil` | Default `op` — lets players place emojis in renamed items |
+| **Anvils** | `AnvilEmojiListener` | `integrations.anvils.enabled` | `vebastickers.emoji.anvil` | Default `op`: lets players place emojis in renamed items |
 | **Books** | `BookEmojiListener` | `integrations.books.enabled` | `vebastickers.emoji.book` | Converts `:emoji:` codes inside written books |
 | **Private / Broadcast Commands** | `CommandEmojiListener` | `integrations.commands.enabled` | `vebastickers.emoji.command` | Monitors `msg`, `tell`, `whisper`, `w`, `r`, `reply`, `broadcast`, `bc`, `shout`, `me` by default (configurable via `monitored-commands`) |
 
@@ -302,7 +302,7 @@ Beyond main chat, dedicated listeners inject emojis into four additional areas (
 Resource packs are optional (`force-pack: false` by default). For every chat message containing stickers or emojis, VebaStickers builds viewer-appropriate components:
 
 - Players **with** the pack see the custom resource-pack glyph (`\uE101`, `\uE201`, etc.) with optional hover tooltip and click action (`SUGGEST_COMMAND` by default so clicking a sticker prefills its code).
-- Players **without** the pack see the item's `fallback` Unicode symbol (e.g. `🔥`, `💀`, `❤️`, `⭐`) or formatted hover tag — avoiding broken `□` missing-glyph boxes in chat.
+- Players **without** the pack see the item's `fallback` Unicode symbol (e.g. `🔥`, `💀`, `❤️`, `⭐`) or formatted hover tag, avoiding broken `□` missing-glyph boxes in chat.
 - You can also expose the fallback character anywhere via PlaceholderAPI: `%veba_fallback_<id>%`.
 
 ---
@@ -707,4 +707,4 @@ The migration engine is marked `[BETA]`. Always run with `--dry-run` first to pr
 ## Contributing & License
 
 - **Issues & PRs**: Use the templates under `.github/ISSUE_TEMPLATE/` and `.github/PULL_REQUEST_TEMPLATE.md`. Run `./gradlew test` and `./gradlew clean shadowJar` before submitting a pull request.
-- **License (`All Rights Reserved` — Public Source / Source-Available)**: The source code in this repository is published openly for reading, security auditing, learning, and issue/PR review. All copyright and commercial/redistribution rights remain reserved to **Veba** — see [`LICENSE`](LICENSE) for exact terms.
+- **License (`All Rights Reserved` (Public Source) / Source-Available)**: The source code in this repository is published openly for reading, security auditing, learning, and issue/PR review. All copyright and commercial/redistribution rights remain reserved to **Veba**. See [`LICENSE`](LICENSE) for exact terms.
